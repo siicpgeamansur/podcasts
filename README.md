@@ -5,7 +5,7 @@
 ## Écouter en ligne
 
 Accédez au lecteur audio via **GitHub Pages** :
-👉 **[Ouvrir le lecteur audio](https://VOTRE-PSEUDO.github.io/NOM-DU-DEPOT/)**
+👉 **[Ouvrir le lecteur audio](https://siicpgeamansur.github.io/podcasts/index.html)**
 
 ## Pistes disponibles
 
