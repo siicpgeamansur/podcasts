@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lecteur Audio - GitHub Pages</title>
+  <title>Bibliothèque Audio</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -117,27 +117,21 @@
 
     <div class="now-playing">
       <div class="now-playing-label">Lecture en cours</div>
-      <div id="current-title">Piste 1 - Introduction</div>
-      <!-- Le fichier par défaut doit correspondre à la première piste -->
+      <div id="current-title">Programmation dynamique</div>
       <audio id="audio-player" controls preload="metadata">
-        <source src="audio/piste1.mp3" type="audio/mpeg">
+        <source src="audio/Programmation_dynamique.m4a" type="audio/mp4">
         Votre navigateur ne supporte pas la lecture audio.
       </audio>
     </div>
 
     <ul class="playlist" id="playlist">
-      <!-- Remplacez les chemins data-src par les noms exacts de vos fichiers -->
-      <li class="active" data-src="audio/piste1.mp3" data-title="Piste 1 - Introduction">
-        <span>1. Introduction</span>
-        <span class="duration">MP3</span>
+      <li class="active" data-src="audio/Programmation_dynamique.m4a" data-title="Programmation dynamique">
+        <span>1. Programmation dynamique</span>
+        <span class="duration">M4A</span>
       </li>
-      <li data-src="audio/piste2.mp3" data-title="Piste 2 - Développement">
-        <span>2. Développement</span>
-        <span class="duration">MP3</span>
-      </li>
-      <li data-src="audio/piste3.ogg" data-title="Piste 3 - Conclusion">
-        <span>3. Conclusion</span>
-        <span class="duration">OGG</span>
+      <li data-src="audio/Theorie_des_jeux.m4a" data-title="Théorie des jeux">
+        <span>2. Théorie des jeux</span>
+        <span class="duration">M4A</span>
       </li>
     </ul>
   </div>
@@ -147,20 +141,17 @@
     const currentTitle = document.getElementById('current-title');
     const tracks = document.querySelectorAll('#playlist li');
 
-    tracks.forEach((track, index) => {
+    tracks.forEach((track) => {
       track.addEventListener('click', () => {
-        // Retirer l'état actif de toutes les pistes
         tracks.forEach(t => t.classList.remove('active'));
         track.classList.add('active');
 
-        // Charger et jouer la nouvelle piste
         audioPlayer.src = track.getAttribute('data-src');
         currentTitle.textContent = track.getAttribute('data-title');
         audioPlayer.play();
       });
     });
 
-    // Passage automatique à la piste suivante
     audioPlayer.addEventListener('ended', () => {
       const currentIndex = Array.from(tracks).findIndex(t => t.classList.contains('active'));
       if (currentIndex >= 0 && currentIndex < tracks.length - 1) {
