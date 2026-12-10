@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bibliothèque Audio</title>
+  <title>Bibliothèque Audio - Podcasts</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -11,6 +11,7 @@
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #38bdf8;
+      --error: #f87171;
       --hover: #334155;
     }
 
@@ -67,9 +68,15 @@
       margin-bottom: 12px;
     }
 
+    #status-msg {
+      font-size: 0.85rem;
+      color: var(--error);
+      margin-top: 8px;
+      min-height: 1.2em;
+    }
+
     audio {
       width: 100%;
-      outline: none;
     }
 
     .playlist {
@@ -112,16 +119,14 @@
 <body>
 
   <div class="player-container">
-    <h1>Ma Bibliothèque Audio</h1>
+    <h1>Podcasts</h1>
     <p class="subtitle">Sélectionnez une piste pour lancer l'écoute</p>
 
     <div class="now-playing">
       <div class="now-playing-label">Lecture en cours</div>
       <div id="current-title">Programmation dynamique</div>
-      <audio id="audio-player" controls preload="metadata">
-        <source src="audio/Programmation_dynamique.m4a" type="audio/mp4">
-        Votre navigateur ne supporte pas la lecture audio.
-      </audio>
+      <audio id="audio-player" src="Programmation_dynamique.m4a" controls preload="metadata"></audio>
+      <div id="status-msg"></div>
     </div>
 
     <ul class="playlist" id="playlist">
@@ -133,29 +138,64 @@
         <span>2. Théorie des jeux</span>
         <span class="duration">M4A</span>
       </li>
+      <li data-src="slci.m4a" data-title="SLCI">
+        <span>3. SLCI</span>
+        <span class="duration">M4A</span>
+      </li>
+      <li data-src="mecanique.m4a" data-title="Mécanique">
+        <span>4. Mécanique</span>
+        <span class="duration">M4A</span>
+      </li>
+      <li data-src="IA.m4a" data-title="IA">
+        <span>5. IA</span>
+        <span class="duration">M4A</span>
+      </li>
+      <li data-src="SQL.m4a" data-title="SQL">
+        <span>6. SQL</span>
+        <span class="duration">M4A</span>
+      </li>
     </ul>
   </div>
 
   <script>
     const audioPlayer = document.getElementById('audio-player');
     const currentTitle = document.getElementById('current-title');
+    const statusMsg = document.getElementById('status-msg');
     const tracks = document.querySelectorAll('#playlist li');
+
+    function loadTrack(trackElement, autoPlay = false) {
+      tracks.forEach(t => t.classList.remove('active'));
+      trackElement.classList.add('active');
+
+      const src = trackElement.getAttribute('data-src');
+      const title = trackElement.getAttribute('data-title');
+
+      statusMsg.textContent = '';
+      currentTitle.textContent = title;
+      audioPlayer.src = src;
+      audioPlayer.load();
+
+      if (autoPlay) {
+        audioPlayer.play().catch(() => {
+          statusMsg.textContent = 'Impossible de lancer la lecture automatiquement.';
+        });
+      }
+    }
 
     tracks.forEach((track) => {
       track.addEventListener('click', () => {
-        tracks.forEach(t => t.classList.remove('active'));
-        track.classList.add('active');
-
-        audioPlayer.src = track.getAttribute('data-src');
-        currentTitle.textContent = track.getAttribute('data-title');
-        audioPlayer.play();
+        loadTrack(track, true);
       });
+    });
+
+    audioPlayer.addEventListener('error', () => {
+      statusMsg.textContent = `Fichier introuvable ou illisible : ${audioPlayer.getAttribute('src')}`;
     });
 
     audioPlayer.addEventListener('ended', () => {
       const currentIndex = Array.from(tracks).findIndex(t => t.classList.contains('active'));
       if (currentIndex >= 0 && currentIndex < tracks.length - 1) {
-        tracks[currentIndex + 1].click();
+        loadTrack(tracks[currentIndex + 1], true);
       }
     });
   </script>
