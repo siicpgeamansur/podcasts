@@ -315,7 +315,7 @@
       <div class="now-playing">
         <div class="now-playing-label">Lecture en cours</div>
         <div id="current-title">ITC 1A (S2) — 9. Les nombres</div>
-        <audio id="audio-player" src="9_nombres.m4a" controls preload="metadata"></audio>
+        <audio id="audio-player" src="ITC_1A_9_representation_nombres.m4a" controls preload="metadata"></audio>
         <div id="status-msg"></div>
       </div>
     </div>
@@ -354,7 +354,7 @@
             <span class="status-tag">À venir · 25 min</span>
           </li>
 
-          <li class="ITC_1A_4_recursivite.m4a"  data-title="ITC 1A (S1) — 4. Récursivité">
+          <li data-src="ITC_1A_4_recursivite.m4a" data-title="ITC 1A (S1) — 4. Récursivité">
             <div>
               <span class="track-title">4. Récursivité</span>
               <span class="track-sub">Fonctions récursives · S1</span>
@@ -451,7 +451,7 @@
       <section class="column-card" aria-label="Podcasts SII">
         <div class="column-header sii">
           <span>SII</span>
-          <span class="count-pill">8 / 12 cours publiés</span>
+          <span class="count-pill">10 / 12 cours publiés</span>
         </div>
 
         <div class="sub-label">Présentations générales</div>
@@ -490,7 +490,7 @@
             <span class="status-tag">À venir</span>
           </li>
 
-          <li class="3_cinematique"  data-title="SII (3/12) — Cinématique">
+          <li data-src="3_cinematique.m4a" data-title="SII (3/12) — Cinématique">
             <div>
               <span class="track-title">3. Cinématique</span>
               <span class="track-sub">Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération</span>
@@ -498,7 +498,7 @@
             <span class="duration">M4A</span>
           </li>
 
-          <li class="4_transmission.m4a" data-title="SII (4/12) — Transmission">
+          <li data-src="4_transmission.m4a" data-title="SII (4/12) — Transmission">
             <div>
               <span class="track-title">4. Transmissions</span>
               <span class="track-sub">Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie</span>
@@ -609,7 +609,7 @@
       statusMsg.textContent = `Fichier introuvable ou illisible : ${audioPlayer.getAttribute('src')}`;
     });
 
-    /* Lien direct vers un épisode : index.html#9_nombres charge 9_nombres.m4a */
+    /* Lien direct vers un épisode : index.html#ITC_1A_9_representation_nombres charge ITC_1A_9_representation_nombres.m4a */
     function trackFromHash() {
       const id = decodeURIComponent(location.hash.slice(1));
       if (!id) return null;
