@@ -35,7 +35,7 @@
       border-radius: 16px;
       padding: 28px;
       width: 100%;
-      max-width: 540px;
+      max-width: 560px;
       box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
     }
 
@@ -52,6 +52,7 @@
 
     .filters {
       display: flex;
+      flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 20px;
     }
@@ -184,9 +185,9 @@
     <p class="subtitle">Filtrez par thématique ou sélectionnez une piste</p>
 
     <div class="filters" role="group" aria-label="Filtrer par thématique">
-      <button class="filter-btn active" data-filter="all">Tous (6)</button>
+      <button class="filter-btn active" data-filter="all">Tous (9)</button>
       <button class="filter-btn" data-filter="ITC">ITC (4)</button>
-      <button class="filter-btn" data-filter="SII">SII (2)</button>
+      <button class="filter-btn" data-filter="SII">SII (5)</button>
     </div>
 
     <div class="now-playing">
@@ -197,43 +198,67 @@
     </div>
 
     <ul class="playlist" id="playlist">
+      <!-- ITC -->
       <li class="active" data-topic="ITC" data-src="Programmation_dynamique.m4a" data-title="Programmation dynamique">
-        <span>1. Programmation dynamique</span>
+        <span>Programmation dynamique</span>
         <span class="track-meta">
           <span class="badge badge-itc">ITC</span>
           <span class="duration">M4A</span>
         </span>
       </li>
       <li data-topic="ITC" data-src="Theorie_des_jeux.m4a" data-title="Théorie des jeux">
-        <span>2. Théorie des jeux</span>
+        <span>Théorie des jeux</span>
         <span class="track-meta">
           <span class="badge badge-itc">ITC</span>
           <span class="duration">M4A</span>
         </span>
       </li>
       <li data-topic="ITC" data-src="IA.m4a" data-title="IA">
-        <span>3. IA</span>
+        <span>IA</span>
         <span class="track-meta">
           <span class="badge badge-itc">ITC</span>
           <span class="duration">M4A</span>
         </span>
       </li>
       <li data-topic="ITC" data-src="SQL.m4a" data-title="SQL">
-        <span>4. SQL</span>
+        <span>SQL</span>
         <span class="track-meta">
           <span class="badge badge-itc">ITC</span>
           <span class="duration">M4A</span>
         </span>
       </li>
-      <li data-topic="SII" data-src="slci.m4a" data-title="SLCI">
-        <span>5. SLCI</span>
+
+      <!-- SII : présentations générales + série cours (12 épisodes) -->
+      <li data-topic="SII" data-src="slci.m4a" data-title="SII — Présentation SLCI">
+        <span>SII — Présentation SLCI</span>
         <span class="track-meta">
           <span class="badge badge-sii">SII</span>
           <span class="duration">M4A</span>
         </span>
       </li>
-      <li data-topic="SII" data-src="mecanique.m4a" data-title="Mécanique">
-        <span>6. Mécanique</span>
+      <li data-topic="SII" data-src="mecanique.m4a" data-title="SII — Présentation Mécanique">
+        <span>SII — Présentation Mécanique</span>
+        <span class="track-meta">
+          <span class="badge badge-sii">SII</span>
+          <span class="duration">M4A</span>
+        </span>
+      </li>
+      <li data-topic="SII" data-src="9_PFD.m4a" data-title="SII (9/12) — PFD">
+        <span>Ép. 9 — PFD</span>
+        <span class="track-meta">
+          <span class="badge badge-sii">SII</span>
+          <span class="duration">M4A</span>
+        </span>
+      </li>
+      <li data-topic="SII" data-src="10_energetique.m4a" data-title="SII (10/12) — Énergétique">
+        <span>Ép. 10 — Énergétique</span>
+        <span class="track-meta">
+          <span class="badge badge-sii">SII</span>
+          <span class="duration">M4A</span>
+        </span>
+      </li>
+      <li data-topic="SII" data-src="12_SLCI_perf.m4a" data-title="SII (12/12) — Performances des SLCI">
+        <span>Ép. 12 — Performances des SLCI</span>
         <span class="track-meta">
           <span class="badge badge-sii">SII</span>
           <span class="duration">M4A</span>
