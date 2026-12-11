@@ -15,76 +15,50 @@
       --sii: #34d399;
       --error: #f87171;
       --hover: #334155;
+      --locked: rgba(148, 163, 184, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
     }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
       margin: 0;
-      padding: 20px;
-      box-sizing: border-box;
+      padding: 28px 20px;
+      min-height: 100vh;
     }
 
-    .player-container {
+    .app-wrapper {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .top-panel {
       background-color: var(--card);
       border-radius: 16px;
-      padding: 28px;
-      width: 100%;
-      max-width: 560px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      padding: 24px 28px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      margin-bottom: 24px;
     }
 
     h1 {
-      font-size: 1.4rem;
-      margin: 0 0 6px 0;
+      font-size: 1.5rem;
+      margin: 0 0 4px 0;
     }
 
     .subtitle {
       color: var(--muted);
-      font-size: 0.9rem;
-      margin: 0 0 20px 0;
-    }
-
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-
-    .filter-btn {
-      background-color: var(--bg);
-      color: var(--muted);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 7px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-
-    .filter-btn:hover {
-      background-color: var(--hover);
-      color: var(--text);
-    }
-
-    .filter-btn.active {
-      background-color: var(--accent);
-      color: #0f172a;
-      border-color: var(--accent);
+      font-size: 0.92rem;
+      margin: 0 0 18px 0;
     }
 
     .now-playing {
       background-color: var(--bg);
-      padding: 16px;
+      padding: 16px 18px;
       border-radius: 12px;
-      margin-bottom: 20px;
     }
 
     .now-playing-label {
@@ -97,6 +71,7 @@
 
     #current-title {
       font-weight: 600;
+      font-size: 1.02rem;
       margin-bottom: 12px;
     }
 
@@ -111,6 +86,68 @@
       width: 100%;
     }
 
+    .columns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .columns {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .column-card {
+      background-color: var(--card);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .column-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .column-header.itc {
+      color: var(--itc);
+      background-color: rgba(129, 140, 248, 0.12);
+      border-left: 4px solid var(--itc);
+    }
+
+    .column-header.sii {
+      color: var(--sii);
+      background-color: rgba(52, 211, 153, 0.12);
+      border-left: 4px solid var(--sii);
+    }
+
+    .count-pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+
+    .sub-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 16px 0 6px 4px;
+    }
+
+    .sub-label:first-of-type {
+      margin-top: 4px;
+    }
+
     .playlist {
       list-style: none;
       padding: 0;
@@ -118,8 +155,8 @@
     }
 
     .playlist li {
-      padding: 12px 14px;
-      border-radius: 8px;
+      padding: 11px 14px;
+      border-radius: 10px;
       cursor: pointer;
       display: flex;
       justify-content: space-between;
@@ -129,150 +166,231 @@
       border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     }
 
-    .playlist li.hidden {
-      display: none;
-    }
-
     .playlist li:last-child {
       border-bottom: none;
     }
 
-    .playlist li:hover {
+    .playlist li:hover:not(.upcoming) {
       background-color: var(--hover);
     }
 
     .playlist li.active {
-      background-color: rgba(56, 189, 248, 0.15);
+      background-color: rgba(56, 189, 248, 0.16);
       color: var(--accent);
       font-weight: 600;
     }
 
-    .track-meta {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
+    .playlist li.upcoming {
+      background-color: var(--locked);
+      color: var(--muted);
+      opacity: 0.55;
+      cursor: not-allowed;
     }
 
-    .badge {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 999px;
-      letter-spacing: 0.03em;
+    .track-title {
+      display: block;
+      font-weight: 500;
     }
 
-    .badge-itc {
-      background-color: rgba(129, 140, 248, 0.18);
-      color: var(--itc);
-    }
-
-    .badge-sii {
-      background-color: rgba(52, 211, 153, 0.18);
-      color: var(--sii);
+    .track-sub {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 3px;
+      line-height: 1.35;
     }
 
     .duration {
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    .status-tag {
+      font-size: 0.72rem;
+      color: var(--muted);
+      background-color: rgba(148, 163, 184, 0.14);
+      padding: 3px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
     }
   </style>
 </head>
 <body>
 
-  <div class="player-container">
-    <h1>Podcasts</h1>
-    <p class="subtitle">Filtrez par thématique ou sélectionnez une piste</p>
+  <div class="app-wrapper">
+    <div class="top-panel">
+      <h1>Podcasts</h1>
+      <p class="subtitle">Deux colonnes dédiées : ITC à gauche, SII à droite</p>
 
-    <div class="filters" role="group" aria-label="Filtrer par thématique">
-      <button class="filter-btn active" data-filter="all">Tous (9)</button>
-      <button class="filter-btn" data-filter="ITC">ITC (4)</button>
-      <button class="filter-btn" data-filter="SII">SII (5)</button>
+      <div class="now-playing">
+        <div class="now-playing-label">Lecture en cours</div>
+        <div id="current-title">ITC — Programmation dynamique</div>
+        <audio id="audio-player" src="Programmation_dynamique.m4a" controls preload="metadata"></audio>
+        <div id="status-msg"></div>
+      </div>
     </div>
 
-    <div class="now-playing">
-      <div class="now-playing-label">Lecture en cours</div>
-      <div id="current-title">Programmation dynamique</div>
-      <audio id="audio-player" src="Programmation_dynamique.m4a" controls preload="metadata"></audio>
-      <div id="status-msg"></div>
+    <div class="columns" id="columns">
+      <!-- Colonne ITC -->
+      <section class="column-card" aria-label="Podcasts ITC">
+        <div class="column-header itc">
+          <span>ITC</span>
+          <span class="count-pill">4 épisodes</span>
+        </div>
+        <ul class="playlist">
+          <li class="active" data-src="Programmation_dynamique.m4a" data-title="ITC — Programmation dynamique">
+            <span class="track-title">Programmation dynamique</span>
+            <span class="duration">M4A</span>
+          </li>
+          <li data-src="Theorie_des_jeux.m4a" data-title="ITC — Théorie des jeux">
+            <span class="track-title">Théorie des jeux</span>
+            <span class="duration">M4A</span>
+          </li>
+          <li data-src="IA.m4a" data-title="ITC — IA">
+            <span class="track-title">IA</span>
+            <span class="duration">M4A</span>
+          </li>
+          <li data-src="SQL.m4a" data-title="ITC — SQL">
+            <span class="track-title">SQL</span>
+            <span class="duration">M4A</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Colonne SII -->
+      <section class="column-card" aria-label="Podcasts SII">
+        <div class="column-header sii">
+          <span>SII</span>
+          <span class="count-pill">3 / 12 cours publiés</span>
+        </div>
+
+        <div class="sub-label">Présentations générales</div>
+        <ul class="playlist">
+          <li data-src="slci.m4a" data-title="SII — Présentation SLCI">
+            <div>
+              <span class="track-title">Présentation SLCI</span>
+              <span class="track-sub">Présentation générale</span>
+            </div>
+            <span class="duration">M4A</span>
+          </li>
+          <li data-src="mecanique.m4a" data-title="SII — Présentation Mécanique">
+            <div>
+              <span class="track-title">Présentation Mécanique</span>
+              <span class="track-sub">Présentation générale</span>
+            </div>
+            <span class="duration">M4A</span>
+          </li>
+        </ul>
+
+        <div class="sub-label">Série cours SII (12 épisodes)</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">1. Analyse des systèmes</span>
+              <span class="track-sub">Matière d'œuvre, chaînes, exigences · SysML, écarts, modèles</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">2. Outils géométriques</span>
+              <span class="track-sub">Projection, produit scalaire, moment · Produit vectoriel, torseurs</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">3. Cinématique</span>
+              <span class="track-sub">Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">4. Transmissions</span>
+              <span class="track-sub">Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">5. Statique</span>
+              <span class="track-sub">PFS, leviers, centre de gravité · Stratégie d'isolement, stabilité</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">6. Frottement, hyperstatisme</span>
+              <span class="track-sub">Coulomb, arc-boutement · Degré h, liaisons équivalentes</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">7. Information numérique</span>
+              <span class="track-sub">Binaire, logique, machines à états · CAN, Shannon, Gray, réseaux</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">8. SLCI : modéliser</span>
+              <span class="track-sub">Boucle fermée, Laplace, 1er ordre · 2e ordre, Bode, identification</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+
+          <li data-src="9_PFD.m4a" data-title="SII (9/12) — Dynamique">
+            <div>
+              <span class="track-title">9. Dynamique</span>
+              <span class="track-sub">PFD, moment d'inertie, Huygens · Matrice d'inertie, gyroscopie, équilibrage</span>
+            </div>
+            <span class="duration">M4A</span>
+          </li>
+
+          <li data-src="10_energetique.m4a" data-title="SII (10/12) — Énergétique">
+            <div>
+              <span class="track-title">10. Énergétique</span>
+              <span class="track-sub">Puissance, TEC, rendement · Inertie équivalente, choix moteur</span>
+            </div>
+            <span class="duration">M4A</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">11. Puissance et RdM</span>
+              <span class="track-sub">Wh, MLI, moteur CC · Irréversibilité, traction, flexion</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+
+          <li data-src="12_SLCI_perf.m4a" data-title="SII (12/12) — SLCI : performances">
+            <div>
+              <span class="track-title">12. SLCI : performances</span>
+              <span class="track-sub">Stabilité, précision, P-I-D · Marges, correcteurs, non-linéarités</span>
+            </div>
+            <span class="duration">M4A</span>
+          </li>
+        </ul>
+      </section>
     </div>
-
-    <ul class="playlist" id="playlist">
-      <!-- ITC -->
-      <li class="active" data-topic="ITC" data-src="Programmation_dynamique.m4a" data-title="Programmation dynamique">
-        <span>Programmation dynamique</span>
-        <span class="track-meta">
-          <span class="badge badge-itc">ITC</span>
-          <span class="duration">M4A</span>
-        </span>
-      </li>
-      <li data-topic="ITC" data-src="Theorie_des_jeux.m4a" data-title="Théorie des jeux">
-        <span>Théorie des jeux</span>
-        <span class="track-meta">
-          <span class="badge badge-itc">ITC</span>
-          <span class="duration">M4A</span>
-        </span>
-      </li>
-      <li data-topic="ITC" data-src="IA.m4a" data-title="IA">
-        <span>IA</span>
-        <span class="track-meta">
-          <span class="badge badge-itc">ITC</span>
-          <span class="duration">M4A</span>
-        </span>
-      </li>
-      <li data-topic="ITC" data-src="SQL.m4a" data-title="SQL">
-        <span>SQL</span>
-        <span class="track-meta">
-          <span class="badge badge-itc">ITC</span>
-          <span class="duration">M4A</span>
-        </span>
-      </li>
-
-      <!-- SII : présentations générales + série cours (12 épisodes) -->
-      <li data-topic="SII" data-src="slci.m4a" data-title="SII — Présentation SLCI">
-        <span>SII — Présentation SLCI</span>
-        <span class="track-meta">
-          <span class="badge badge-sii">SII</span>
-          <span class="duration">M4A</span>
-        </span>
-      </li>
-      <li data-topic="SII" data-src="mecanique.m4a" data-title="SII — Présentation Mécanique">
-        <span>SII — Présentation Mécanique</span>
-        <span class="track-meta">
-          <span class="badge badge-sii">SII</span>
-          <span class="duration">M4A</span>
-        </span>
-      </li>
-      <li data-topic="SII" data-src="9_PFD.m4a" data-title="SII (9/12) — PFD">
-        <span>Ép. 9 — PFD</span>
-        <span class="track-meta">
-          <span class="badge badge-sii">SII</span>
-          <span class="duration">M4A</span>
-        </span>
-      </li>
-      <li data-topic="SII" data-src="10_energetique.m4a" data-title="SII (10/12) — Énergétique">
-        <span>Ép. 10 — Énergétique</span>
-        <span class="track-meta">
-          <span class="badge badge-sii">SII</span>
-          <span class="duration">M4A</span>
-        </span>
-      </li>
-      <li data-topic="SII" data-src="12_SLCI_perf.m4a" data-title="SII (12/12) — Performances des SLCI">
-        <span>Ép. 12 — Performances des SLCI</span>
-        <span class="track-meta">
-          <span class="badge badge-sii">SII</span>
-          <span class="duration">M4A</span>
-        </span>
-      </li>
-    </ul>
   </div>
 
   <script>
     const audioPlayer = document.getElementById('audio-player');
     const currentTitle = document.getElementById('current-title');
     const statusMsg = document.getElementById('status-msg');
-    const tracks = Array.from(document.querySelectorAll('#playlist li'));
-    const filterButtons = document.querySelectorAll('.filter-btn');
+    const tracks = Array.from(document.querySelectorAll('#columns li:not(.upcoming)'));
 
     function loadTrack(trackElement, autoPlay = false) {
       tracks.forEach(t => t.classList.remove('active'));
@@ -293,19 +411,6 @@
       }
     }
 
-    filterButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        filterButtons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-
-        const selectedTopic = btn.getAttribute('data-filter');
-        tracks.forEach((track) => {
-          const matches = selectedTopic === 'all' || track.getAttribute('data-topic') === selectedTopic;
-          track.classList.toggle('hidden', !matches);
-        });
-      });
-    });
-
     tracks.forEach((track) => {
       track.addEventListener('click', () => {
         loadTrack(track, true);
@@ -317,10 +422,9 @@
     });
 
     audioPlayer.addEventListener('ended', () => {
-      const visibleTracks = tracks.filter(t => !t.classList.contains('hidden'));
-      const currentIndex = visibleTracks.findIndex(t => t.classList.contains('active'));
-      if (currentIndex >= 0 && currentIndex < visibleTracks.length - 1) {
-        loadTrack(visibleTracks[currentIndex + 1], true);
+      const currentIndex = tracks.findIndex(t => t.classList.contains('active'));
+      if (currentIndex >= 0 && currentIndex < tracks.length - 1) {
+        loadTrack(tracks[currentIndex + 1], true);
       }
     });
   </script>
