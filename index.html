@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bibliothèque Audio - Podcasts</title>
-  <meta name="description" content="Podcasts de synthèse pour la CPGE : ITC (programmation dynamique, théorie des jeux, IA, SQL) et série de cours SII en 12 épisodes.">
+  <meta name="description" content="Podcasts de synthèse pour la CPGE : ITC (1A et 2A) et série de cours SII en 12 épisodes.">
   <script>(function(){try{if(localStorage.getItem('podcasts-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
   <style>
     /* Thème noir intense par défaut ; le mode clair est une option mémorisée */
@@ -279,6 +279,7 @@
       font-size: 0.8rem;
       color: var(--muted);
       flex-shrink: 0;
+      text-align: right;
     }
 
     .status-tag {
@@ -299,7 +300,7 @@
       <div class="head">
         <div>
           <h1>Podcasts</h1>
-          <p class="subtitle">Deux colonnes dédiées : ITC à gauche, SII à droite</p>
+          <p class="subtitle">Deux colonnes dédiées : ITC (1A &amp; 2A) à gauche, SII à droite</p>
         </div>
         <div class="tools">
           <a class="btn" href="https://siicpgeamansur.github.io/" title="Toutes les pages du site">← Catalogue</a>
@@ -313,8 +314,8 @@
 
       <div class="now-playing">
         <div class="now-playing-label">Lecture en cours</div>
-        <div id="current-title">ITC — Programmation dynamique</div>
-        <audio id="audio-player" src="Programmation_dynamique.m4a" controls preload="metadata"></audio>
+        <div id="current-title">ITC 2A (S2) — 9. Les nombres</div>
+        <audio id="audio-player" src="9_nombres.m4a" controls preload="metadata"></audio>
         <div id="status-msg"></div>
       </div>
     </div>
@@ -324,24 +325,92 @@
       <section class="column-card" aria-label="Podcasts ITC">
         <div class="column-header itc">
           <span>ITC</span>
-          <span class="count-pill">4 épisodes</span>
+          <span class="count-pill">1 / 10 épisodes publiés</span>
         </div>
+
+        <div class="sub-label">Partie 1A · S1 (Épisodes 1 à 7)</div>
         <ul class="playlist">
-          <li class="active" data-src="Programmation_dynamique.m4a" data-title="ITC — Programmation dynamique">
-            <span class="track-title">Programmation dynamique</span>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">1. Variables, boucles, fonctions</span>
+              <span class="track-sub">Langage Python (annexe) · S1</span>
+            </div>
+            <span class="status-tag">À venir · 25 min</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">2. Chercher</span>
+              <span class="track-sub">Recherche séquentielle, dictionnaire, dichotomie, exponentiation rapide · S1</span>
+            </div>
+            <span class="status-tag">À venir · 25 min</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">3. Boucles imbriquées et données</span>
+              <span class="track-sub">Structures séquentielles, modules et bibliothèques · S1</span>
+            </div>
+            <span class="status-tag">À venir · 25 min</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">4. Récursivité</span>
+              <span class="track-sub">Fonctions récursives · S1</span>
+            </div>
+            <span class="status-tag">À venir · 30 min</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">5. Gloutons</span>
+              <span class="track-sub">Algorithmes gloutons · S1</span>
+            </div>
+            <span class="status-tag">À venir · 25 min</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">6. Images</span>
+              <span class="track-sub">Matrices de pixels et images · S1</span>
+            </div>
+            <span class="status-tag">À venir · 25 min</span>
+          </li>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">7. Tris</span>
+              <span class="track-sub">Tris par insertion, sélection, fusion, rapide, comptage · S1</span>
+            </div>
+            <span class="status-tag">À venir · 30 min</span>
+          </li>
+        </ul>
+
+        <div class="sub-label">Partie 2A · S2 (Épisodes 8 à 10)</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">8. Prouver et mesurer</span>
+              <span class="track-sub">Méthodes de programmation et analyse des algorithmes · S2</span>
+            </div>
+            <span class="status-tag">À venir · 30 min</span>
+          </li>
+
+          <li class="active" data-src="9_nombres.m4a" data-title="ITC 2A (S2) — 9. Les nombres">
+            <div>
+              <span class="track-title">9. Les nombres</span>
+              <span class="track-sub">Représentation des nombres · S2 · 30 min</span>
+            </div>
             <span class="duration">M4A</span>
           </li>
-          <li data-src="Theorie_des_jeux.m4a" data-title="ITC — Théorie des jeux">
-            <span class="track-title">Théorie des jeux</span>
-            <span class="duration">M4A</span>
-          </li>
-          <li data-src="IA.m4a" data-title="ITC — IA">
-            <span class="track-title">IA</span>
-            <span class="duration">M4A</span>
-          </li>
-          <li data-src="SQL.m4a" data-title="ITC — SQL">
-            <span class="track-title">SQL</span>
-            <span class="duration">M4A</span>
+
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">10. Graphes</span>
+              <span class="track-sub">Bases des graphes, plus courts chemins · S2</span>
+            </div>
+            <span class="status-tag">À venir · 30 min</span>
           </li>
         </ul>
       </section>
@@ -350,7 +419,7 @@
       <section class="column-card" aria-label="Podcasts SII">
         <div class="column-header sii">
           <span>SII</span>
-          <span class="count-pill">9 / 12 cours publiés</span>
+          <span class="count-pill">8 / 12 cours publiés</span>
         </div>
 
         <div class="sub-label">Présentations générales</div>
@@ -397,12 +466,12 @@
             <span class="status-tag">À venir</span>
           </li>
 
-          <li class="4_transmission.m4a" data-title="SII (4/12) — Transmission">
+          <li class="upcoming" aria-disabled="true">
             <div>
               <span class="track-title">4. Transmissions</span>
               <span class="track-sub">Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="status-tag">À venir</span>
           </li>
 
           <li data-src="5_statique.m4a" data-title="SII (5/12) — Statique">
@@ -508,7 +577,7 @@
       statusMsg.textContent = `Fichier introuvable ou illisible : ${audioPlayer.getAttribute('src')}`;
     });
 
-    /* Lien direct vers un épisode : index.html#9_PFD charge 9_PFD.m4a */
+    /* Lien direct vers un épisode : index.html#9_nombres charge 9_nombres.m4a */
     function trackFromHash() {
       const id = decodeURIComponent(location.hash.slice(1));
       if (!id) return null;
