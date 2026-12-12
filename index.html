@@ -315,7 +315,7 @@
       <section class="column-card" aria-label="Podcasts ITC">
         <div class="column-header itc">
           <span>ITC</span>
-          <span class="count-pill">14 épisodes</span>
+          <span class="count-pill">14 épisodes + 1 culture</span>
         </div>
 
         <div class="sub-label">1re année · Semestre 1 (S1)</div>
@@ -427,16 +427,27 @@
             <span class="duration">27 min</span>
           </li>
         </ul>
+
+        <div class="sub-label">Culture</div>
+        <ul class="playlist">
+          <li id="ITC_culture_informaticiens" data-src="audio/ITC/ITC_culture_informaticiens.m4a" data-title="ITC — Culture : Informaticiens" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Informaticiens</span>
+              <span class="track-sub">Culture ITC</span>
+            </div>
+            <span class="duration">18 min</span>
+          </li>
+        </ul>
       </section>
 
       <!-- Colonne SII (fichiers dans audio/SII/) -->
       <section class="column-card" aria-label="Podcasts SII">
         <div class="column-header sii">
           <span>SII</span>
-          <span class="count-pill">12 cours + 2 présentations</span>
+          <span class="count-pill">12 cours + 5 hors série</span>
         </div>
 
-        <div class="sub-label">Présentations générales</div>
+        <div class="sub-label">Présentation générale</div>
         <ul class="playlist">
           <li id="SII_presentation_SLCI" data-src="audio/SII/SII_presentation_SLCI.m4a" data-title="SII — Présentation SLCI" tabindex="0" role="button">
             <div>
@@ -445,12 +456,37 @@
             </div>
             <span class="duration">19 min</span>
           </li>
-          <li id="SII_presentation_mecanique" data-src="audio/SII/SII_presentation_mecanique.m4a" data-title="SII — Présentation Mécanique" tabindex="0" role="button">
+        </ul>
+
+        <div class="sub-label">Culture</div>
+        <ul class="playlist">
+          <li id="SII_culture_torseur" data-src="audio/SII/SII_culture_torseur.m4a" data-title="SII — Culture : Torseur" tabindex="0" role="button">
             <div>
-              <span class="track-title">Présentation Mécanique</span>
-              <span class="track-sub">Présentation générale du domaine Mécanique</span>
+              <span class="track-title">Torseur</span>
+              <span class="track-sub">Culture SII</span>
             </div>
             <span class="duration">21 min</span>
+          </li>
+          <li id="SII_culture_capteurs" data-src="audio/SII/SII_culture_capteurs.m4a" data-title="SII — Culture : Capteurs" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Capteurs</span>
+              <span class="track-sub">Culture SII</span>
+            </div>
+            <span class="duration">27 min</span>
+          </li>
+          <li id="SII_culture_conversion_electrique" data-src="audio/SII/SII_culture_conversion_electrique.m4a" data-title="SII — Culture : Conversion électrique" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Conversion électrique</span>
+              <span class="track-sub">Culture SII</span>
+            </div>
+            <span class="duration">18 min</span>
+          </li>
+          <li id="SII_culture_ingenieurs" data-src="audio/SII/SII_culture_ingenieurs.m4a" data-title="SII — Culture : Ingénieurs" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Ingénieurs</span>
+              <span class="track-sub">Culture SII</span>
+            </div>
+            <span class="duration">25 min</span>
           </li>
         </ul>
 
@@ -542,7 +578,7 @@
               <span class="track-title">12. SLCI : performances</span>
               <span class="track-sub">Stabilité, précision, P-I-D · Marges, correcteurs, non-linéarités</span>
             </div>
-            <span class="duration">18 min</span>
+            <span class="duration">12 min</span>
           </li>
         </ul>
       </section>
@@ -556,7 +592,7 @@
     const tracks = Array.from(document.querySelectorAll('#columns li[data-src]'));
 
     /* Anciens noms de fichiers (avant le rangement dans audio/) : les liens déjà partagés restent valides */
-    const ANCIENS = {"Programmation_dynamique": "ITC_2A_1_programmation_dynamique", "Theorie_des_jeux": "ITC_2A_2_theorie_des_jeux", "IA": "ITC_2A_3_IA", "SQL": "ITC_2A_4_SQL", "slci": "SII_presentation_SLCI", "mecanique": "SII_presentation_mecanique", "1_analyse_systemes": "SII_1A_1_analyse_systemes", "2_outils_geometriques": "SII_1A_2_outils_geometriques", "3_cinematique": "SII_1A_3_cinematique", "4_transmission": "SII_1A_4_transmissions", "5_statique": "SII_1A_5_statique", "6_frottements_hyperstatisme": "SII_1A_6_frottement_hyperstatisme", "7_info_num": "SII_1A_7_information_numerique", "8_SLCI_modeliser": "SII_1A_8_SLCI_modeliser", "9_PFD": "SII_2A_9_dynamique_PFD", "10_energetique": "SII_2A_10_energetique", "11_puissance_RdM": "SII_2A_11_puissance_RdM", "12_SLCI_perf": "SII_2A_12_SLCI_performances"};
+    const ANCIENS = {"Programmation_dynamique": "ITC_2A_1_programmation_dynamique", "Theorie_des_jeux": "ITC_2A_2_theorie_des_jeux", "IA": "ITC_2A_3_IA", "SQL": "ITC_2A_4_SQL", "slci": "SII_presentation_SLCI", "mecanique": "SII_culture_torseur", "1_analyse_systemes": "SII_1A_1_analyse_systemes", "2_outils_geometriques": "SII_1A_2_outils_geometriques", "3_cinematique": "SII_1A_3_cinematique", "4_transmission": "SII_1A_4_transmissions", "5_statique": "SII_1A_5_statique", "6_frottements_hyperstatisme": "SII_1A_6_frottement_hyperstatisme", "7_info_num": "SII_1A_7_information_numerique", "8_SLCI_modeliser": "SII_1A_8_SLCI_modeliser", "9_PFD": "SII_2A_9_dynamique_PFD", "10_energetique": "SII_2A_10_energetique", "11_puissance_RdM": "SII_2A_11_puissance_RdM", "12_SLCI_perf": "SII_2A_12_SLCI_performances", "SII_presentation_mecanique": "SII_culture_torseur"};
 
     function loadTrack(trackElement, autoPlay = false) {
       tracks.forEach(t => t.classList.remove('active'));

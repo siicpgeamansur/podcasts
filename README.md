@@ -12,7 +12,7 @@ Le lecteur s'affiche en **thème noir** par défaut ; le bouton « Mode clair »
 Chaque épisode a un **lien direct** : ajouter `#` suivi du nom du fichier sans extension, par exemple
 [`https://siicpgeamansur.github.io/podcasts/#SII_2A_9_dynamique_PFD`](https://siicpgeamansur.github.io/podcasts/#SII_2A_9_dynamique_PFD).
 Ces liens sont utilisés par la [page d'accueil du site](https://siicpgeamansur.github.io/?d=podcasts).
-Les anciens liens (`#9_PFD`, `#slci`…) restent valides : le lecteur les redirige vers le nouveau nom.
+Les anciens liens (`#9_PFD`, `#slci`, `#mecanique`…) restent valides : le lecteur les redirige vers le nouveau nom.
 
 ## Nommage des fichiers
 
@@ -25,7 +25,10 @@ audio/<TYPE>/<TYPE>_<ANNÉE>_<n>_<nom>.m4a
 * `n` : numéro de l'épisode (sans zéro devant) ;
 * `nom` : nom court, sans accent ni espace.
 
-Les deux présentations générales SII, hors série et hors année, s'appellent `SII_presentation_<domaine>.m4a`.
+Hors série et hors année :
+
+* épisodes de culture : `<TYPE>_culture_<nom>.m4a` ;
+* présentation générale SII : `SII_presentation_SLCI.m4a`.
 
 ## Épisodes
 
@@ -49,11 +52,19 @@ Les deux présentations générales SII, hors série et hors année, s'appellent
 * **3. Intelligence artificielle** (`ITC_2A_3_IA.m4a`)
 * **4. Bases de données (SQL)** (`ITC_2A_4_SQL.m4a`)
 
+#### Culture
+* **Informaticiens** (`ITC_culture_informaticiens.m4a`)
+
 ### SII (Sciences industrielles de l'ingénieur)
 
-#### Présentations générales
+#### Présentation générale
 * **Présentation SLCI** (`SII_presentation_SLCI.m4a`)
-* **Présentation Mécanique** (`SII_presentation_mecanique.m4a`)
+
+#### Culture
+* **Torseur** (`SII_culture_torseur.m4a`)
+* **Capteurs** (`SII_culture_capteurs.m4a`)
+* **Conversion électrique** (`SII_culture_conversion_electrique.m4a`)
+* **Ingénieurs** (`SII_culture_ingenieurs.m4a`)
 
 #### Série de cours (12 épisodes)
 * **1. Analyse des systèmes** (`SII_1A_1_analyse_systemes.m4a`)
@@ -97,9 +108,13 @@ Les deux présentations générales SII, hors série et hors année, s'appellent
     │   ├── ITC_2A_2_theorie_des_jeux.m4a
     │   ├── ITC_2A_3_IA.m4a
     │   ├── ITC_2A_4_SQL.m4a
+    │   ├── ITC_culture_informaticiens.m4a
     └── SII/
         ├── SII_presentation_SLCI.m4a
-        ├── SII_presentation_mecanique.m4a
+        ├── SII_culture_torseur.m4a
+        ├── SII_culture_capteurs.m4a
+        ├── SII_culture_conversion_electrique.m4a
+        ├── SII_culture_ingenieurs.m4a
         ├── SII_1A_1_analyse_systemes.m4a
         ├── SII_1A_2_outils_geometriques.m4a
         ├── SII_1A_3_cinematique.m4a
