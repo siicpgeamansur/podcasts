@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bibliothèque Audio - Podcasts</title>
-  <meta name="description" content="Podcasts de synthèse pour la CPGE : ITC (1re année S1-S2, 2e année S3) et série de cours SII en 12 épisodes.">
+  <meta name="description" content="Podcasts de synthèse pour la CPGE : ITC (1re année S1-S2, 2e année S3) et série de cours SII en 12 épisodes (1re et 2e année).">
   <script>(function(){try{if(localStorage.getItem('podcasts-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
   <style>
     /* Thème noir intense par défaut ; le mode clair est une option mémorisée */
@@ -244,7 +244,12 @@
       border-bottom: none;
     }
 
-    .playlist li:hover:not(.upcoming) {
+    .playlist li:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+
+    .playlist li:hover {
       background-color: var(--hover);
     }
 
@@ -254,12 +259,6 @@
       font-weight: 600;
     }
 
-    .playlist li.upcoming {
-      background-color: var(--locked);
-      color: var(--muted);
-      opacity: 0.55;
-      cursor: not-allowed;
-    }
 
     .track-title {
       display: block;
@@ -282,15 +281,6 @@
       text-align: right;
     }
 
-    .status-tag {
-      font-size: 0.72rem;
-      color: var(--muted);
-      background-color: var(--locked);
-      border: 1px solid var(--line);
-      padding: 3px 8px;
-      border-radius: 999px;
-      flex-shrink: 0;
-    }
   </style>
 </head>
 <body>
@@ -300,7 +290,7 @@
       <div class="head">
         <div>
           <h1>Podcasts</h1>
-          <p class="subtitle">Deux colonnes dédiées : ITC (1re et 2e année) à gauche, SII à droite</p>
+          <p class="subtitle">ITC à gauche, SII à droite · 1re et 2e année</p>
         </div>
         <div class="tools">
           <a class="btn" href="https://siicpgeamansur.github.io/" title="Toutes les pages du site">← Catalogue</a>
@@ -314,260 +304,245 @@
 
       <div class="now-playing">
         <div class="now-playing-label">Lecture en cours</div>
-        <div id="current-title">ITC 1A (S2) — 9. Les nombres</div>
-        <audio id="audio-player" src="ITC_1A_9_representation_nombres.m4a" controls preload="metadata"></audio>
+        <div id="current-title">ITC 1A (S1) — 1. Variables, boucles, fonctions</div>
+        <audio id="audio-player" src="audio/ITC/ITC_1A_1_variables_boucles_fonctions.m4a" controls preload="metadata"></audio>
         <div id="status-msg"></div>
       </div>
     </div>
 
     <div class="columns" id="columns">
-      <!-- Colonne ITC -->
+      <!-- Colonne ITC (fichiers dans audio/ITC/) -->
       <section class="column-card" aria-label="Podcasts ITC">
         <div class="column-header itc">
           <span>ITC</span>
-          <span class="count-pill">5 / 14 épisodes publiés</span>
+          <span class="count-pill">14 épisodes</span>
         </div>
 
         <div class="sub-label">1re année · Semestre 1 (S1)</div>
         <ul class="playlist">
-          <li class="upcoming" aria-disabled="true">
+          <li id="ITC_1A_1_variables_boucles_fonctions" data-src="audio/ITC/ITC_1A_1_variables_boucles_fonctions.m4a" data-title="ITC 1A (S1) — 1. Variables, boucles, fonctions" tabindex="0" role="button">
             <div>
               <span class="track-title">1. Variables, boucles, fonctions</span>
               <span class="track-sub">Langage Python (annexe) · S1</span>
             </div>
-            <span class="status-tag">À venir · 25 min</span>
+            <span class="duration">20 min</span>
           </li>
-
-          <li class="ITC_1A_2_chercher.m4a" data-title="ITC 1A (S1) — 2. Chercher">
+          <li id="ITC_1A_2_chercher" data-src="audio/ITC/ITC_1A_2_chercher.m4a" data-title="ITC 1A (S1) — 2. Chercher" tabindex="0" role="button">
             <div>
               <span class="track-title">2. Chercher</span>
               <span class="track-sub">Recherche séquentielle, dictionnaire, dichotomie, exponentiation rapide · S1</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">16 min</span>
           </li>
-
-          <li class="upcoming" aria-disabled="true">
+          <li id="ITC_1A_3_boucles_imbriquees" data-src="audio/ITC/ITC_1A_3_boucles_imbriquees.m4a" data-title="ITC 1A (S1) — 3. Boucles imbriquées et données" tabindex="0" role="button">
             <div>
               <span class="track-title">3. Boucles imbriquées et données</span>
               <span class="track-sub">Structures séquentielles, modules et bibliothèques · S1</span>
             </div>
-            <span class="status-tag">À venir · 25 min</span>
+            <span class="duration">13 min</span>
           </li>
-
-          <li data-src="ITC_1A_4_recursivite.m4a" data-title="ITC 1A (S1) — 4. Récursivité">
+          <li id="ITC_1A_4_recursivite" data-src="audio/ITC/ITC_1A_4_recursivite.m4a" data-title="ITC 1A (S1) — 4. Récursivité" tabindex="0" role="button">
             <div>
               <span class="track-title">4. Récursivité</span>
               <span class="track-sub">Fonctions récursives · S1</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">22 min</span>
           </li>
-
-          <li data-src="ITC_1A_5_gloutons.m4a" data-title="ITC 1A (S1) — 5. Gloutons">
+          <li id="ITC_1A_5_gloutons" data-src="audio/ITC/ITC_1A_5_gloutons.m4a" data-title="ITC 1A (S1) — 5. Gloutons" tabindex="0" role="button">
             <div>
               <span class="track-title">5. Gloutons</span>
               <span class="track-sub">Algorithmes gloutons · S1</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">20 min</span>
           </li>
-
-          <li data-src="ITC_1A_6_images.m4a" data-title="ITC 1A (S1) — 6. Images">
+          <li id="ITC_1A_6_images" data-src="audio/ITC/ITC_1A_6_images.m4a" data-title="ITC 1A (S1) — 6. Images" tabindex="0" role="button">
             <div>
               <span class="track-title">6. Images</span>
               <span class="track-sub">Matrices de pixels et images · S1</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">17 min</span>
           </li>
-
-          <li data-src="ITC_1A_7_tris.m4a" data-title="ITC 1A (S1) — 7. Tris">
+          <li id="ITC_1A_7_tris" data-src="audio/ITC/ITC_1A_7_tris.m4a" data-title="ITC 1A (S1) — 7. Tris" tabindex="0" role="button">
             <div>
               <span class="track-title">7. Tris</span>
               <span class="track-sub">Tris par insertion, sélection, fusion, rapide, comptage · S1</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">17 min</span>
           </li>
         </ul>
 
         <div class="sub-label">1re année · Semestre 2 (S2)</div>
         <ul class="playlist">
-          <li class="upcoming" aria-disabled="true">
+          <li id="ITC_1A_8_prouver_mesurer" data-src="audio/ITC/ITC_1A_8_prouver_mesurer.m4a" data-title="ITC 1A (S2) — 8. Prouver et mesurer" tabindex="0" role="button">
             <div>
               <span class="track-title">8. Prouver et mesurer</span>
               <span class="track-sub">Méthodes de programmation et analyse des algorithmes · S2</span>
             </div>
-            <span class="status-tag">À venir · 30 min</span>
+            <span class="duration">25 min</span>
           </li>
-
-          <li class="active" data-src="ITC_1A_9_representation_nombres.m4a" data-title="ITC 1A (S2) — 9. Les nombres">
+          <li id="ITC_1A_9_representation_nombres" data-src="audio/ITC/ITC_1A_9_representation_nombres.m4a" data-title="ITC 1A (S2) — 9. Les nombres" tabindex="0" role="button">
             <div>
               <span class="track-title">9. Les nombres</span>
-              <span class="track-sub">Représentation des nombres · S2 · 30 min</span>
+              <span class="track-sub">Représentation des nombres · S2</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">21 min</span>
           </li>
-
-          <li data-src="ITC_1A_10_graphes.m4a" data-title="ITC 1A (S2) — 10. Graphes">
+          <li id="ITC_1A_10_graphes" data-src="audio/ITC/ITC_1A_10_graphes.m4a" data-title="ITC 1A (S2) — 10. Graphes" tabindex="0" role="button">
             <div>
               <span class="track-title">10. Graphes</span>
               <span class="track-sub">Bases des graphes, plus courts chemins · S2</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">16 min</span>
           </li>
         </ul>
 
         <div class="sub-label">2e année · Semestre 3 (S3)</div>
         <ul class="playlist">
-          <li data-src="Programmation_dynamique.m4a" data-title="ITC 2A (S3) — Programmation dynamique">
+          <li id="ITC_2A_1_programmation_dynamique" data-src="audio/ITC/ITC_2A_1_programmation_dynamique.m4a" data-title="ITC 2A (S3) — 1. Programmation dynamique" tabindex="0" role="button">
             <div>
-              <span class="track-title">Programmation dynamique</span>
-              <span class="track-sub">2e année · S3</span>
+              <span class="track-title">1. Programmation dynamique</span>
+              <span class="track-sub">Synthèse du chapitre · S3</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">23 min</span>
           </li>
-          <li data-src="Theorie_des_jeux.m4a" data-title="ITC 2A (S3) — Théorie des jeux">
+          <li id="ITC_2A_2_theorie_des_jeux" data-src="audio/ITC/ITC_2A_2_theorie_des_jeux.m4a" data-title="ITC 2A (S3) — 2. Théorie des jeux" tabindex="0" role="button">
             <div>
-              <span class="track-title">Théorie des jeux</span>
-              <span class="track-sub">2e année · S3</span>
+              <span class="track-title">2. Théorie des jeux</span>
+              <span class="track-sub">Synthèse du chapitre · S3</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">30 min</span>
           </li>
-          <li data-src="IA.m4a" data-title="ITC 2A (S3) — IA">
+          <li id="ITC_2A_3_IA" data-src="audio/ITC/ITC_2A_3_IA.m4a" data-title="ITC 2A (S3) — 3. Intelligence artificielle" tabindex="0" role="button">
             <div>
-              <span class="track-title">IA</span>
-              <span class="track-sub">2e année · S3</span>
+              <span class="track-title">3. Intelligence artificielle</span>
+              <span class="track-sub">Synthèse du chapitre · S3</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">21 min</span>
           </li>
-          <li data-src="SQL.m4a" data-title="ITC 2A (S3) — SQL">
+          <li id="ITC_2A_4_SQL" data-src="audio/ITC/ITC_2A_4_SQL.m4a" data-title="ITC 2A (S3) — 4. Bases de données (SQL)" tabindex="0" role="button">
             <div>
-              <span class="track-title">SQL</span>
-              <span class="track-sub">2e année · S3</span>
+              <span class="track-title">4. Bases de données (SQL)</span>
+              <span class="track-sub">Synthèse du chapitre · S3</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">27 min</span>
           </li>
         </ul>
       </section>
 
-      <!-- Colonne SII -->
+      <!-- Colonne SII (fichiers dans audio/SII/) -->
       <section class="column-card" aria-label="Podcasts SII">
         <div class="column-header sii">
           <span>SII</span>
-          <span class="count-pill">12 / 12 cours publiés</span>
+          <span class="count-pill">12 cours + 2 présentations</span>
         </div>
 
         <div class="sub-label">Présentations générales</div>
         <ul class="playlist">
-          <li data-src="slci.m4a" data-title="SII — Présentation SLCI">
+          <li id="SII_presentation_SLCI" data-src="audio/SII/SII_presentation_SLCI.m4a" data-title="SII — Présentation SLCI" tabindex="0" role="button">
             <div>
               <span class="track-title">Présentation SLCI</span>
-              <span class="track-sub">Présentation générale</span>
+              <span class="track-sub">Présentation générale du domaine SLCI</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">19 min</span>
           </li>
-          <li data-src="mecanique.m4a" data-title="SII — Présentation Mécanique">
+          <li id="SII_presentation_mecanique" data-src="audio/SII/SII_presentation_mecanique.m4a" data-title="SII — Présentation Mécanique" tabindex="0" role="button">
             <div>
               <span class="track-title">Présentation Mécanique</span>
-              <span class="track-sub">Présentation générale</span>
+              <span class="track-sub">Présentation générale du domaine Mécanique</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">21 min</span>
           </li>
         </ul>
 
-        <div class="sub-label">Série cours SII (12 épisodes)</div>
+        <div class="sub-label">Série de cours · 1re année (épisodes 1 à 8)</div>
         <ul class="playlist">
-          <li class="1_analyse_systemes.m4a" data-title="SII (1/12) — Analyse des systèmes">
+          <li id="SII_1A_1_analyse_systemes" data-src="audio/SII/SII_1A_1_analyse_systemes.m4a" data-title="SII 1A (1/12) — Analyse des systèmes" tabindex="0" role="button">
             <div>
               <span class="track-title">1. Analyse des systèmes</span>
-              <span class="track-sub">Matière d'œuvre, chaînes, exigences · SysML, écarts, modèles</span>
+              <span class="track-sub">Matière d&#x27;œuvre, chaînes, exigences · SysML, écarts, modèles</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">16 min</span>
           </li>
-
-          <li class="2_outils_geometriques.m4a" data-title="SII (2/12) — Outils géométriques">
+          <li id="SII_1A_2_outils_geometriques" data-src="audio/SII/SII_1A_2_outils_geometriques.m4a" data-title="SII 1A (2/12) — Outils géométriques" tabindex="0" role="button">
             <div>
               <span class="track-title">2. Outils géométriques</span>
               <span class="track-sub">Projection, produit scalaire, moment · Produit vectoriel, torseurs</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">22 min</span>
           </li>
-
-          <li data-src="3_cinematique.m4a" data-title="SII (3/12) — Cinématique">
+          <li id="SII_1A_3_cinematique" data-src="audio/SII/SII_1A_3_cinematique.m4a" data-title="SII 1A (3/12) — Cinématique" tabindex="0" role="button">
             <div>
               <span class="track-title">3. Cinématique</span>
               <span class="track-sub">Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">25 min</span>
           </li>
-
-          <li data-src="4_transmission.m4a" data-title="SII (4/12) — Transmission">
+          <li id="SII_1A_4_transmissions" data-src="audio/SII/SII_1A_4_transmissions.m4a" data-title="SII 1A (4/12) — Transmissions" tabindex="0" role="button">
             <div>
               <span class="track-title">4. Transmissions</span>
               <span class="track-sub">Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">25 min</span>
           </li>
-
-          <li data-src="5_statique.m4a" data-title="SII (5/12) — Statique">
+          <li id="SII_1A_5_statique" data-src="audio/SII/SII_1A_5_statique.m4a" data-title="SII 1A (5/12) — Statique" tabindex="0" role="button">
             <div>
               <span class="track-title">5. Statique</span>
-              <span class="track-sub">PFS, leviers, centre de gravité · Stratégie d'isolement, stabilité</span>
+              <span class="track-sub">PFS, leviers, centre de gravité · Stratégie d&#x27;isolement, stabilité</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">15 min</span>
           </li>
-
-          <li data-src="6_frottements_hyperstatisme.m4a" data-title="SII (6/12) — Frottement, hyperstatisme">
+          <li id="SII_1A_6_frottement_hyperstatisme" data-src="audio/SII/SII_1A_6_frottement_hyperstatisme.m4a" data-title="SII 1A (6/12) — Frottement, hyperstatisme" tabindex="0" role="button">
             <div>
               <span class="track-title">6. Frottement, hyperstatisme</span>
               <span class="track-sub">Coulomb, arc-boutement · Degré h, liaisons équivalentes</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">23 min</span>
           </li>
-
-          <li data-src="7_info_num.m4a" data-title="SII (7/12) — Information numérique">
+          <li id="SII_1A_7_information_numerique" data-src="audio/SII/SII_1A_7_information_numerique.m4a" data-title="SII 1A (7/12) — Information numérique" tabindex="0" role="button">
             <div>
               <span class="track-title">7. Information numérique</span>
               <span class="track-sub">Binaire, logique, machines à états · CAN, Shannon, Gray, réseaux</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">25 min</span>
           </li>
-
-          <li data-src="8_SLCI_modeliser.m4a" data-title="SII (8/12) — SLCI : modéliser">
+          <li id="SII_1A_8_SLCI_modeliser" data-src="audio/SII/SII_1A_8_SLCI_modeliser.m4a" data-title="SII 1A (8/12) — SLCI : modéliser" tabindex="0" role="button">
             <div>
               <span class="track-title">8. SLCI : modéliser</span>
               <span class="track-sub">Boucle fermée, Laplace, 1er ordre · 2e ordre, Bode, identification</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">18 min</span>
           </li>
+        </ul>
 
-          <li data-src="9_PFD.m4a" data-title="SII (9/12) — Dynamique">
+        <div class="sub-label">Série de cours · 2e année (épisodes 9 à 12)</div>
+        <ul class="playlist">
+          <li id="SII_2A_9_dynamique_PFD" data-src="audio/SII/SII_2A_9_dynamique_PFD.m4a" data-title="SII 2A (9/12) — Dynamique (PFD)" tabindex="0" role="button">
             <div>
-              <span class="track-title">9. Dynamique</span>
-              <span class="track-sub">PFD, moment d'inertie, Huygens · Matrice d'inertie, gyroscopie, équilibrage</span>
+              <span class="track-title">9. Dynamique (PFD)</span>
+              <span class="track-sub">PFD, moment d&#x27;inertie, Huygens · Matrice d&#x27;inertie, gyroscopie, équilibrage</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">17 min</span>
           </li>
-
-          <li data-src="10_energetique.m4a" data-title="SII (10/12) — Énergétique">
+          <li id="SII_2A_10_energetique" data-src="audio/SII/SII_2A_10_energetique.m4a" data-title="SII 2A (10/12) — Énergétique" tabindex="0" role="button">
             <div>
               <span class="track-title">10. Énergétique</span>
               <span class="track-sub">Puissance, TEC, rendement · Inertie équivalente, choix moteur</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">13 min</span>
           </li>
-
-          <li data-src="11_puissance_RdM.m4a" data-title="SII (11/12) — Puissance et RdM">
+          <li id="SII_2A_11_puissance_RdM" data-src="audio/SII/SII_2A_11_puissance_RdM.m4a" data-title="SII 2A (11/12) — Puissance et RdM" tabindex="0" role="button">
             <div>
               <span class="track-title">11. Puissance et RdM</span>
               <span class="track-sub">Wh, MLI, moteur CC · Irréversibilité, traction, flexion</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">25 min</span>
           </li>
-
-          <li data-src="12_SLCI_perf.m4a" data-title="SII (12/12) — SLCI : performances">
+          <li id="SII_2A_12_SLCI_performances" data-src="audio/SII/SII_2A_12_SLCI_performances.m4a" data-title="SII 2A (12/12) — SLCI : performances" tabindex="0" role="button">
             <div>
               <span class="track-title">12. SLCI : performances</span>
               <span class="track-sub">Stabilité, précision, P-I-D · Marges, correcteurs, non-linéarités</span>
             </div>
-            <span class="duration">M4A</span>
+            <span class="duration">18 min</span>
           </li>
         </ul>
       </section>
@@ -578,18 +553,18 @@
     const audioPlayer = document.getElementById('audio-player');
     const currentTitle = document.getElementById('current-title');
     const statusMsg = document.getElementById('status-msg');
-    const tracks = Array.from(document.querySelectorAll('#columns li:not(.upcoming)'));
+    const tracks = Array.from(document.querySelectorAll('#columns li[data-src]'));
+
+    /* Anciens noms de fichiers (avant le rangement dans audio/) : les liens déjà partagés restent valides */
+    const ANCIENS = {"Programmation_dynamique": "ITC_2A_1_programmation_dynamique", "Theorie_des_jeux": "ITC_2A_2_theorie_des_jeux", "IA": "ITC_2A_3_IA", "SQL": "ITC_2A_4_SQL", "slci": "SII_presentation_SLCI", "mecanique": "SII_presentation_mecanique", "1_analyse_systemes": "SII_1A_1_analyse_systemes", "2_outils_geometriques": "SII_1A_2_outils_geometriques", "3_cinematique": "SII_1A_3_cinematique", "4_transmission": "SII_1A_4_transmissions", "5_statique": "SII_1A_5_statique", "6_frottements_hyperstatisme": "SII_1A_6_frottement_hyperstatisme", "7_info_num": "SII_1A_7_information_numerique", "8_SLCI_modeliser": "SII_1A_8_SLCI_modeliser", "9_PFD": "SII_2A_9_dynamique_PFD", "10_energetique": "SII_2A_10_energetique", "11_puissance_RdM": "SII_2A_11_puissance_RdM", "12_SLCI_perf": "SII_2A_12_SLCI_performances"};
 
     function loadTrack(trackElement, autoPlay = false) {
       tracks.forEach(t => t.classList.remove('active'));
       trackElement.classList.add('active');
 
-      const src = trackElement.getAttribute('data-src');
-      const title = trackElement.getAttribute('data-title');
-
       statusMsg.textContent = '';
-      currentTitle.textContent = title;
-      audioPlayer.src = src;
+      currentTitle.textContent = trackElement.dataset.title;
+      audioPlayer.src = trackElement.dataset.src;
       audioPlayer.load();
 
       if (autoPlay) {
@@ -599,9 +574,15 @@
       }
     }
 
+    function choisir(track) {
+      loadTrack(track, true);
+      history.replaceState(null, '', '#' + track.id);
+    }
+
     tracks.forEach((track) => {
-      track.addEventListener('click', () => {
-        loadTrack(track, true);
+      track.addEventListener('click', () => choisir(track));
+      track.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); choisir(track); }
       });
     });
 
@@ -609,14 +590,20 @@
       statusMsg.textContent = `Fichier introuvable ou illisible : ${audioPlayer.getAttribute('src')}`;
     });
 
-    /* Lien direct vers un épisode : index.html#ITC_1A_9_representation_nombres charge ITC_1A_9_representation_nombres.m4a */
+    /* Lien direct vers un épisode : index.html#SII_2A_9_dynamique_PFD (nom du fichier sans extension) */
     function trackFromHash() {
-      const id = decodeURIComponent(location.hash.slice(1));
+      let id = decodeURIComponent(location.hash.slice(1));
       if (!id) return null;
-      return tracks.find(t => t.getAttribute('data-src').replace(/\.m4a$/, '') === id) || null;
+      id = ANCIENS[id] || id;
+      return tracks.find(t => t.id === id) || null;
     }
     const linked = trackFromHash();
-    if (linked) loadTrack(linked);
+    if (linked) {
+      loadTrack(linked);
+      linked.scrollIntoView({ block: 'center' });
+    } else {
+      loadTrack(tracks[0]);
+    }
     window.addEventListener('hashchange', () => {
       const t = trackFromHash();
       if (t) loadTrack(t);
@@ -642,10 +629,11 @@
     });
     syncTheme();
 
+    /* Enchaînement automatique sur l'épisode suivant */
     audioPlayer.addEventListener('ended', () => {
       const currentIndex = tracks.findIndex(t => t.classList.contains('active'));
       if (currentIndex >= 0 && currentIndex < tracks.length - 1) {
-        loadTrack(tracks[currentIndex + 1], true);
+        choisir(tracks[currentIndex + 1]);
       }
     });
   </script>
