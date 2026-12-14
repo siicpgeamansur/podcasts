@@ -26,7 +26,7 @@ Chaque épisode a un **lien direct** : ajouter `#` suivi du nom du fichier sans 
 
 Ces liens sont utilisés par la [page d'accueil du site](https://siicpgeamansur.github.io/?d=podcasts).
 
-Les anciens liens (`#9_PFD`, `#slci`, `#mecanique`…) restent valides : le lecteur les redirige vers le nouveau nom.
+Les anciens liens (`#9_PFD`, `#slci`, `#SII_presentation_SLCI`, `#mecanique`…) restent valides : le lecteur les redirige vers le nouveau nom.
 
 
 
@@ -58,7 +58,7 @@ Hors série et hors année :
 
 - épisodes de culture : `<TYPE>_culture_<nom>.m4a` ;
 
-- présentation générale SII : `SII_presentation_SLCI.m4a`.
+- introductions SII : `SII_introduction_<nom>.m4a`.
 
 
 
@@ -118,23 +118,11 @@ Hors série et hors année :
 
 
 
-#### Présentation générale
+#### Introductions
 
-- **Présentation SLCI** (`SII_presentation_SLCI.m4a`)
+- **Introduction SLCI** (`SII_introduction_slci.m4a`)
 
-
-
-#### Culture
-
-- **Torseur** (`SII_culture_torseur.m4a`)
-
-- **Capteurs** (`SII_culture_capteurs.m4a`)
-
-- **Conversion électrique** (`SII_culture_conversion_electrique.m4a`)
-
-- **Ingénieurs** (`SII_culture_ingenieurs.m4a`)
-
-- **Incertitudes de mesure** (`SII_culture_incertitudes_mesure.m4a`)
+- **Introduction Mécanique** (`SII_introduction_mecanique.m4a`)
 
 
 
@@ -163,6 +151,20 @@ Hors série et hors année :
 - **11. Puissance et RdM** (`SII_2A_11_puissance_RdM.m4a`)
 
 - **12. SLCI : performances** (`SII_2A_12_SLCI_performances.m4a`)
+
+
+
+#### Culture
+
+- **Torseur** (`SII_culture_torseur.m4a`)
+
+- **Capteurs** (`SII_culture_capteurs.m4a`)
+
+- **Conversion électrique** (`SII_culture_conversion_electrique.m4a`)
+
+- **Ingénieurs** (`SII_culture_ingenieurs.m4a`)
+
+- **Incertitudes de mesure** (`SII_culture_incertitudes_mesure.m4a`)
 
 
 
@@ -228,7 +230,9 @@ Hors série et hors année :
 
     └── SII/
 
-        ├── SII_presentation_SLCI.m4a
+        ├── SII_introduction_slci.m4a
+
+        ├── SII_introduction_mecanique.m4a
 
         ├── SII_culture_torseur.m4a
 
