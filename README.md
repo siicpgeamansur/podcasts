@@ -10,9 +10,9 @@ Accédez au lecteur audio interactif via **GitHub Pages** :
 Le lecteur s'affiche en **thème noir** par défaut ; le bouton « Mode clair » en haut à droite bascule en thème clair (choix mémorisé dans le navigateur). À la fin d'un épisode, le suivant démarre automatiquement.
 
 Chaque épisode a un **lien direct** : ajouter `#` suivi du nom du fichier sans extension, par exemple
-[`https://siicpgeamansur.github.io/podcasts/#SII_2A_11_dynamique_PFD`](https://siicpgeamansur.github.io/podcasts/#SII_2A_11_dynamique_PFD).
+[`https://siicpgeamansur.github.io/podcasts/#SII_2A_14_dynamique_PFD`](https://siicpgeamansur.github.io/podcasts/#SII_2A_14_dynamique_PFD).
 Ces liens sont utilisés par la [page d'accueil du site](https://siicpgeamansur.github.io/?d=podcasts).
-Les anciens liens (`#9_PFD`, `#SII_2A_9_dynamique_PFD`, `#slci`, `#mecanique`…) restent valides : le lecteur les redirige vers le nouveau nom.
+Les anciens liens (`#9_PFD`, `#SII_2A_11_dynamique_PFD`, `#SII_2A_10b_TdM`, `#slci`…) restent valides : le lecteur les redirige vers le nouveau nom.
 
 ## Nommage des fichiers
 
@@ -22,7 +22,7 @@ audio/<TYPE>/<TYPE>_<ANNÉE>_<n>_<nom>.m4a
 
 - `TYPE` : `ITC` ou `SII` (c'est aussi le sous-dossier) ;
 - `ANNÉE` : `1A` (semestres 1 et 2) ou `2A` (semestres 3 et 4) ;
-- `n` : numéro de l'épisode, **continu sur les deux années** (la 2e année reprend après le dernier numéro de 1re année), sans zéro devant ;
+- `n` : numéro de l'épisode, **continu sur les deux années** (la 2e année reprend après le dernier numéro de 1re année), sans zéro devant et **sans « bis »** : un épisode inséré décale les numéros suivants (penser à ajouter l'ancien nom dans `ANCIENS` de `index.html` pour garder les liens) ;
 - `nom` : nom court, sans accent ni espace.
 
 Les épisodes sont numérotés dans l'ordre des programmes officiels :
@@ -47,17 +47,18 @@ Hors série et hors année :
 - **6. Images** (`ITC_1A_6_images.m4a`)
 - **7. Tris** (`ITC_1A_7_tris.m4a`)
 - **8. Prouver et mesurer** (`ITC_1A_8_prouver_mesurer.m4a`)
-- **9. Les nombres** (`ITC_1A_9_representation_nombres.m4a`)
-- **10. Graphes** (`ITC_1A_10_graphes.m4a`)
+- **9. Complexité d'un algorithme** (`ITC_1A_9_complexite.m4a`)
+- **10. Les nombres** (`ITC_1A_10_representation_nombres.m4a`)
+- **11. Graphes** (`ITC_1A_11_graphes.m4a`)
 
 #### 2e année
-- **11. Bases de données (SQL)** (`ITC_2A_11_SQL.m4a`)
-- **12. Tables de hachage** (`ITC_2A_12_tables_hachage.m4a`)
-- **13. Programmation dynamique** (`ITC_2A_13_programmation_dynamique.m4a`)
-- **14. Intelligence artificielle** (`ITC_2A_14_IA.m4a`)
-- **15. Théorie des jeux (partie 1)** (`ITC_2A_15_theorie_des_jeux_1.m4a`)
-- **16. Théorie des jeux (partie 2)** (`ITC_2A_16_theorie_des_jeux_2.m4a`)
-- **17. Théorie des jeux (partie 3)** (`ITC_2A_17_theorie_des_jeux_3.m4a`)
+- **12. Bases de données (SQL)** (`ITC_2A_12_SQL.m4a`)
+- **13. Tables de hachage** (`ITC_2A_13_tables_hachage.m4a`)
+- **14. Programmation dynamique** (`ITC_2A_14_programmation_dynamique.m4a`)
+- **15. Intelligence artificielle** (`ITC_2A_15_IA.m4a`)
+- **16. Théorie des jeux (partie 1)** (`ITC_2A_16_theorie_des_jeux_1.m4a`)
+- **17. Théorie des jeux (partie 2)** (`ITC_2A_17_theorie_des_jeux_2.m4a`)
+- **18. Théorie des jeux (partie 3)** (`ITC_2A_18_theorie_des_jeux_3.m4a`)
 
 #### Culture
 - **Informaticiens** (`ITC_culture_informaticiens.m4a`)
@@ -73,20 +74,26 @@ Hors série et hors année :
 - **1. Analyse du cycle de vie** (`SII_1A_1_ACV.m4a`)
 - **2. Analyse des systèmes** (`SII_1A_2_analyse_systemes.m4a`)
 - **3. SLCI : modéliser** (`SII_1A_3_SLCI_modeliser.m4a`)
-- **4. Outils géométriques** (`SII_1A_4_outils_geometriques.m4a`)
-- **5. Cinématique** (`SII_1A_5_cinematique.m4a`)
-- **6. Information numérique** (`SII_1A_6_information_numerique.m4a`)
-- **7. Diagrammes d'états** (`SII_1A_7_diagrammes_etat.m4a`)
-- **8. Transmissions** (`SII_1A_8_transmissions.m4a`)
-- **9. Statique** (`SII_1A_9_statique.m4a`)
-- **10. Frottement, hyperstatisme** (`SII_1A_10_frottement_hyperstatisme.m4a`)
+- **4. Modélisation causale/acausale** (`SII_1A_4_causal_acausal.m4a`)
+- **5. Outils géométriques** (`SII_1A_5_outils_geometriques.m4a`)
+- **6. Cinématique** (`SII_1A_6_cinematique.m4a`)
+- **7. Information numérique** (`SII_1A_7_information_numerique.m4a`)
+- **8. Méthodes numériques** (`SII_1A_8_methodes_numeriques.m4a`)
+- **9. Diagrammes d'états** (`SII_1A_9_diagrammes_etat.m4a`)
+- **10. Transmissions** (`SII_1A_10_transmissions.m4a`)
+- **11. Statique** (`SII_1A_11_statique.m4a`)
+- **12. Frottement, hyperstatisme** (`SII_1A_12_frottement_hyperstatisme.m4a`)
 
 #### 2e année
-- **11. Dynamique (PFD)** (`SII_2A_11_dynamique_PFD.m4a`)
-- **12. Énergétique** (`SII_2A_12_energetique.m4a`)
-- **13. Puissance et RdM** (`SII_2A_13_puissance_RdM.m4a`)
-- **14. Intelligence artificielle** (`SII_2A_14_IA.m4a`)
-- **15. SLCI : performances** (`SII_2A_15_SLCI_performances.m4a`)
+- **13. Théorie des mécanismes** (`SII_2A_13_theorie_mecanismes.m4a`)
+- **14. Dynamique (PFD)** (`SII_2A_14_dynamique_PFD.m4a`)
+- **15. Énergétique** (`SII_2A_15_energetique.m4a`)
+- **16. Puissance et RdM** (`SII_2A_16_puissance_RdM.m4a`)
+- **17. Intelligence artificielle** (`SII_2A_17_IA.m4a`)
+- **18. SLCI : performances** (`SII_2A_18_SLCI_performances.m4a`)
+- **19. SLCI : réglages instabilités** (`SII_2A_19_reglages_systemes_instables.m4a`)
+- **20. SLCI : stabilité, FTBO et FTBF** (`SII_2A_20_stabilite_FTBO_FTBF.m4a`)
+- **21. Poulies, courroies et palans** (`SII_2A_21_poulie_courroie_palan.m4a`)
 
 #### Culture
 - **Torseur** (`SII_culture_torseur.m4a`)
@@ -94,6 +101,8 @@ Hors série et hors année :
 - **Conversion électrique** (`SII_culture_conversion_electrique.m4a`)
 - **Ingénieurs** (`SII_culture_ingenieurs.m4a`)
 - **Incertitudes de mesure** (`SII_culture_incertitudes_mesure.m4a`)
+- **Roulements** (`SII_culture_roulements.m4a`)
+- **Circuits hydrauliques** (`SII_culture_circuits_hydrauliques.m4a`)
 
 ## Ajouter un épisode
 
@@ -117,15 +126,16 @@ Hors série et hors année :
     │   ├── ITC_1A_6_images.m4a
     │   ├── ITC_1A_7_tris.m4a
     │   ├── ITC_1A_8_prouver_mesurer.m4a
-    │   ├── ITC_1A_9_representation_nombres.m4a
-    │   ├── ITC_1A_10_graphes.m4a
-    │   ├── ITC_2A_11_SQL.m4a
-    │   ├── ITC_2A_12_tables_hachage.m4a
-    │   ├── ITC_2A_13_programmation_dynamique.m4a
-    │   ├── ITC_2A_14_IA.m4a
-    │   ├── ITC_2A_15_theorie_des_jeux_1.m4a
-    │   ├── ITC_2A_16_theorie_des_jeux_2.m4a
-    │   ├── ITC_2A_17_theorie_des_jeux_3.m4a
+    │   ├── ITC_1A_9_complexite.m4a
+    │   ├── ITC_1A_10_representation_nombres.m4a
+    │   ├── ITC_1A_11_graphes.m4a
+    │   ├── ITC_2A_12_SQL.m4a
+    │   ├── ITC_2A_13_tables_hachage.m4a
+    │   ├── ITC_2A_14_programmation_dynamique.m4a
+    │   ├── ITC_2A_15_IA.m4a
+    │   ├── ITC_2A_16_theorie_des_jeux_1.m4a
+    │   ├── ITC_2A_17_theorie_des_jeux_2.m4a
+    │   ├── ITC_2A_18_theorie_des_jeux_3.m4a
     │   ├── ITC_culture_informaticiens.m4a
     │   └── ITC_culture_IA_et_Python.m4a
     └── SII/
@@ -134,21 +144,29 @@ Hors série et hors année :
         ├── SII_1A_1_ACV.m4a
         ├── SII_1A_2_analyse_systemes.m4a
         ├── SII_1A_3_SLCI_modeliser.m4a
-        ├── SII_1A_4_outils_geometriques.m4a
-        ├── SII_1A_5_cinematique.m4a
-        ├── SII_1A_6_information_numerique.m4a
-        ├── SII_1A_7_diagrammes_etat.m4a
-        ├── SII_1A_8_transmissions.m4a
-        ├── SII_1A_9_statique.m4a
-        ├── SII_1A_10_frottement_hyperstatisme.m4a
-        ├── SII_2A_11_dynamique_PFD.m4a
-        ├── SII_2A_12_energetique.m4a
-        ├── SII_2A_13_puissance_RdM.m4a
-        ├── SII_2A_14_IA.m4a
-        ├── SII_2A_15_SLCI_performances.m4a
+        ├── SII_1A_4_causal_acausal.m4a
+        ├── SII_1A_5_outils_geometriques.m4a
+        ├── SII_1A_6_cinematique.m4a
+        ├── SII_1A_7_information_numerique.m4a
+        ├── SII_1A_8_methodes_numeriques.m4a
+        ├── SII_1A_9_diagrammes_etat.m4a
+        ├── SII_1A_10_transmissions.m4a
+        ├── SII_1A_11_statique.m4a
+        ├── SII_1A_12_frottement_hyperstatisme.m4a
+        ├── SII_2A_13_theorie_mecanismes.m4a
+        ├── SII_2A_14_dynamique_PFD.m4a
+        ├── SII_2A_15_energetique.m4a
+        ├── SII_2A_16_puissance_RdM.m4a
+        ├── SII_2A_17_IA.m4a
+        ├── SII_2A_18_SLCI_performances.m4a
+        ├── SII_2A_19_reglages_systemes_instables.m4a
+        ├── SII_2A_20_stabilite_FTBO_FTBF.m4a
+        ├── SII_2A_21_poulie_courroie_palan.m4a
         ├── SII_culture_torseur.m4a
         ├── SII_culture_capteurs.m4a
         ├── SII_culture_conversion_electrique.m4a
         ├── SII_culture_ingenieurs.m4a
-        └── SII_culture_incertitudes_mesure.m4a
+        ├── SII_culture_incertitudes_mesure.m4a
+        ├── SII_culture_roulements.m4a
+        └── SII_culture_circuits_hydrauliques.m4a
 ```
