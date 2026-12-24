@@ -40,25 +40,27 @@ Hors série et hors année :
 
 #### 1re année
 - **1. Variables, boucles, fonctions** (`ITC_1A_1_variables_boucles_fonctions.m4a`)
-- **2. Chercher** (`ITC_1A_2_chercher.m4a`)
-- **3. Boucles imbriquées et données** (`ITC_1A_3_boucles_imbriquees.m4a`)
-- **4. Récursivité** (`ITC_1A_4_recursivite.m4a`)
-- **5. Gloutons** (`ITC_1A_5_gloutons.m4a`)
-- **6. Images** (`ITC_1A_6_images.m4a`)
-- **7. Tris** (`ITC_1A_7_tris.m4a`)
-- **8. Prouver et mesurer** (`ITC_1A_8_prouver_mesurer.m4a`)
-- **9. Complexité d'un algorithme** (`ITC_1A_9_complexite.m4a`)
-- **10. Les nombres** (`ITC_1A_10_representation_nombres.m4a`)
-- **11. Graphes** (`ITC_1A_11_graphes.m4a`)
+- **2. Programmer proprement** (`ITC_1A_2_programmer_proprement.m4a`)
+- **3. Chercher** (`ITC_1A_3_chercher.m4a`)
+- **4. Boucles imbriquées et données** (`ITC_1A_4_boucles_imbriquees.m4a`)
+- **5. Mémoire en Python** (`ITC_1A_5_memoire_python.m4a`)
+- **6. Récursivité** (`ITC_1A_6_recursivite.m4a`)
+- **7. Gloutons** (`ITC_1A_7_gloutons.m4a`)
+- **8. Images** (`ITC_1A_8_images.m4a`)
+- **9. Tris** (`ITC_1A_9_tris.m4a`)
+- **10. Prouver et mesurer** (`ITC_1A_10_prouver_mesurer.m4a`)
+- **11. Complexité d'un algorithme** (`ITC_1A_11_complexite.m4a`)
+- **12. Les nombres** (`ITC_1A_12_representation_nombres.m4a`)
+- **13. Graphes** (`ITC_1A_13_graphes.m4a`)
 
 #### 2e année
-- **12. Bases de données (SQL)** (`ITC_2A_12_SQL.m4a`)
-- **13. Tables de hachage** (`ITC_2A_13_tables_hachage.m4a`)
-- **14. Programmation dynamique** (`ITC_2A_14_programmation_dynamique.m4a`)
-- **15. Intelligence artificielle** (`ITC_2A_15_IA.m4a`)
-- **16. Théorie des jeux (partie 1)** (`ITC_2A_16_theorie_des_jeux_1.m4a`)
-- **17. Théorie des jeux (partie 2)** (`ITC_2A_17_theorie_des_jeux_2.m4a`)
-- **18. Théorie des jeux (partie 3)** (`ITC_2A_18_theorie_des_jeux_3.m4a`)
+- **14. Bases de données (SQL)** (`ITC_2A_14_SQL.m4a`)
+- **15. Tables de hachage** (`ITC_2A_15_tables_hachage.m4a`)
+- **16. Programmation dynamique** (`ITC_2A_16_programmation_dynamique.m4a`)
+- **17. Intelligence artificielle** (`ITC_2A_17_IA.m4a`)
+- **18. Théorie des jeux (partie 1)** (`ITC_2A_18_theorie_des_jeux_1.m4a`)
+- **19. Théorie des jeux (partie 2)** (`ITC_2A_19_theorie_des_jeux_2.m4a`)
+- **20. Théorie des jeux (partie 3)** (`ITC_2A_20_theorie_des_jeux_3.m4a`)
 
 #### Culture
 - **Informaticiens** (`ITC_culture_informaticiens.m4a`)
@@ -119,23 +121,25 @@ Hors série et hors année :
 └── audio/
     ├── ITC/
     │   ├── ITC_1A_1_variables_boucles_fonctions.m4a
-    │   ├── ITC_1A_2_chercher.m4a
-    │   ├── ITC_1A_3_boucles_imbriquees.m4a
-    │   ├── ITC_1A_4_recursivite.m4a
-    │   ├── ITC_1A_5_gloutons.m4a
-    │   ├── ITC_1A_6_images.m4a
-    │   ├── ITC_1A_7_tris.m4a
-    │   ├── ITC_1A_8_prouver_mesurer.m4a
-    │   ├── ITC_1A_9_complexite.m4a
-    │   ├── ITC_1A_10_representation_nombres.m4a
-    │   ├── ITC_1A_11_graphes.m4a
-    │   ├── ITC_2A_12_SQL.m4a
-    │   ├── ITC_2A_13_tables_hachage.m4a
-    │   ├── ITC_2A_14_programmation_dynamique.m4a
-    │   ├── ITC_2A_15_IA.m4a
-    │   ├── ITC_2A_16_theorie_des_jeux_1.m4a
-    │   ├── ITC_2A_17_theorie_des_jeux_2.m4a
-    │   ├── ITC_2A_18_theorie_des_jeux_3.m4a
+    │   ├── ITC_1A_2_programmer_proprement.m4a
+    │   ├── ITC_1A_3_chercher.m4a
+    │   ├── ITC_1A_4_boucles_imbriquees.m4a
+    │   ├── ITC_1A_5_memoire_python.m4a
+    │   ├── ITC_1A_6_recursivite.m4a
+    │   ├── ITC_1A_7_gloutons.m4a
+    │   ├── ITC_1A_8_images.m4a
+    │   ├── ITC_1A_9_tris.m4a
+    │   ├── ITC_1A_10_prouver_mesurer.m4a
+    │   ├── ITC_1A_11_complexite.m4a
+    │   ├── ITC_1A_12_representation_nombres.m4a
+    │   ├── ITC_1A_13_graphes.m4a
+    │   ├── ITC_2A_14_SQL.m4a
+    │   ├── ITC_2A_15_tables_hachage.m4a
+    │   ├── ITC_2A_16_programmation_dynamique.m4a
+    │   ├── ITC_2A_17_IA.m4a
+    │   ├── ITC_2A_18_theorie_des_jeux_1.m4a
+    │   ├── ITC_2A_19_theorie_des_jeux_2.m4a
+    │   ├── ITC_2A_20_theorie_des_jeux_3.m4a
     │   ├── ITC_culture_informaticiens.m4a
     │   └── ITC_culture_IA_et_Python.m4a
     └── SII/
