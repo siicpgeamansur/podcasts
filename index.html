@@ -22,6 +22,8 @@
       --itc-soft: rgba(129, 140, 248, 0.12);
       --sii: #34d399;
       --sii-soft: rgba(52, 211, 153, 0.12);
+      --improv: #f5c542;
+      --improv-soft: rgba(245, 197, 66, 0.12);
       --error: #f87171;
       --hover: #161616;
       --locked: rgba(255, 255, 255, 0.03);
@@ -42,6 +44,8 @@
       --itc-soft: rgba(67, 56, 202, 0.08);
       --sii: #047857;
       --sii-soft: rgba(4, 120, 87, 0.08);
+      --improv: #a16207;
+      --improv-soft: rgba(161, 98, 7, 0.08);
       --error: #b91c1c;
       --hover: #eef0f3;
       --locked: rgba(0, 0, 0, 0.03);
@@ -280,10 +284,39 @@
       text-align: right;
     }
 
+    .columns.single {
+      grid-template-columns: minmax(0, 1fr);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .columns[hidden] {
+      display: none;
+    }
+
+    .column-header.improv {
+      color: var(--improv);
+      background-color: var(--improv-soft);
+      border-left: 4px solid var(--improv);
+    }
+
+    .improv-intro {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin: 0 4px 12px;
+      line-height: 1.45;
+    }
+
+    .improv-back {
+      margin: 16px 0 0;
+      text-align: center;
+    }
+
     .secret-footer {
       margin-top: 44px;
       display: flex;
       justify-content: center;
+      gap: 10px;
     }
 
     .flag-secret {
@@ -742,6 +775,146 @@
       </section>
     </div>
 
+    <!-- Espace caché : podcast d'improvisation théâtrale (fichiers dans audio/improv/), ouvert par les masques en bas de page -->
+    <div class="columns single" id="improv" hidden>
+      <section class="column-card" aria-label="Podcast d'improvisation théâtrale">
+        <div class="column-header improv">
+          <span>Improvisation théâtrale</span>
+          <span class="count-pill">18 épisodes</span>
+        </div>
+        <p class="improv-intro">Un podcast hors programme : l'improvisation théâtrale pour mieux écouter, raconter, oser et vivre sans scénario.</p>
+        <ul class="playlist">
+          <li id="Ep1_L_improvisation_pour_vivre_sans_scenario" data-src="audio/improv/Ep1_L_improvisation_pour_vivre_sans_scenario.m4a" data-title="Improvisation — 1. L&#x27;improvisation pour vivre sans scénario" tabindex="0" role="button">
+            <div>
+              <span class="track-title">1. L'improvisation pour vivre sans scénario</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">17 min</span>
+          </li>
+          <li id="Ep2_L_improvisation_theatrale_sans_filet" data-src="audio/improv/Ep2_L_improvisation_theatrale_sans_filet.m4a" data-title="Improvisation — 2. L&#x27;improvisation théâtrale sans filet" tabindex="0" role="button">
+            <div>
+              <span class="track-title">2. L'improvisation théâtrale sans filet</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">19 min</span>
+          </li>
+          <li id="Ep3_Du_Oui_mais_au_Oui_et" data-src="audio/improv/Ep3_Du_Oui_mais_au_Oui_et.m4a" data-title="Improvisation — 3. Du « Oui, mais » au « Oui, et »" tabindex="0" role="button">
+            <div>
+              <span class="track-title">3. Du « Oui, mais » au « Oui, et »</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">20 min</span>
+          </li>
+          <li id="Ep4_Raconter_de_meilleures_anecdotes_avec_l_improvisation" data-src="audio/improv/Ep4_Raconter_de_meilleures_anecdotes_avec_l_improvisation.m4a" data-title="Improvisation — 4. Raconter de meilleures anecdotes avec l&#x27;improvisation" tabindex="0" role="button">
+            <div>
+              <span class="track-title">4. Raconter de meilleures anecdotes avec l'improvisation</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">13 min</span>
+          </li>
+          <li id="Ep5_L_improvisation_comme_manuel_de_survie_psychologique" data-src="audio/improv/Ep5_L_improvisation_comme_manuel_de_survie_psychologique.m4a" data-title="Improvisation — 5. L&#x27;improvisation comme manuel de survie psychologique" tabindex="0" role="button">
+            <div>
+              <span class="track-title">5. L'improvisation comme manuel de survie psychologique</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">14 min</span>
+          </li>
+          <li id="Ep6_Comment_notre_corps_négocie_le_pouvoir" data-src="audio/improv/Ep6_Comment_notre_corps_n%C3%A9gocie_le_pouvoir.m4a" data-title="Improvisation — 6. Comment notre corps négocie le pouvoir" tabindex="0" role="button">
+            <div>
+              <span class="track-title">6. Comment notre corps négocie le pouvoir</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">13 min</span>
+          </li>
+          <li id="Ep7_Lacher_son_ego_grace_a_l_improvisation" data-src="audio/improv/Ep7_Lacher_son_ego_grace_a_l_improvisation.m4a" data-title="Improvisation — 7. Lâcher son ego grâce à l&#x27;improvisation" tabindex="0" role="button">
+            <div>
+              <span class="track-title">7. Lâcher son ego grâce à l'improvisation</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">17 min</span>
+          </li>
+          <li id="Ep8_Accepter_d_être_changé_par_l_autre" data-src="audio/improv/Ep8_Accepter_d_%C3%AAtre_chang%C3%A9_par_l_autre.m4a" data-title="Improvisation — 8. Accepter d&#x27;être changé par l&#x27;autre" tabindex="0" role="button">
+            <div>
+              <span class="track-title">8. Accepter d'être changé par l'autre</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">25 min</span>
+          </li>
+          <li id="Ep9_L_improvisation_theatrale_face_au_malaise" data-src="audio/improv/Ep9_L_improvisation_theatrale_face_au_malaise.m4a" data-title="Improvisation — 9. L&#x27;improvisation théâtrale face au malaise" tabindex="0" role="button">
+            <div>
+              <span class="track-title">9. L'improvisation théâtrale face au malaise</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">18 min</span>
+          </li>
+          <li id="Ep10_Dejouer_nos_stereotypes_grace_a_l_improvisation" data-src="audio/improv/Ep10_Dejouer_nos_stereotypes_grace_a_l_improvisation.m4a" data-title="Improvisation — 10. Déjouer nos stéréotypes grâce à l&#x27;improvisation" tabindex="0" role="button">
+            <div>
+              <span class="track-title">10. Déjouer nos stéréotypes grâce à l'improvisation</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">17 min</span>
+          </li>
+          <li id="Ep11_Quand_le_charabia_dit_la_verite" data-src="audio/improv/Ep11_Quand_le_charabia_dit_la_verite.m4a" data-title="Improvisation — 11. Quand le charabia dit la vérité" tabindex="0" role="button">
+            <div>
+              <span class="track-title">11. Quand le charabia dit la vérité</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">21 min</span>
+          </li>
+          <li id="Ep12_La_psychologie_cachee_du_theatre_d_improvisation" data-src="audio/improv/Ep12_La_psychologie_cachee_du_theatre_d_improvisation.m4a" data-title="Improvisation — 12. La psychologie cachée du théâtre d&#x27;improvisation" tabindex="0" role="button">
+            <div>
+              <span class="track-title">12. La psychologie cachée du théâtre d'improvisation</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">18 min</span>
+          </li>
+          <li id="Ep13_Faire_parler_le_corps_en_improvisation" data-src="audio/improv/Ep13_Faire_parler_le_corps_en_improvisation.m4a" data-title="Improvisation — 13. Faire parler le corps en improvisation" tabindex="0" role="button">
+            <div>
+              <span class="track-title">13. Faire parler le corps en improvisation</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">12 min</span>
+          </li>
+          <li id="Ep14_Les_jeux_d_improvisation_contre_le_bavardage" data-src="audio/improv/Ep14_Les_jeux_d_improvisation_contre_le_bavardage.m4a" data-title="Improvisation — 14. Les jeux d&#x27;improvisation contre le bavardage" tabindex="0" role="button">
+            <div>
+              <span class="track-title">14. Les jeux d'improvisation contre le bavardage</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">22 min</span>
+          </li>
+          <li id="Ep15_L_architecture_cachee_de_nos_conversations" data-src="audio/improv/Ep15_L_architecture_cachee_de_nos_conversations.m4a" data-title="Improvisation — 15. L&#x27;architecture cachée de nos conversations" tabindex="0" role="button">
+            <div>
+              <span class="track-title">15. L'architecture cachée de nos conversations</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">17 min</span>
+          </li>
+          <li id="Ep16_Lacher_le_volant_grace_a_l_improvisation" data-src="audio/improv/Ep16_Lacher_le_volant_grace_a_l_improvisation.m4a" data-title="Improvisation — 16. Lâcher le volant grâce à l&#x27;improvisation" tabindex="0" role="button">
+            <div>
+              <span class="track-title">16. Lâcher le volant grâce à l'improvisation</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">16 min</span>
+          </li>
+          <li id="Ep17_Ce_que_l_improvisation_revele_de_nous" data-src="audio/improv/Ep17_Ce_que_l_improvisation_revele_de_nous.m4a" data-title="Improvisation — 17. Ce que l&#x27;improvisation révèle de nous" tabindex="0" role="button">
+            <div>
+              <span class="track-title">17. Ce que l'improvisation révèle de nous</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">17 min</span>
+          </li>
+          <li id="Ep18_Visez_la_moyenne_grace_a_l_improvisation" data-src="audio/improv/Ep18_Visez_la_moyenne_grace_a_l_improvisation.m4a" data-title="Improvisation — 18. Visez la moyenne grâce à l&#x27;improvisation" tabindex="0" role="button">
+            <div>
+              <span class="track-title">18. Visez la moyenne grâce à l'improvisation</span>
+              <span class="track-sub">Improvisation théâtrale</span>
+            </div>
+            <span class="duration">17 min</span>
+          </li>
+        </ul>
+        <p class="improv-back"><button type="button" class="btn" id="improv-back">← Retour aux podcasts ITC et SII</button></p>
+      </section>
+    </div>
+
     <div class="secret-footer">
       <button type="button" class="flag-secret" id="secret-flag" data-src="audio/A_bad_idea_Im_about_to_do.m4a" data-title="A bad idea I'm about to do" aria-label="Drapeau britannique" title="Drapeau britannique">
         <svg viewBox="0 0 60 36" aria-hidden="true">
@@ -752,6 +925,16 @@
           <path d="M30 0V36M0 18H60" stroke="#c8102e" stroke-width="6"/>
         </svg>
       </button>
+      <button type="button" class="flag-secret" id="secret-improv" aria-pressed="false" aria-label="Masques de théâtre" title="Masques de théâtre">
+        <svg viewBox="0 0 40 24" aria-hidden="true">
+          <path d="M3 3h15v8c0 5-3.4 8.5-7.5 8.5S3 16 3 11z" fill="#f5c542"/>
+          <circle cx="7.5" cy="8.5" r="1.4" fill="#1a1a1a"/><circle cx="13.5" cy="8.5" r="1.4" fill="#1a1a1a"/>
+          <path d="M6.5 12.5q4 4 8 0" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M22 5h15v8c0 5-3.4 8.5-7.5 8.5S22 18 22 13z" fill="#8b5cf6"/>
+          <circle cx="26.5" cy="10.5" r="1.4" fill="#1a1a1a"/><circle cx="32.5" cy="10.5" r="1.4" fill="#1a1a1a"/>
+          <path d="M25.5 17.5q4-4 8 0" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
     </div>
   </div>
 
@@ -759,7 +942,21 @@
     const audioPlayer = document.getElementById('audio-player');
     const currentTitle = document.getElementById('current-title');
     const statusMsg = document.getElementById('status-msg');
-    const tracks = Array.from(document.querySelectorAll('#columns li[data-src]'));
+    const tracks = Array.from(document.querySelectorAll('#columns li[data-src], #improv li[data-src]'));
+    const coursPanel = document.getElementById('columns');
+    const improvPanel = document.getElementById('improv');
+    const improvBtn = document.getElementById('secret-improv');
+    const subtitle = document.querySelector('.subtitle');
+    const subtitleCours = subtitle.textContent;
+
+    /* Espace caché « improvisation théâtrale » : remplace les colonnes ITC et SII */
+    function showImprov(on) {
+      improvPanel.hidden = !on;
+      coursPanel.hidden = on;
+      improvBtn.classList.toggle('active', on);
+      improvBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      subtitle.textContent = on ? 'Podcast d’improvisation théâtrale · 18 épisodes' : subtitleCours;
+    }
     const secretFlag = document.getElementById('secret-flag');
 
     /* Anciens noms de fichiers (avant le rangement ou le renommage dans audio/) : les liens déjà partagés restent valides */
@@ -809,6 +1006,16 @@
       });
     });
 
+    improvBtn.addEventListener('click', () => {
+      const on = improvPanel.hidden;
+      showImprov(on);
+      if (on) improvPanel.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    });
+    document.getElementById('improv-back').addEventListener('click', () => {
+      showImprov(false);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
     if (secretFlag) {
       secretFlag.addEventListener('click', () => {
         playSource(
@@ -828,10 +1035,12 @@
       let id = decodeURIComponent(location.hash.slice(1));
       if (!id) return null;
       id = ANCIENS[id] || id;
+      id = id.normalize('NFC');
       return tracks.find(t => t.id === id) || null;
     }
     const linked = trackFromHash();
     if (linked) {
+      if (improvPanel.contains(linked)) showImprov(true);
       loadTrack(linked);
       linked.scrollIntoView({ block: 'center' });
     } else {
@@ -839,7 +1048,7 @@
     }
     window.addEventListener('hashchange', () => {
       const t = trackFromHash();
-      if (t) loadTrack(t);
+      if (t) { showImprov(improvPanel.contains(t)); loadTrack(t); }
     });
 
     /* Thème : noir intense par défaut, mode clair en option (choix mémorisé) */
@@ -865,7 +1074,9 @@
     /* Enchaînement automatique sur l'épisode suivant */
     audioPlayer.addEventListener('ended', () => {
       const currentIndex = tracks.findIndex(t => t.classList.contains('active'));
-      if (currentIndex >= 0 && currentIndex < tracks.length - 1) {
+      /* on reste dans le même espace : cours ITC/SII ou improvisation */
+      if (currentIndex >= 0 && currentIndex < tracks.length - 1 &&
+          improvPanel.contains(tracks[currentIndex]) === improvPanel.contains(tracks[currentIndex + 1])) {
         choisir(tracks[currentIndex + 1]);
       }
     });
