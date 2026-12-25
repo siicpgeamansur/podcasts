@@ -312,6 +312,30 @@
       text-align: center;
     }
 
+    .playlist li.upcoming {
+      cursor: default;
+      opacity: 0.55;
+    }
+
+    .playlist li.upcoming:hover {
+      background-color: transparent;
+    }
+
+    .status-tag {
+      font-size: 0.72rem;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      padding: 3px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .sub-acte {
+      text-transform: none;
+      letter-spacing: 0;
+      font-style: italic;
+    }
+
     .secret-footer {
       margin-top: 44px;
       display: flex;
@@ -798,170 +822,265 @@
 
     <!-- Espace caché : podcast d'improvisation théâtrale (fichiers dans audio/improv/), ouvert par les masques en bas de page -->
     <div class="columns single" id="improv" hidden>
-      <section class="column-card" aria-label="Podcast d'improvisation théâtrale">
+      <section class="column-card" aria-label="Podcast L'Art de l'Improvisation et du Storytelling">
         <div class="column-header improv">
-          <span>Improvisation théâtrale</span>
-          <span class="count-pill">20 épisodes + 2 bonus</span>
+          <span>L'Art de l'Improvisation &amp; du Storytelling</span>
+          <span class="count-pill">Saison 1 · 22 épisodes</span>
         </div>
-        <p class="improv-intro">Un podcast hors programme : l'improvisation théâtrale pour mieux écouter, raconter, oser et vivre sans scénario.</p>
-        <div class="sub-label">Épisodes</div>
+        <p class="improv-intro">Une série audio progressive dédiée à l'improvisation théâtrale et à l'art de raconter des histoires, pour relier la scène au quotidien : prise de parole, écoute, créativité, gestion de l'imprévu et narration. Chaque épisode suit une progression <b>sans redite</b> : les notions déjà vues sont considérées comme acquises.</p>
+
+        <div class="sub-label">Saison 1 — Les Fondations de l'Improvisation</div>
+        <p class="improv-intro">D'après <i>The Improv Handbook</i> (Tom Salinsky &amp; Deborah Frances-White), enrichi par Keith Johnstone, Viola Spolin, Del Close, Charna Halpern, Jacques Copeau et Nabla Leviste : lâcher le contrôle mental, écouter, bâtir une scène, manier le statut, utiliser le corps et affronter le public. Ordre d'écoute recommandé :</p>
         <ul class="playlist">
-          <li id="Episode_01_Court-circuiter_le_brouillon_mental" data-src="audio/improv/Episode_01_Court-circuiter_le_brouillon_mental.m4a" data-title="Improvisation — 1. Court-circuiter le brouillon mental" tabindex="0" role="button">
+          <li id="Bonus_01_Apprivoiser_l_imprevu_grace_a_l_improvisation" data-src="audio/improv/Bonus_01_Apprivoiser_l_imprevu_grace_a_l_improvisation.m4a" data-title="Impro S1 — Hors-série 1 : Apprivoiser l&#x27;imprévu grâce à l&#x27;improvisation" tabindex="0" role="button">
             <div>
-              <span class="track-title">1. Court-circuiter le brouillon mental</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">14 min</span>
-          </li>
-          <li id="Episode_02_Mieux_communiquer_avec_le_Oui_et" data-src="audio/improv/Episode_02_Mieux_communiquer_avec_le_Oui_et.m4a" data-title="Improvisation — 2. Mieux communiquer avec le « Oui, et »" tabindex="0" role="button">
-            <div>
-              <span class="track-title">2. Mieux communiquer avec le « Oui, et »</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">12 min</span>
-          </li>
-          <li id="Episode_03_Poser_la_plateforme_avant_l_incident" data-src="audio/improv/Episode_03_Poser_la_plateforme_avant_l_incident.m4a" data-title="Improvisation — 3. Poser la plateforme avant l&#x27;incident" tabindex="0" role="button">
-            <div>
-              <span class="track-title">3. Poser la plateforme avant l'incident</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">19 min</span>
-          </li>
-          <li id="Episode_04_Briser_la_routine_grace_au_Tilt" data-src="audio/improv/Episode_04_Briser_la_routine_grace_au_Tilt.m4a" data-title="Improvisation — 4. Briser la routine grâce au Tilt" tabindex="0" role="button">
-            <div>
-              <span class="track-title">4. Briser la routine grâce au Tilt</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">11 min</span>
-          </li>
-          <li id="Episode_05_Les_mecanismes_inconscients_du_statut" data-src="audio/improv/Episode_05_Les_mecanismes_inconscients_du_statut.m4a" data-title="Improvisation — 5. Les mécanismes inconscients du statut" tabindex="0" role="button">
-            <div>
-              <span class="track-title">5. Les mécanismes inconscients du statut</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">27 min</span>
-          </li>
-          <li id="Episode_06_Vaincre_l_ego_par_la_generosite_radicale" data-src="audio/improv/Episode_06_Vaincre_l_ego_par_la_generosite_radicale.m4a" data-title="Improvisation — 6. Vaincre l&#x27;ego par la générosité radicale" tabindex="0" role="button">
-            <div>
-              <span class="track-title">6. Vaincre l'ego par la générosité radicale</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">16 min</span>
-          </li>
-          <li id="Episode_07_Accepter_d_etre_modifie_par_l_autre" data-src="audio/improv/Episode_07_Accepter_d_etre_modifie_par_l_autre.m4a" data-title="Improvisation — 7. Accepter d&#x27;être modifié par l&#x27;autre" tabindex="0" role="button">
-            <div>
-              <span class="track-title">7. Accepter d'être modifié par l'autre</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">25 min</span>
-          </li>
-          <li id="Episode_08_Comment_surmonter_le_ventre_mou" data-src="audio/improv/Episode_08_Comment_surmonter_le_ventre_mou.m4a" data-title="Improvisation — 8. Comment surmonter le ventre mou" tabindex="0" role="button">
-            <div>
-              <span class="track-title">8. Comment surmonter le ventre mou</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">16 min</span>
-          </li>
-          <li id="Episode_09_Le_corps_avant_les_mots_en_impro" data-src="audio/improv/Episode_09_Le_corps_avant_les_mots_en_impro.m4a" data-title="Improvisation — 9. Le corps avant les mots en impro" tabindex="0" role="button">
-            <div>
-              <span class="track-title">9. Le corps avant les mots en impro</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">19 min</span>
-          </li>
-          <li id="Episode_10_Quand_le_masque_prend_le_controle" data-src="audio/improv/Episode_10_Quand_le_masque_prend_le_controle.m4a" data-title="Improvisation — 10. Quand le masque prend le contrôle" tabindex="0" role="button">
-            <div>
-              <span class="track-title">10. Quand le masque prend le contrôle</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">15 min</span>
-          </li>
-          <li id="Episode_11_Briser_l_armure_du_stereotype" data-src="audio/improv/Episode_11_Briser_l_armure_du_stereotype.m4a" data-title="Improvisation — 11. Briser l&#x27;armure du stéréotype" tabindex="0" role="button">
-            <div>
-              <span class="track-title">11. Briser l'armure du stéréotype</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">19 min</span>
-          </li>
-          <li id="Episode_12_Votre_attitude_dicte_le_comportement_des_autres" data-src="audio/improv/Episode_12_Votre_attitude_dicte_le_comportement_des_autres.m4a" data-title="Improvisation — 12. Votre attitude dicte le comportement des autres" tabindex="0" role="button">
-            <div>
-              <span class="track-title">12. Votre attitude dicte le comportement des autres</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">12 min</span>
-          </li>
-          <li id="Episode_13_La_puissance_theatrale_du_grommelot" data-src="audio/improv/Episode_13_La_puissance_theatrale_du_grommelot.m4a" data-title="Improvisation — 13. La puissance théâtrale du grommelot" tabindex="0" role="button">
-            <div>
-              <span class="track-title">13. La puissance théâtrale du grommelot</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">22 min</span>
-          </li>
-          <li id="Episode_14_La_contrainte_stricte_tue_le_bavardage" data-src="audio/improv/Episode_14_La_contrainte_stricte_tue_le_bavardage.m4a" data-title="Improvisation — 14. La contrainte stricte tue le bavardage" tabindex="0" role="button">
-            <div>
-              <span class="track-title">14. La contrainte stricte tue le bavardage</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">16 min</span>
-          </li>
-          <li id="Episode_15_Le_hockey_au_secours_du_theatre" data-src="audio/improv/Episode_15_Le_hockey_au_secours_du_theatre.m4a" data-title="Improvisation — 15. Le hockey au secours du théâtre" tabindex="0" role="button">
-            <div>
-              <span class="track-title">15. Le hockey au secours du théâtre</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">18 min</span>
-          </li>
-          <li id="Episode_16_La_mecanique_secrete_de_l_improvisation_theatrale" data-src="audio/improv/Episode_16_La_mecanique_secrete_de_l_improvisation_theatrale.m4a" data-title="Improvisation — 16. La mécanique secrète de l&#x27;improvisation théâtrale" tabindex="0" role="button">
-            <div>
-              <span class="track-title">16. La mécanique secrète de l'improvisation théâtrale</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">18 min</span>
-          </li>
-          <li id="Episode_17_Apprivoiser_la_perte_de_controle_par_l_improvisation" data-src="audio/improv/Episode_17_Apprivoiser_la_perte_de_controle_par_l_improvisation.m4a" data-title="Improvisation — 17. Apprivoiser la perte de contrôle par l&#x27;improvisation" tabindex="0" role="button">
-            <div>
-              <span class="track-title">17. Apprivoiser la perte de contrôle par l'improvisation</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">15 min</span>
-          </li>
-          <li id="Episode_18_Eliminer_le_remplissage_grace_a_l_improvisation" data-src="audio/improv/Episode_18_Eliminer_le_remplissage_grace_a_l_improvisation.m4a" data-title="Improvisation — 18. Éliminer le remplissage grâce à l&#x27;improvisation" tabindex="0" role="button">
-            <div>
-              <span class="track-title">18. Éliminer le remplissage grâce à l'improvisation</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">14 min</span>
-          </li>
-          <li id="Episode_19_L_improvisation_theatrale_sans_filet" data-src="audio/improv/Episode_19_L_improvisation_theatrale_sans_filet.m4a" data-title="Improvisation — 19. L&#x27;improvisation théâtrale sans filet" tabindex="0" role="button">
-            <div>
-              <span class="track-title">19. L'improvisation théâtrale sans filet</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">16 min</span>
-          </li>
-          <li id="Episode_20_L_improvisation_comme_outil_de_survie_en_entreprise" data-src="audio/improv/Episode_20_L_improvisation_comme_outil_de_survie_en_entreprise.m4a" data-title="Improvisation — 20. L&#x27;improvisation comme outil de survie en entreprise" tabindex="0" role="button">
-            <div>
-              <span class="track-title">20. L'improvisation comme outil de survie en entreprise</span>
-              <span class="track-sub">Improvisation théâtrale</span>
-            </div>
-            <span class="duration">15 min</span>
-          </li>
-        </ul>
-        <div class="sub-label">Bonus</div>
-        <ul class="playlist">
-          <li id="Bonus_01_Apprivoiser_l_imprevu_grace_a_l_improvisation" data-src="audio/improv/Bonus_01_Apprivoiser_l_imprevu_grace_a_l_improvisation.m4a" data-title="Improvisation — Bonus 1. Apprivoiser l&#x27;imprévu grâce à l&#x27;improvisation" tabindex="0" role="button">
-            <div>
-              <span class="track-title">Bonus 1. Apprivoiser l'imprévu grâce à l'improvisation</span>
-              <span class="track-sub">Hors série</span>
+              <span class="track-title">Hors-série 1 (ouverture) — Apprivoiser l'imprévu grâce à l'improvisation</span>
+              <span class="track-sub">Improviser sans enjeux et installer une plateforme sereine (d'après Nabla Leviste).</span>
             </div>
             <span class="duration">21 min</span>
           </li>
-          <li id="Bonus_02_L_anatomie_d_une_histoire_captivante" data-src="audio/improv/Bonus_02_L_anatomie_d_une_histoire_captivante.m4a" data-title="Improvisation — Bonus 2. L&#x27;anatomie d&#x27;une histoire captivante" tabindex="0" role="button">
+          <li id="Episode_01_Court-circuiter_le_brouillon_mental" data-src="audio/improv/Episode_01_Court-circuiter_le_brouillon_mental.m4a" data-title="Impro S1 — Épisode 1 : Court-circuiter le brouillon mental" tabindex="0" role="button">
             <div>
-              <span class="track-title">Bonus 2. L'anatomie d'une histoire captivante</span>
-              <span class="track-sub">Hors série</span>
+              <span class="track-title">Épisode 1 — Court-circuiter le brouillon mental</span>
+              <span class="track-sub">Spontanéité, autocensure et confiance en sa première idée évidente.</span>
+            </div>
+            <span class="duration">14 min</span>
+          </li>
+          <li id="Episode_02_Mieux_communiquer_avec_le_Oui_et" data-src="audio/improv/Episode_02_Mieux_communiquer_avec_le_Oui_et.m4a" data-title="Impro S1 — Épisode 2 : Mieux communiquer avec le « Oui, et »" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 2 — Mieux communiquer avec le « Oui, et »</span>
+              <span class="track-sub">L'écoute et l'acceptation active face au blocage et au « non, mais ».</span>
+            </div>
+            <span class="duration">12 min</span>
+          </li>
+          <li id="Episode_03_Poser_la_plateforme_avant_l_incident" data-src="audio/improv/Episode_03_Poser_la_plateforme_avant_l_incident.m4a" data-title="Impro S1 — Épisode 3 : Poser la plateforme avant l&#x27;incident" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 3 — Poser la plateforme avant l'incident</span>
+              <span class="track-sub">Installer le qui/où/quoi avant la rupture, éviter l'annulation et pratiquer la réincorporation.</span>
+            </div>
+            <span class="duration">19 min</span>
+          </li>
+          <li id="Episode_04_Les_mecanismes_inconscients_du_statut" data-src="audio/improv/Episode_04_Les_mecanismes_inconscients_du_statut.m4a" data-title="Impro S1 — Épisode 4 : Les mécanismes inconscients du statut" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 4 — Les mécanismes inconscients du statut</span>
+              <span class="track-sub">Les micro-transactions de pouvoir, la posture et l'effet balançoire.</span>
+            </div>
+            <span class="duration">27 min</span>
+          </li>
+          <li id="Episode_05_Briser_la_routine_grace_au_Tilt" data-src="audio/improv/Episode_05_Briser_la_routine_grace_au_Tilt.m4a" data-title="Impro S1 — Épisode 5 : Briser la routine grâce au Tilt" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 5 — Briser la routine grâce au Tilt</span>
+              <span class="track-sub">Le point de bascule, la porte inhabituelle et l'action justifiée.</span>
+            </div>
+            <span class="duration">11 min</span>
+          </li>
+          <li id="Episode_06_Vaincre_l_ego_par_la_generosite_radicale" data-src="audio/improv/Episode_06_Vaincre_l_ego_par_la_generosite_radicale.m4a" data-title="Impro S1 — Épisode 6 : Vaincre l&#x27;ego par la générosité radicale" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 6 — Vaincre l'ego par la générosité radicale</span>
+              <span class="track-sub">L'esprit d'équipe, servir la scène et l'héritage de Jacques Copeau.</span>
+            </div>
+            <span class="duration">16 min</span>
+          </li>
+          <li id="Episode_07_Accepter_d_etre_modifie_par_l_autre" data-src="audio/improv/Episode_07_Accepter_d_etre_modifie_par_l_autre.m4a" data-title="Impro S1 — Épisode 7 : Accepter d&#x27;être modifié par l&#x27;autre" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 7 — Accepter d'être modifié par l'autre</span>
+              <span class="track-sub">La transformation (« A changes B »), Jump and Justify et le psychodrame de Jacob Levy Moreno.</span>
+            </div>
+            <span class="duration">25 min</span>
+          </li>
+          <li id="Episode_08_Comment_surmonter_le_ventre_mou" data-src="audio/improv/Episode_08_Comment_surmonter_le_ventre_mou.m4a" data-title="Impro S1 — Épisode 8 : Comment surmonter le ventre mou" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 8 — Comment surmonter le ventre mou</span>
+              <span class="track-sub">Tenir le milieu et la fin d'une scène grâce à la courbe d'absurdité (Absurdity Curve).</span>
+            </div>
+            <span class="duration">16 min</span>
+          </li>
+          <li id="Episode_09_Le_corps_avant_les_mots_en_impro" data-src="audio/improv/Episode_09_Le_corps_avant_les_mots_en_impro.m4a" data-title="Impro S1 — Épisode 9 : Le corps avant les mots en impro" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 9 — Le corps avant les mots en impro</span>
+              <span class="track-sub">L'espace, le mime, les points fixes et la lenteur (Jacques Lecoq, Dan O'Connor).</span>
+            </div>
+            <span class="duration">19 min</span>
+          </li>
+          <li id="Episode_10_Quand_le_masque_prend_le_controle" data-src="audio/improv/Episode_10_Quand_le_masque_prend_le_controle.m4a" data-title="Impro S1 — Épisode 10 : Quand le masque prend le contrôle" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 10 — Quand le masque prend le contrôle</span>
+              <span class="track-sub">Le masque, la transe et l'expression faciale (Keith Johnstone, Michel Saint-Denis).</span>
+            </div>
+            <span class="duration">15 min</span>
+          </li>
+          <li id="Episode_11_Briser_l_armure_du_stereotype" data-src="audio/improv/Episode_11_Briser_l_armure_du_stereotype.m4a" data-title="Impro S1 — Épisode 11 : Briser l&#x27;armure du stéréotype" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 11 — Briser l'armure du stéréotype</span>
+              <span class="track-sub">Dépasser le cliché avec Opposite, Arbitrary, Extreme (The Second City, Mick Napier).</span>
+            </div>
+            <span class="duration">19 min</span>
+          </li>
+          <li id="Episode_12_Votre_attitude_dicte_le_comportement_des_autres" data-src="audio/improv/Episode_12_Votre_attitude_dicte_le_comportement_des_autres.m4a" data-title="Impro S1 — Épisode 12 : Votre attitude dicte le comportement des autres" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 12 — Votre attitude dicte le comportement des autres</span>
+              <span class="track-sub">Jouer des attitudes précises envers l'autre et l'apport du théâtre-forum (Augusto Boal, Neil Mullarkey).</span>
+            </div>
+            <span class="duration">12 min</span>
+          </li>
+          <li id="Episode_13_La_puissance_theatrale_du_grommelot" data-src="audio/improv/Episode_13_La_puissance_theatrale_du_grommelot.m4a" data-title="Impro S1 — Épisode 13 : La puissance théâtrale du grommelot" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 13 — La puissance théâtrale du grommelot</span>
+              <span class="track-sub">Le langage inventé (Gibberish), l'écoute non verbale et l'héritage de Dario Fo et Viola Spolin.</span>
+            </div>
+            <span class="duration">22 min</span>
+          </li>
+          <li id="Episode_14_La_contrainte_stricte_tue_le_bavardage" data-src="audio/improv/Episode_14_La_contrainte_stricte_tue_le_bavardage.m4a" data-title="Impro S1 — Épisode 14 : La contrainte stricte tue le bavardage" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 14 — La contrainte stricte tue le bavardage</span>
+              <span class="track-sub">Les contraintes qui libèrent (Good Games vs Waffle, David Fenton, Peter Brook).</span>
+            </div>
+            <span class="duration">16 min</span>
+          </li>
+          <li id="Episode_15_Le_hockey_au_secours_du_theatre" data-src="audio/improv/Episode_15_Le_hockey_au_secours_du_theatre.m4a" data-title="Impro S1 — Épisode 15 : Le hockey au secours du théâtre" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 15 — Le hockey au secours du théâtre</span>
+              <span class="track-sub">Jouer avec les univers, les genres et l'histoire du Match d'improvisation (Robert Gravel, Yvon Leduc).</span>
+            </div>
+            <span class="duration">18 min</span>
+          </li>
+          <li id="Episode_16_Apprivoiser_la_perte_de_controle_par_l_improvisation" data-src="audio/improv/Episode_16_Apprivoiser_la_perte_de_controle_par_l_improvisation.m4a" data-title="Impro S1 — Épisode 16 : Apprivoiser la perte de contrôle par l&#x27;improvisation" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 16 — Apprivoiser la perte de contrôle par l'improvisation</span>
+              <span class="track-sub">Lâcher le volant : les profils Clevers vs Quiets et l'exercice Sandy Carroll.</span>
+            </div>
+            <span class="duration">15 min</span>
+          </li>
+          <li id="Episode_17_La_mecanique_secrete_de_l_improvisation_theatrale" data-src="audio/improv/Episode_17_La_mecanique_secrete_de_l_improvisation_theatrale.m4a" data-title="Impro S1 — Épisode 17 : La mécanique secrète de l&#x27;improvisation théâtrale" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 17 — La mécanique secrète de l'improvisation théâtrale</span>
+              <span class="track-sub">« Finding the Game in the Scene » et le format Harold : le dialogue entre Chicago et Calgary.</span>
+            </div>
+            <span class="duration">18 min</span>
+          </li>
+          <li id="Episode_18_Eliminer_le_remplissage_grace_a_l_improvisation" data-src="audio/improv/Episode_18_Eliminer_le_remplissage_grace_a_l_improvisation.m4a" data-title="Impro S1 — Épisode 18 : Éliminer le remplissage grâce à l&#x27;improvisation" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 18 — Éliminer le remplissage grâce à l'improvisation</span>
+              <span class="track-sub">Savoir s'arrêter, éviter le remplissage et recevoir un retour constructif.</span>
+            </div>
+            <span class="duration">14 min</span>
+          </li>
+          <li id="Episode_19_L_improvisation_theatrale_sans_filet" data-src="audio/improv/Episode_19_L_improvisation_theatrale_sans_filet.m4a" data-title="Impro S1 — Épisode 19 : L&#x27;improvisation théâtrale sans filet" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 19 — L'improvisation théâtrale sans filet</span>
+              <span class="track-sub">Il n'y a pas de règles absolues : le paradoxe de l'improvisation et le trac devant un public.</span>
+            </div>
+            <span class="duration">16 min</span>
+          </li>
+          <li id="Episode_20_L_improvisation_comme_outil_de_survie_en_entreprise" data-src="audio/improv/Episode_20_L_improvisation_comme_outil_de_survie_en_entreprise.m4a" data-title="Impro S1 — Épisode 20 : L&#x27;improvisation comme outil de survie en entreprise" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 20 (final) — L'improvisation comme outil de survie en entreprise</span>
+              <span class="track-sub">L'improvisation appliquée au quotidien, aux réunions, à la prise de parole et au monde professionnel.</span>
+            </div>
+            <span class="duration">15 min</span>
+          </li>
+          <li id="Bonus_02_L_anatomie_d_une_histoire_captivante" data-src="audio/improv/Bonus_02_L_anatomie_d_une_histoire_captivante.m4a" data-title="Impro S1 — Hors-série 2 : L&#x27;anatomie d&#x27;une histoire captivante" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Hors-série 2 (passerelle vers la saison 2) — L'anatomie d'une histoire captivante</span>
+              <span class="track-sub">Raconter une histoire captivante : l'équilibre « Avance &amp; Colore », l'honnêteté narrative de Chris Gethard (A Bad Idea I'm About to Do), Ira Glass et The Moth.</span>
             </div>
             <span class="duration">17 min</span>
+          </li>
+        </ul>
+
+        <div class="sub-label">Saison 2 — L'Art du Storytelling · à venir</div>
+        <p class="improv-intro">12 épisodes en format long, dans le prolongement du hors-série 2 : de l'instant improvisé à l'architecture des récits (John Truby, Christopher Vogler, Kenneth Burke, Margot Leitman, Doug Lipman, Stella Adler, Dan O'Shannon, Ryan Mathews &amp; Watts Wacker).</p>
+        <div class="sub-label sub-acte">Acte I : Trouver et incarner son histoire</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 1 — La prémisse et le « Designing Principle »</span>
+              <span class="track-sub">John Truby</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 2 — « Truth Story » vs « True Story » : pourquoi les faits ne suffisent pas</span>
+              <span class="track-sub">Ryan Mathews &amp; Watts Wacker, Platon</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 3 — Raconter le banal et montrer ses failles</span>
+              <span class="track-sub">Margot Leitman</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 4 — Le Triangle du Conteur et la « Most Important Thing » (MIT)</span>
+              <span class="track-sub">Doug Lipman</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+        <div class="sub-label sub-acte">Acte II : Architecture, mythe et psychologie</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 5 — L'ADN du récit : les 7 étapes organiques</span>
+              <span class="track-sub">John Truby</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 6 — Le Voyage du Héros et le passage à l'action</span>
+              <span class="track-sub">Christopher Vogler</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 7 — Les 5 leviers de la motivation : la Pentade dramatiste</span>
+              <span class="track-sub">Kenneth Burke</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 8 — L'argument moral, le monde du récit et les symboles</span>
+              <span class="track-sub">John Truby</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+        <div class="sub-label sub-acte">Acte III : Mettre en scène, émouvoir et fédérer</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 9 — L'imagination sensorielle et l'action avant l'émotion</span>
+              <span class="track-sub">Stella Adler &amp; Doug Lipman</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 10 — « Leaning Forward » vs « Leaning Back » : piloter l'attention</span>
+              <span class="track-sub">Doug Lipman</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 11 — La mécanique de « l'événement comique »</span>
+              <span class="track-sub">Dan O'Shannon</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 12 (final) — Les 10 fonctions du récit pour fédérer</span>
+              <span class="track-sub">Ryan Mathews &amp; Watts Wacker</span>
+            </div>
+            <span class="status-tag">À venir</span>
           </li>
         </ul>
         <p class="improv-back"><button type="button" class="btn" id="improv-back">← Retour aux podcasts ITC et SII</button></p>
@@ -1008,12 +1127,12 @@
       coursPanel.hidden = on;
       improvBtn.classList.toggle('active', on);
       improvBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
-      subtitle.textContent = on ? 'Podcast d’improvisation théâtrale · 20 épisodes + 2 bonus' : subtitleCours;
+      subtitle.textContent = on ? 'L’Art de l’Improvisation & du Storytelling · saison 1' : subtitleCours;
     }
     const secretFlag = document.getElementById('secret-flag');
 
     /* Anciens noms de fichiers (avant le rangement ou le renommage dans audio/) : les liens déjà partagés restent valides */
-    const ANCIENS = {"Programmation_dynamique": "ITC_2A_17_programmation_dynamique", "Theorie_des_jeux": "ITC_2A_19_theorie_des_jeux_1", "IA": "ITC_2A_18_IA", "SQL": "ITC_2A_15_SQL", "slci": "SII_introduction_SLCI", "SII_presentation_SLCI": "SII_introduction_SLCI", "mecanique": "SII_culture_torseur", "1_analyse_systemes": "SII_1A_2_analyse_systemes", "2_outils_geometriques": "SII_1A_5_outils_geometriques", "3_cinematique": "SII_1A_6_cinematique", "4_transmission": "SII_1A_10_transmissions", "5_statique": "SII_1A_11_statique", "6_frottements_hyperstatisme": "SII_1A_12_frottement_hyperstatisme", "7_info_num": "SII_1A_7_information_numerique", "8_SLCI_modeliser": "SII_1A_3_SLCI_modeliser", "9_PFD": "SII_2A_14_dynamique_PFD", "10_energetique": "SII_2A_15_energetique", "11_puissance_RdM": "SII_2A_16_puissance_RdM", "12_SLCI_perf": "SII_2A_18_SLCI_performances", "SII_presentation_mecanique": "SII_culture_torseur", "ITC_2A_4_SQL": "ITC_2A_15_SQL", "ITC_2A_tables_hachage": "ITC_2A_16_tables_hachage", "ITC_2A_1_programmation_dynamique": "ITC_2A_17_programmation_dynamique", "ITC_2A_3_IA": "ITC_2A_18_IA", "ITC_2A_2_theorie_des_jeux": "ITC_2A_19_theorie_des_jeux_1", "Theorie_des_jeux2": "ITC_2A_20_theorie_des_jeux_2", "Theorie_des_jeux3": "ITC_2A_21_theorie_des_jeux_3", "SII_introduction_slci": "SII_introduction_SLCI", "SII_1A_ACV": "SII_1A_1_ACV", "SII_1A_1_analyse_systemes": "SII_1A_2_analyse_systemes", "SII_1A_8_SLCI_modeliser": "SII_1A_3_SLCI_modeliser", "SII_1A_2_outils_geometriques": "SII_1A_5_outils_geometriques", "SII_1A_3_cinematique": "SII_1A_6_cinematique", "SII_1A_7_information_numerique": "SII_1A_7_information_numerique", "SII_1A_diagrammes_etat": "SII_1A_9_diagrammes_etat", "SII_1A_4_transmissions": "SII_1A_10_transmissions", "SII_1A_5_statique": "SII_1A_11_statique", "SII_1A_6_frottement_hyperstatisme": "SII_1A_12_frottement_hyperstatisme", "SII_2A_9_dynamique_PFD": "SII_2A_14_dynamique_PFD", "SII_2A_10_energetique": "SII_2A_15_energetique", "SII_2A_11_puissance_RdM": "SII_2A_16_puissance_RdM", "SII_2A_IA": "SII_2A_17_IA", "SII_2A_12_SLCI_performances": "SII_2A_18_SLCI_performances", "ITC_1A_8b_complexite": "ITC_1A_11_complexite", "ITC_1A_9_representation_nombres": "ITC_1A_12_representation_nombres", "ITC_1A_10_graphes": "ITC_1A_13_graphes", "ITC_2A_11_SQL": "ITC_2A_15_SQL", "ITC_2A_12_tables_hachage": "ITC_2A_16_tables_hachage", "ITC_2A_13_programmation_dynamique": "ITC_2A_17_programmation_dynamique", "ITC_2A_14_IA": "ITC_2A_18_IA", "ITC_2A_15_theorie_des_jeux_1": "ITC_2A_19_theorie_des_jeux_1", "ITC_2A_16_theorie_des_jeux_2": "ITC_2A_20_theorie_des_jeux_2", "ITC_2A_17_theorie_des_jeux_3": "ITC_2A_21_theorie_des_jeux_3", "SII_1A_3b_causal_acausal": "SII_1A_4_causal_acausal", "SII_1A_4_outils_geometriques": "SII_1A_5_outils_geometriques", "SII_1A_5_cinematique": "SII_1A_6_cinematique", "SII_1A_6_information_numerique": "SII_1A_7_information_numerique", "SII_1A_methodes_numeriques": "SII_1A_8_methodes_numeriques", "SII_1A_7_diagrammes_etat": "SII_1A_9_diagrammes_etat", "SII_1A_8_transmissions": "SII_1A_10_transmissions", "SII_1A_9_statique": "SII_1A_11_statique", "SII_1A_10_frottement_hyperstatisme": "SII_1A_12_frottement_hyperstatisme", "SII_2A_11_dynamique_PFD": "SII_2A_14_dynamique_PFD", "SII_2A_12_energetique": "SII_2A_15_energetique", "SII_2A_13_puissance_RdM": "SII_2A_16_puissance_RdM", "SII_2A_14_IA": "SII_2A_17_IA", "SII_2A_15_SLCI_performances": "SII_2A_18_SLCI_performances", "SII_2A_16_reglages_systemes_instables": "SII_2A_19_reglages_systemes_instables", "SII_2A_10b_TdM": "SII_2A_13_theorie_mecanismes", "ITC_atrier_Programmer_proprement": "ITC_1A_2_programmer_proprement", "ITC_1A_2_chercher": "ITC_1A_3_chercher", "ITC_1A_3_boucles_imbriquees": "ITC_1A_4_boucles_imbriquees", "ITC_atrier_Memoire_python": "ITC_1A_5_memoire_python", "ITC_1A_4_recursivite": "ITC_1A_6_recursivite", "ITC_1A_5_gloutons": "ITC_1A_7_gloutons", "ITC_1A_6_images": "ITC_1A_8_images", "ITC_1A_7_tris": "ITC_1A_9_tris", "ITC_1A_8_prouver_mesurer": "ITC_1A_10_prouver_mesurer", "ITC_1A_9_complexite": "ITC_1A_11_complexite", "ITC_1A_10_representation_nombres": "ITC_1A_12_representation_nombres", "ITC_1A_11_graphes": "ITC_1A_13_graphes", "ITC_2A_12_SQL": "ITC_2A_15_SQL", "ITC_2A_13_tables_hachage": "ITC_2A_16_tables_hachage", "ITC_2A_14_programmation_dynamique": "ITC_2A_17_programmation_dynamique", "ITC_2A_15_IA": "ITC_2A_18_IA", "ITC_2A_16_theorie_des_jeux_1": "ITC_2A_19_theorie_des_jeux_1", "ITC_2A_17_theorie_des_jeux_2": "ITC_2A_20_theorie_des_jeux_2", "ITC_2A_18_theorie_des_jeux_3": "ITC_2A_21_theorie_des_jeux_3", "ITC_1A_graphe_Le_Nombre_de_Dieu_du_Rubik_s_Cube": "ITC_1A_14_nombre_de_Dieu_Rubik", "ITC_2A_14_SQL": "ITC_2A_15_SQL", "ITC_2A_15_tables_hachage": "ITC_2A_16_tables_hachage", "ITC_2A_16_programmation_dynamique": "ITC_2A_17_programmation_dynamique", "ITC_2A_17_IA": "ITC_2A_18_IA", "ITC_2A_18_theorie_des_jeux_1": "ITC_2A_19_theorie_des_jeux_1", "ITC_2A_19_theorie_des_jeux_2": "ITC_2A_20_theorie_des_jeux_2", "ITC_2A_20_theorie_des_jeux_3": "ITC_2A_21_theorie_des_jeux_3"};
+    const ANCIENS = {"Programmation_dynamique": "ITC_2A_17_programmation_dynamique", "Theorie_des_jeux": "ITC_2A_19_theorie_des_jeux_1", "IA": "ITC_2A_18_IA", "SQL": "ITC_2A_15_SQL", "slci": "SII_introduction_SLCI", "SII_presentation_SLCI": "SII_introduction_SLCI", "mecanique": "SII_culture_torseur", "1_analyse_systemes": "SII_1A_2_analyse_systemes", "2_outils_geometriques": "SII_1A_5_outils_geometriques", "3_cinematique": "SII_1A_6_cinematique", "4_transmission": "SII_1A_10_transmissions", "5_statique": "SII_1A_11_statique", "6_frottements_hyperstatisme": "SII_1A_12_frottement_hyperstatisme", "7_info_num": "SII_1A_7_information_numerique", "8_SLCI_modeliser": "SII_1A_3_SLCI_modeliser", "9_PFD": "SII_2A_14_dynamique_PFD", "10_energetique": "SII_2A_15_energetique", "11_puissance_RdM": "SII_2A_16_puissance_RdM", "12_SLCI_perf": "SII_2A_18_SLCI_performances", "SII_presentation_mecanique": "SII_culture_torseur", "ITC_2A_4_SQL": "ITC_2A_15_SQL", "ITC_2A_tables_hachage": "ITC_2A_16_tables_hachage", "ITC_2A_1_programmation_dynamique": "ITC_2A_17_programmation_dynamique", "ITC_2A_3_IA": "ITC_2A_18_IA", "ITC_2A_2_theorie_des_jeux": "ITC_2A_19_theorie_des_jeux_1", "Theorie_des_jeux2": "ITC_2A_20_theorie_des_jeux_2", "Theorie_des_jeux3": "ITC_2A_21_theorie_des_jeux_3", "SII_introduction_slci": "SII_introduction_SLCI", "SII_1A_ACV": "SII_1A_1_ACV", "SII_1A_1_analyse_systemes": "SII_1A_2_analyse_systemes", "SII_1A_8_SLCI_modeliser": "SII_1A_3_SLCI_modeliser", "SII_1A_2_outils_geometriques": "SII_1A_5_outils_geometriques", "SII_1A_3_cinematique": "SII_1A_6_cinematique", "SII_1A_7_information_numerique": "SII_1A_7_information_numerique", "SII_1A_diagrammes_etat": "SII_1A_9_diagrammes_etat", "SII_1A_4_transmissions": "SII_1A_10_transmissions", "SII_1A_5_statique": "SII_1A_11_statique", "SII_1A_6_frottement_hyperstatisme": "SII_1A_12_frottement_hyperstatisme", "SII_2A_9_dynamique_PFD": "SII_2A_14_dynamique_PFD", "SII_2A_10_energetique": "SII_2A_15_energetique", "SII_2A_11_puissance_RdM": "SII_2A_16_puissance_RdM", "SII_2A_IA": "SII_2A_17_IA", "SII_2A_12_SLCI_performances": "SII_2A_18_SLCI_performances", "ITC_1A_8b_complexite": "ITC_1A_11_complexite", "ITC_1A_9_representation_nombres": "ITC_1A_12_representation_nombres", "ITC_1A_10_graphes": "ITC_1A_13_graphes", "ITC_2A_11_SQL": "ITC_2A_15_SQL", "ITC_2A_12_tables_hachage": "ITC_2A_16_tables_hachage", "ITC_2A_13_programmation_dynamique": "ITC_2A_17_programmation_dynamique", "ITC_2A_14_IA": "ITC_2A_18_IA", "ITC_2A_15_theorie_des_jeux_1": "ITC_2A_19_theorie_des_jeux_1", "ITC_2A_16_theorie_des_jeux_2": "ITC_2A_20_theorie_des_jeux_2", "ITC_2A_17_theorie_des_jeux_3": "ITC_2A_21_theorie_des_jeux_3", "SII_1A_3b_causal_acausal": "SII_1A_4_causal_acausal", "SII_1A_4_outils_geometriques": "SII_1A_5_outils_geometriques", "SII_1A_5_cinematique": "SII_1A_6_cinematique", "SII_1A_6_information_numerique": "SII_1A_7_information_numerique", "SII_1A_methodes_numeriques": "SII_1A_8_methodes_numeriques", "SII_1A_7_diagrammes_etat": "SII_1A_9_diagrammes_etat", "SII_1A_8_transmissions": "SII_1A_10_transmissions", "SII_1A_9_statique": "SII_1A_11_statique", "SII_1A_10_frottement_hyperstatisme": "SII_1A_12_frottement_hyperstatisme", "SII_2A_11_dynamique_PFD": "SII_2A_14_dynamique_PFD", "SII_2A_12_energetique": "SII_2A_15_energetique", "SII_2A_13_puissance_RdM": "SII_2A_16_puissance_RdM", "SII_2A_14_IA": "SII_2A_17_IA", "SII_2A_15_SLCI_performances": "SII_2A_18_SLCI_performances", "SII_2A_16_reglages_systemes_instables": "SII_2A_19_reglages_systemes_instables", "SII_2A_10b_TdM": "SII_2A_13_theorie_mecanismes", "ITC_atrier_Programmer_proprement": "ITC_1A_2_programmer_proprement", "ITC_1A_2_chercher": "ITC_1A_3_chercher", "ITC_1A_3_boucles_imbriquees": "ITC_1A_4_boucles_imbriquees", "ITC_atrier_Memoire_python": "ITC_1A_5_memoire_python", "ITC_1A_4_recursivite": "ITC_1A_6_recursivite", "ITC_1A_5_gloutons": "ITC_1A_7_gloutons", "ITC_1A_6_images": "ITC_1A_8_images", "ITC_1A_7_tris": "ITC_1A_9_tris", "ITC_1A_8_prouver_mesurer": "ITC_1A_10_prouver_mesurer", "ITC_1A_9_complexite": "ITC_1A_11_complexite", "ITC_1A_10_representation_nombres": "ITC_1A_12_representation_nombres", "ITC_1A_11_graphes": "ITC_1A_13_graphes", "ITC_2A_12_SQL": "ITC_2A_15_SQL", "ITC_2A_13_tables_hachage": "ITC_2A_16_tables_hachage", "ITC_2A_14_programmation_dynamique": "ITC_2A_17_programmation_dynamique", "ITC_2A_15_IA": "ITC_2A_18_IA", "ITC_2A_16_theorie_des_jeux_1": "ITC_2A_19_theorie_des_jeux_1", "ITC_2A_17_theorie_des_jeux_2": "ITC_2A_20_theorie_des_jeux_2", "ITC_2A_18_theorie_des_jeux_3": "ITC_2A_21_theorie_des_jeux_3", "ITC_1A_graphe_Le_Nombre_de_Dieu_du_Rubik_s_Cube": "ITC_1A_14_nombre_de_Dieu_Rubik", "ITC_2A_14_SQL": "ITC_2A_15_SQL", "ITC_2A_15_tables_hachage": "ITC_2A_16_tables_hachage", "ITC_2A_16_programmation_dynamique": "ITC_2A_17_programmation_dynamique", "ITC_2A_17_IA": "ITC_2A_18_IA", "ITC_2A_18_theorie_des_jeux_1": "ITC_2A_19_theorie_des_jeux_1", "ITC_2A_19_theorie_des_jeux_2": "ITC_2A_20_theorie_des_jeux_2", "ITC_2A_20_theorie_des_jeux_3": "ITC_2A_21_theorie_des_jeux_3", "Episode_04_Briser_la_routine_grace_au_Tilt": "Episode_05_Briser_la_routine_grace_au_Tilt", "Episode_05_Les_mecanismes_inconscients_du_statut": "Episode_04_Les_mecanismes_inconscients_du_statut", "Episode_16_La_mecanique_secrete_de_l_improvisation_theatrale": "Episode_17_La_mecanique_secrete_de_l_improvisation_theatrale", "Episode_17_Apprivoiser_la_perte_de_controle_par_l_improvisation": "Episode_16_Apprivoiser_la_perte_de_controle_par_l_improvisation"};
 
     function playSource(src, title, activeElement = null) {
       tracks.forEach(t => t.classList.remove('active'));
