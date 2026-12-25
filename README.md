@@ -52,15 +52,16 @@ Hors série et hors année :
 - **11. Complexité d'un algorithme** (`ITC_1A_11_complexite.m4a`)
 - **12. Les nombres** (`ITC_1A_12_representation_nombres.m4a`)
 - **13. Graphes** (`ITC_1A_13_graphes.m4a`)
+- **14. Graphes : le nombre de Dieu du Rubik's Cube** (`ITC_1A_14_nombre_de_Dieu_Rubik.m4a`)
 
 #### 2e année
-- **14. Bases de données (SQL)** (`ITC_2A_14_SQL.m4a`)
-- **15. Tables de hachage** (`ITC_2A_15_tables_hachage.m4a`)
-- **16. Programmation dynamique** (`ITC_2A_16_programmation_dynamique.m4a`)
-- **17. Intelligence artificielle** (`ITC_2A_17_IA.m4a`)
-- **18. Théorie des jeux (partie 1)** (`ITC_2A_18_theorie_des_jeux_1.m4a`)
-- **19. Théorie des jeux (partie 2)** (`ITC_2A_19_theorie_des_jeux_2.m4a`)
-- **20. Théorie des jeux (partie 3)** (`ITC_2A_20_theorie_des_jeux_3.m4a`)
+- **15. Bases de données (SQL)** (`ITC_2A_15_SQL.m4a`)
+- **16. Tables de hachage** (`ITC_2A_16_tables_hachage.m4a`)
+- **17. Programmation dynamique** (`ITC_2A_17_programmation_dynamique.m4a`)
+- **18. Intelligence artificielle** (`ITC_2A_18_IA.m4a`)
+- **19. Théorie des jeux (partie 1)** (`ITC_2A_19_theorie_des_jeux_1.m4a`)
+- **20. Théorie des jeux (partie 2)** (`ITC_2A_20_theorie_des_jeux_2.m4a`)
+- **21. Théorie des jeux (partie 3)** (`ITC_2A_21_theorie_des_jeux_3.m4a`)
 
 #### Culture
 - **Informaticiens** (`ITC_culture_informaticiens.m4a`)
@@ -133,13 +134,14 @@ Hors série et hors année :
     │   ├── ITC_1A_11_complexite.m4a
     │   ├── ITC_1A_12_representation_nombres.m4a
     │   ├── ITC_1A_13_graphes.m4a
-    │   ├── ITC_2A_14_SQL.m4a
-    │   ├── ITC_2A_15_tables_hachage.m4a
-    │   ├── ITC_2A_16_programmation_dynamique.m4a
-    │   ├── ITC_2A_17_IA.m4a
-    │   ├── ITC_2A_18_theorie_des_jeux_1.m4a
-    │   ├── ITC_2A_19_theorie_des_jeux_2.m4a
-    │   ├── ITC_2A_20_theorie_des_jeux_3.m4a
+    │   ├── ITC_1A_14_nombre_de_Dieu_Rubik.m4a
+    │   ├── ITC_2A_15_SQL.m4a
+    │   ├── ITC_2A_16_tables_hachage.m4a
+    │   ├── ITC_2A_17_programmation_dynamique.m4a
+    │   ├── ITC_2A_18_IA.m4a
+    │   ├── ITC_2A_19_theorie_des_jeux_1.m4a
+    │   ├── ITC_2A_20_theorie_des_jeux_2.m4a
+    │   ├── ITC_2A_21_theorie_des_jeux_3.m4a
     │   ├── ITC_culture_informaticiens.m4a
     │   └── ITC_culture_IA_et_Python.m4a
     └── SII/
