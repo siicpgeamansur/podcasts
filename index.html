@@ -302,6 +302,29 @@
       }
     }
 
+    .season-toggle {
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .season-toggle .chevron {
+      display: inline-block;
+      margin-left: 6px;
+      transition: transform 0.2s;
+    }
+
+    .column-card.folded .season-toggle {
+      margin-bottom: 0;
+    }
+
+    .column-card.folded .season-toggle .chevron {
+      transform: rotate(-90deg);
+    }
+
+    .column-card.folded > :not(.column-header) {
+      display: none;
+    }
+
     .columns.trio .improv-back {
       grid-column: 1 / -1;
       margin-top: 0;
@@ -841,9 +864,9 @@
     <div class="columns trio" id="improv" hidden>
       <!-- Saison 1 (fichiers dans audio/improv/saison1/) -->
       <section class="column-card" aria-label="Improvisation, saison 1 : Les Fondations de l'Improvisation">
-        <div class="column-header improv">
+        <div class="column-header improv season-toggle" role="button" tabindex="0" aria-expanded="true" title="Replier / déplier la saison">
           <span>Saison 1</span>
-          <span class="count-pill">22 épisodes</span>
+          <span class="count-pill">22 épisodes <span class="chevron" aria-hidden="true">▾</span></span>
         </div>
 
         <div class="sub-label">Les Fondations de l'Improvisation</div>
@@ -1008,9 +1031,9 @@
 
       <!-- Saison 2 (fichiers dans audio/improv/saison2/) -->
       <section class="column-card" aria-label="Improvisation, saison 2 : L'Art du Storytelling">
-        <div class="column-header improv">
+        <div class="column-header improv season-toggle" role="button" tabindex="0" aria-expanded="true" title="Replier / déplier la saison">
           <span>Saison 2</span>
-          <span class="count-pill">15 épisodes</span>
+          <span class="count-pill">15 épisodes <span class="chevron" aria-hidden="true">▾</span></span>
         </div>
 
         <div class="sub-label">L'Art du Storytelling</div>
@@ -1139,9 +1162,9 @@
 
       <!-- Saison 3 (fichiers dans audio/improv/saison3/) -->
       <section class="column-card" aria-label="Improvisation, saison 3 : Perfectionner son jeu d'improvisateur">
-        <div class="column-header improv">
+        <div class="column-header improv season-toggle" role="button" tabindex="0" aria-expanded="true" title="Replier / déplier la saison">
           <span>Saison 3</span>
-          <span class="count-pill">5 / 18 en ligne</span>
+          <span class="count-pill">5 / 18 en ligne <span class="chevron" aria-hidden="true">▾</span></span>
         </div>
 
         <div class="sub-label">Perfectionner son jeu d'improvisateur</div>
@@ -1356,7 +1379,25 @@
       });
     }
 
+    /* Saisons d'impro repliables (repliées par défaut sur petit écran) */
+    function plier(card, folded) {
+      card.classList.toggle('folded', folded);
+      card.querySelector('.season-toggle').setAttribute('aria-expanded', String(!folded));
+    }
+    const saisons = [...document.querySelectorAll('#improv .season-toggle')].map(h => h.closest('.column-card'));
+    const petitEcran = window.matchMedia('(max-width: 1000px)').matches;
+    saisons.forEach((card) => {
+      const h = card.querySelector('.season-toggle');
+      plier(card, petitEcran);
+      h.addEventListener('click', () => plier(card, !card.classList.contains('folded')));
+      h.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); h.click(); }
+      });
+    });
+
     function loadTrack(trackElement, autoPlay = false) {
+      const saison = trackElement.closest('#improv .column-card');
+      if (saison) plier(saison, false);
       tracks.forEach(t => t.classList.remove('active'));
       if (secretFlag) secretFlag.classList.remove('active');
       trackElement.classList.add('active');
