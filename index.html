@@ -290,6 +290,23 @@
       margin: 0 auto;
     }
 
+    .columns.trio {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    @media (max-width: 1000px) {
+      .columns.trio {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 720px;
+        margin: 0 auto;
+      }
+    }
+
+    .columns.trio .improv-back {
+      grid-column: 1 / -1;
+      margin-top: 0;
+    }
+
     .columns[hidden] {
       display: none;
     }
@@ -821,14 +838,15 @@
     </div>
 
     <!-- Espace caché : podcast d'improvisation théâtrale (fichiers dans audio/improv/), ouvert par les masques en bas de page -->
-    <div class="columns single" id="improv" hidden>
-      <section class="column-card" aria-label="Podcast L'Art de l'Improvisation et du Storytelling">
+    <div class="columns trio" id="improv" hidden>
+      <!-- Saison 1 (fichiers dans audio/improv/saison1/) -->
+      <section class="column-card" aria-label="Improvisation, saison 1 : Les Fondations de l'Improvisation">
         <div class="column-header improv">
-          <span>L'Art de l'Improvisation &amp; du Storytelling</span>
-          <span class="count-pill">S1 · 22 — S2 · 15 — S3 · 5/18</span>
+          <span>Saison 1</span>
+          <span class="count-pill">22 épisodes</span>
         </div>
 
-        <div class="sub-label">Saison 1 — Les Fondations de l'Improvisation</div>
+        <div class="sub-label">Les Fondations de l'Improvisation</div>
         <p class="improv-intro">D'après <i>The Improv Handbook</i> (Tom Salinsky &amp; Deborah Frances-White), enrichi par Keith Johnstone, Viola Spolin, Del Close, Charna Halpern, Jacques Copeau et Nabla Leviste : lâcher le contrôle mental, écouter, bâtir une scène, manier le statut, utiliser le corps et affronter le public. Ordre d'écoute recommandé :</p>
         <ul class="playlist">
           <li id="Bonus_01_Apprivoiser_l_imprevu_grace_a_l_improvisation" data-src="audio/improv/saison1/Bonus_01_Apprivoiser_l_imprevu_grace_a_l_improvisation.m4a" data-title="Impro S1 — Hors-série 1 : Apprivoiser l&#x27;imprévu grâce à l&#x27;improvisation" tabindex="0" role="button">
@@ -986,8 +1004,16 @@
             <span class="duration">17 min</span>
           </li>
         </ul>
+      </section>
 
-        <div class="sub-label">Saison 2 — L'Art du Storytelling</div>
+      <!-- Saison 2 (fichiers dans audio/improv/saison2/) -->
+      <section class="column-card" aria-label="Improvisation, saison 2 : L'Art du Storytelling">
+        <div class="column-header improv">
+          <span>Saison 2</span>
+          <span class="count-pill">15 épisodes</span>
+        </div>
+
+        <div class="sub-label">L'Art du Storytelling</div>
         <p class="improv-intro">13 épisodes + 2 hors-séries, dans le prolongement du hors-série passerelle : de l'instant improvisé à l'architecture des récits. Rhétorique des motivations (Kenneth Burke), dramaturgie organique (John Truby), grandes intrigues universelles (Ronald Tobias, Christopher Booker), structure mythique (Christopher Vogler), récit personnel et oral (Margot Leitman, Doug Lipman), jeu d'acteur (Stella Adler), science du rire (Dan O'Shannon), storytelling stratégique (Ryan Mathews &amp; Watts Wacker) et écriture par l'improvisation (Matt Fotis).</p>
         <div class="sub-label sub-acte">Ouverture</div>
         <ul class="playlist">
@@ -1109,7 +1135,16 @@
             <span class="duration">12 min</span>
           </li>
         </ul>
-        <div class="sub-label">Saison 3 — Perfectionner son jeu d'improvisateur</div>
+      </section>
+
+      <!-- Saison 3 (fichiers dans audio/improv/saison3/) -->
+      <section class="column-card" aria-label="Improvisation, saison 3 : Perfectionner son jeu d'improvisateur">
+        <div class="column-header improv">
+          <span>Saison 3</span>
+          <span class="count-pill">5 / 18 en ligne</span>
+        </div>
+
+        <div class="sub-label">Perfectionner son jeu d'improvisateur</div>
         <p class="improv-intro">15 épisodes + 3 hors-séries : présence et vérité du jeu, scènes difficiles et « Game », puis grands formats avancés et état de grâce collectif.</p>
         <div class="sub-label sub-acte">Ouverture</div>
         <ul class="playlist">
@@ -1255,8 +1290,8 @@
             <span class="status-tag">À venir</span>
           </li>
         </ul>
-        <p class="improv-back"><button type="button" class="btn" id="improv-back">← Retour aux podcasts ITC et SII</button></p>
       </section>
+      <p class="improv-back"><button type="button" class="btn" id="improv-back">← Retour aux podcasts ITC et SII</button></p>
     </div>
 
     <div class="secret-footer">
