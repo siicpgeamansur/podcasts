@@ -24,6 +24,8 @@
       --sii-soft: rgba(52, 211, 153, 0.12);
       --improv: #f5c542;
       --improv-soft: rgba(245, 197, 66, 0.12);
+      --magie: #c4b5fd;
+      --magie-soft: rgba(167, 139, 250, 0.13);
       --error: #f87171;
       --hover: #161616;
       --locked: rgba(255, 255, 255, 0.03);
@@ -46,6 +48,8 @@
       --sii-soft: rgba(4, 120, 87, 0.08);
       --improv: #a16207;
       --improv-soft: rgba(161, 98, 7, 0.08);
+      --magie: #6d28d9;
+      --magie-soft: rgba(109, 40, 217, 0.08);
       --error: #b91c1c;
       --hover: #eef0f3;
       --locked: rgba(0, 0, 0, 0.03);
@@ -338,6 +342,12 @@
       color: var(--improv);
       background-color: var(--improv-soft);
       border-left: 4px solid var(--improv);
+    }
+
+    .column-header.magie {
+      color: var(--magie);
+      background-color: var(--magie-soft);
+      border-left: 4px solid var(--magie);
     }
 
     .improv-intro {
@@ -1338,7 +1348,158 @@
           </li>
         </ul>
       </section>
-      <p class="improv-back"><button type="button" class="btn" id="improv-back">← Retour aux podcasts ITC et SII</button></p>
+      <p class="improv-back"><button type="button" class="btn space-back" id="improv-back">← Retour aux podcasts ITC et SII</button></p>
+    </div>
+
+    <!-- Espace caché : podcast sur la magie (fichiers dans audio/magie/), ouvert par le chapeau en bas de page -->
+    <div class="columns single" id="magie" hidden>
+      <section class="column-card" aria-label="Podcast sur la magie et l'illusionnisme">
+        <div class="column-header magie">
+          <span>Magie &amp; illusionnisme</span>
+          <span class="count-pill">2 / 18 en ligne</span>
+        </div>
+
+        <p class="improv-intro">De Robert-Houdin au mentalisme : l'histoire de l'illusion moderne, les pièges de notre attention, les grands classiques du close-up et la frontière éthique. Chaque épisode se termine par un défi pratique.</p>
+        <div class="sub-label">Arc 1 — Aux origines de l'illusion moderne</div>
+        <ul class="playlist">
+          <li id="Magie_Episode_01_Robert_Houdin_l_horloger_devenu_illusionniste" data-src="audio/magie/Episode_01_Robert_Houdin_l_horloger_devenu_illusionniste.m4a" data-title="Magie — Épisode 1 : Robert-Houdin, l&#x27;horloger devenu illusionniste" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 1 — Robert-Houdin, l'horloger devenu illusionniste</span>
+              <span class="track-sub">Comment un artisan du XIXe siècle a fait sortir la magie des foires de rue pour en faire un art théâtral fondé sur la science.</span>
+            </div>
+            <span class="duration">21 min</span>
+          </li>
+          <li id="Magie_Episode_02_Comment_Houdini_a_detruit_son_idole" data-src="audio/magie/Episode_02_Comment_Houdini_a_detruit_son_idole.m4a" data-title="Magie — Épisode 2 : Comment Houdini a détruit son idole" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 2 — Comment Houdini a détruit son idole</span>
+              <span class="track-sub">Comment la construction d'une légende personnelle passe parfois par le mythe, l'ego et la rivalité.</span>
+            </div>
+            <span class="duration">23 min</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 3 — Magie des temples, magie des scènes</span>
+              <span class="track-sub">Ce qui sépare les rituels ésotériques anciens de l'illusionnisme moderne, et ce qu'ils partagent dans la mise en scène de l'invisible.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 4 — La boîte verrouillée et les secrets des maîtres</span>
+              <span class="track-sub">Pourquoi le véritable secret d'une grande illusion ne tient pas dans le trucage matériel, mais dans l'économie des moyens.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+        <div class="sub-label">Arc 2 — Le cerveau piégé : détournement d'attention et sciences cognitives</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 5 — La main n'est jamais plus rapide que l'œil</span>
+              <span class="track-sub">Le magicien ne trompe pas par la vitesse, mais en exploitant les filtres naturels de notre attention.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 6 — Le pouvoir du regard et les temps faibles</span>
+              <span class="track-sub">Comment le regard et le relâchement émotionnel créent des « angles morts » temporels chez le spectateur.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 7 — L'art de l'anodin et le mensonge par omission</span>
+              <span class="track-sub">Ce que le spectateur juge sans importance passe sous son radar critique.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 8 — Quand les mots fabriquent l'hallucination</span>
+              <span class="track-sub">La parole ne sert pas seulement à distraire : elle modifie littéralement ce que le spectateur croit voir.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 9 — Construire la tension comme un thriller</span>
+              <span class="track-sub">Un effet magique sans dramaturgie n'est qu'un puzzle ; la tension narrative transforme un truc en expérience mémorable.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+        <div class="sub-label">Arc 3 — Les grands classiques de la manipulation et du close-up</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 10 — L'illusion sans manipulation (les tours automatiques)</span>
+              <span class="track-sub">Les tours les plus déroutants ne reposent parfois sur aucune adresse manuelle, mais sur les mathématiques, la parité et la logique.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 11 — La Bible des tricheurs et des cartomanes</span>
+              <span class="track-sub">Comment les techniques clandestines des salles de jeu ont donné naissance à la cartomagie moderne.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 12 — L'argent qui fond dans les mains (la magie des pièces)</span>
+              <span class="track-sub">Faire disparaître ou traverser la matière avec un objet que tout le monde connaît par cœur : une pièce de monnaie.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 13 — La magie des objets du quotidien</span>
+              <span class="track-sub">L'émerveillement est d'autant plus fort que l'objet semble banal, emprunté et impossible à truquer.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+        <div class="sub-label">Arc 4 — Le mentalisme, l'influence et la frontière éthique</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 14 — Naissance du mentalisme : la double-vue et les télépathes</span>
+              <span class="track-sub">Comment le mentalisme s'est émancipé de la magie pour donner l'illusion de la lecture de pensée sans prétendre à des pouvoirs occultes.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 15 — Lire un inconnu à livre ouvert (cold reading)</span>
+              <span class="track-sub">Donner l'impression de connaître intimement quelqu'un en quelques phrases, et pourquoi notre cerveau comble lui-même les vides.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 16 — L'illusion du libre arbitre (forçage et suggestion)</span>
+              <span class="track-sub">Comment amener quelqu'un à « choisir librement » exactement ce que l'on avait prévu.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 17 — Les limites de l'illusion : roulette russe, éthique et charlatans</span>
+              <span class="track-sub">Où s'arrête le divertissement et où commence la manipulation abusive ?</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 18 — L'art invisible : quand l'illusion devient poésie</span>
+              <span class="track-sub">Ce qui reste quand on a compris les mécanismes : la magie comme miroir de notre propre esprit et comme art du récit.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+      </section>
+      <p class="improv-back"><button type="button" class="btn space-back">← Retour aux podcasts ITC et SII</button></p>
     </div>
 
     <div class="secret-footer">
@@ -1361,6 +1522,16 @@
           <path d="M25.5 17.5q4-4 8 0" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
         </svg>
       </button>
+      <button type="button" class="flag-secret" id="secret-magie" aria-pressed="false" aria-label="Chapeau de magicien" title="Chapeau de magicien">
+        <svg viewBox="0 0 40 24" aria-hidden="true">
+          <rect x="12" y="2" width="14" height="15" rx="1.5" fill="#6d28d9"/>
+          <rect x="12" y="12" width="14" height="3" fill="#f43f5e"/>
+          <ellipse cx="19" cy="18" rx="12" ry="3" fill="#6d28d9"/>
+          <path d="M29 4l8 8" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round"/>
+          <path d="M35.5 10.5l1.5 1.5" stroke="#f5c542" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M33 2l.6 1.4L35 4l-1.4.6L33 6l-.6-1.4L31 4l1.4-.6z" fill="#f5c542"/>
+        </svg>
+      </button>
     </div>
   </div>
 
@@ -1368,20 +1539,31 @@
     const audioPlayer = document.getElementById('audio-player');
     const currentTitle = document.getElementById('current-title');
     const statusMsg = document.getElementById('status-msg');
-    const tracks = Array.from(document.querySelectorAll('#columns li[data-src], #improv li[data-src]'));
+    const tracks = Array.from(document.querySelectorAll('#columns li[data-src], #improv li[data-src], #magie li[data-src]'));
     const coursPanel = document.getElementById('columns');
     const improvPanel = document.getElementById('improv');
     const improvBtn = document.getElementById('secret-improv');
     const subtitle = document.querySelector('.subtitle');
     const subtitleCours = subtitle.textContent;
 
-    /* Espace caché « improvisation théâtrale » : remplace les colonnes ITC et SII */
-    function showImprov(on) {
-      improvPanel.hidden = !on;
-      coursPanel.hidden = on;
-      improvBtn.classList.toggle('active', on);
-      improvBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
-      subtitle.textContent = on ? 'L’Art de l’Improvisation & du Storytelling · saisons 1 à 3' : subtitleCours;
+    /* Espaces cachés (improvisation théâtrale, magie) : remplacent les colonnes ITC et SII */
+    const espaces = {
+      cours: { panel: coursPanel, titre: subtitleCours },
+      improv: { panel: improvPanel, btn: improvBtn, titre: 'L’Art de l’Improvisation & du Storytelling · saisons 1 à 3' },
+      magie: { panel: document.getElementById('magie'), btn: document.getElementById('secret-magie'), titre: 'Magie & illusionnisme · déroulé provisoire' }
+    };
+    function showSpace(nom) {
+      Object.entries(espaces).forEach(([k, esp]) => {
+        esp.panel.hidden = k !== nom;
+        if (esp.btn) {
+          esp.btn.classList.toggle('active', k === nom);
+          esp.btn.setAttribute('aria-pressed', k === nom ? 'true' : 'false');
+        }
+      });
+      subtitle.textContent = espaces[nom].titre;
+    }
+    function espaceDe(el) {
+      return Object.keys(espaces).find(k => espaces[k].panel.contains(el)) || 'cours';
     }
     const secretFlag = document.getElementById('secret-flag');
 
@@ -1450,15 +1632,17 @@
       });
     });
 
-    improvBtn.addEventListener('click', () => {
-      const on = improvPanel.hidden;
-      showImprov(on);
-      if (on) improvPanel.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    ['improv', 'magie'].forEach((nom) => {
+      espaces[nom].btn.addEventListener('click', () => {
+        const on = espaces[nom].panel.hidden;
+        showSpace(on ? nom : 'cours');
+        if (on) espaces[nom].panel.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      });
     });
-    document.getElementById('improv-back').addEventListener('click', () => {
-      showImprov(false);
+    document.querySelectorAll('.space-back').forEach((b) => b.addEventListener('click', () => {
+      showSpace('cours');
       window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
+    }));
 
     if (secretFlag) {
       secretFlag.addEventListener('click', () => {
@@ -1484,7 +1668,7 @@
     }
     const linked = trackFromHash();
     if (linked) {
-      if (improvPanel.contains(linked)) showImprov(true);
+      showSpace(espaceDe(linked));
       loadTrack(linked);
       linked.scrollIntoView({ block: 'center' });
     } else {
@@ -1492,7 +1676,7 @@
     }
     window.addEventListener('hashchange', () => {
       const t = trackFromHash();
-      if (t) { showImprov(improvPanel.contains(t)); loadTrack(t); }
+      if (t) { showSpace(espaceDe(t)); loadTrack(t); }
     });
 
     /* Thème : noir intense par défaut, mode clair en option (choix mémorisé) */
@@ -1518,9 +1702,9 @@
     /* Enchaînement automatique sur l'épisode suivant */
     audioPlayer.addEventListener('ended', () => {
       const currentIndex = tracks.findIndex(t => t.classList.contains('active'));
-      /* on reste dans le même espace : cours ITC/SII ou improvisation */
+      /* on reste dans le même espace : cours ITC/SII, improvisation ou magie */
       if (currentIndex >= 0 && currentIndex < tracks.length - 1 &&
-          improvPanel.contains(tracks[currentIndex]) === improvPanel.contains(tracks[currentIndex + 1])) {
+          espaceDe(tracks[currentIndex]) === espaceDe(tracks[currentIndex + 1])) {
         choisir(tracks[currentIndex + 1]);
       }
     });
