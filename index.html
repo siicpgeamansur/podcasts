@@ -26,6 +26,8 @@
       --improv-soft: rgba(245, 197, 66, 0.12);
       --magie: #c4b5fd;
       --magie-soft: rgba(167, 139, 250, 0.13);
+      --eloquence: #fda4af;
+      --eloquence-soft: rgba(251, 113, 133, 0.13);
       --error: #f87171;
       --hover: #161616;
       --locked: rgba(255, 255, 255, 0.03);
@@ -50,6 +52,8 @@
       --improv-soft: rgba(161, 98, 7, 0.08);
       --magie: #6d28d9;
       --magie-soft: rgba(109, 40, 217, 0.08);
+      --eloquence: #be123c;
+      --eloquence-soft: rgba(190, 18, 60, 0.07);
       --error: #b91c1c;
       --hover: #eef0f3;
       --locked: rgba(0, 0, 0, 0.03);
@@ -348,6 +352,12 @@
       color: var(--magie);
       background-color: var(--magie-soft);
       border-left: 4px solid var(--magie);
+    }
+
+    .column-header.eloquence {
+      color: var(--eloquence);
+      background-color: var(--eloquence-soft);
+      border-left: 4px solid var(--eloquence);
     }
 
     .improv-intro {
@@ -1502,6 +1512,132 @@
       <p class="improv-back"><button type="button" class="btn space-back">← Retour aux podcasts ITC et SII</button></p>
     </div>
 
+    <!-- Espace caché : podcast sur l'éloquence (fichiers dans audio/eloquence/), ouvert par la bulle en bas de page -->
+    <div class="columns single" id="eloquence" hidden>
+      <section class="column-card" aria-label="Podcast sur l'éloquence">
+        <div class="column-header eloquence">
+          <span>Éloquence</span>
+          <span class="count-pill">5 / 16 en ligne</span>
+        </div>
+
+        <p class="improv-intro">Se faire écouter, convaincre et débattre : l'accroche, l'argument, le récit, le silence, la voix et le corps, le choix des mots, puis l'esprit critique face aux sophismes, à la manipulation et à l'intelligence artificielle.</p>
+        <div class="sub-label">Premiers épisodes : se faire écouter et convaincre</div>
+        <ul class="playlist">
+          <li id="Eloquence_Episode_01_Se_faire_ecouter_sans_jamais_crier" data-src="audio/eloquence/Episode_01_Se_faire_ecouter_sans_jamais_crier.m4a" data-title="Éloquence — Épisode 1 : Se faire écouter sans jamais crier" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 1 — Se faire écouter sans jamais crier</span>
+              <span class="track-sub">Parler sans hausser le ton : qu’est-ce qui fait qu’on écoute ?</span>
+            </div>
+            <span class="duration">22 min</span>
+          </li>
+          <li id="Eloquence_Episode_02_Pirater_l_attention_des_le_premier_mot" data-src="audio/eloquence/Episode_02_Pirater_l_attention_des_le_premier_mot.m4a" data-title="Éloquence — Épisode 2 : Pirater l&#x27;attention dès le premier mot" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 2 — Pirater l'attention dès le premier mot</span>
+              <span class="track-sub">Les trois premières secondes : l’art de l’accroche.</span>
+            </div>
+            <span class="duration">18 min</span>
+          </li>
+          <li id="Eloquence_Episode_03_Pourquoi_un_seul_argument_convainc_mieux" data-src="audio/eloquence/Episode_03_Pourquoi_un_seul_argument_convainc_mieux.m4a" data-title="Éloquence — Épisode 3 : Pourquoi un seul argument convainc mieux" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 3 — Pourquoi un seul argument convainc mieux</span>
+              <span class="track-sub">Une seule idée, mais inattaquable.</span>
+            </div>
+            <span class="duration">17 min</span>
+          </li>
+          <li id="Eloquence_Episode_04_Pourquoi_notre_cerveau_retient_les_histoires" data-src="audio/eloquence/Episode_04_Pourquoi_notre_cerveau_retient_les_histoires.m4a" data-title="Éloquence — Épisode 4 : Pourquoi notre cerveau retient les histoires" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 4 — Pourquoi notre cerveau retient les histoires</span>
+              <span class="track-sub">Le pouvoir du récit et de la mémoire.</span>
+            </div>
+            <span class="duration">19 min</span>
+          </li>
+          <li id="Eloquence_Episode_05_Convaincre_sans_jamais_elever_la_voix" data-src="audio/eloquence/Episode_05_Convaincre_sans_jamais_elever_la_voix.m4a" data-title="Éloquence — Épisode 5 : Convaincre sans jamais élever la voix" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 5 — Convaincre sans jamais élever la voix</span>
+              <span class="track-sub">Le pouvoir du silence.</span>
+            </div>
+            <span class="duration">16 min</span>
+          </li>
+        </ul>
+        <div class="sub-label">Arc 2 (fin) — La voix, le corps et l’émotion</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 6 — Le corps ne se tait jamais : posture, regard et gestuelle</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 7 — Apprivoiser le trac et le trou de mémoire</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 8 — L’émotion juste et le rythme de la voix</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+        <div class="sub-label">Arc 3 — Le choix des mots et l’art du débat</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 9 — Effets de style et éléments de langage : quand les mots fabriquent l’évidence</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 10 — Construire sa crédibilité : ce qu’on dit et ce qu’on montre</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 11 — Répondre aux objections sans se mettre sur la défensive</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 12 — Improviser et garder le cap sous pression</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+        <div class="sub-label">Arc 4 — Relations, esprit critique et enjeux contemporains</div>
+        <ul class="playlist">
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 13 — Désamorcer les conflits du quotidien</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 14 — Déjouer les sophismes et les pièges du débat</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 15 — Convaincre ou manipuler : où passe la frontière ?</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 16 — L’éloquence face à l’intelligence artificielle</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+      </section>
+      <p class="improv-back"><button type="button" class="btn space-back">← Retour aux podcasts ITC et SII</button></p>
+    </div>
+
     <div class="secret-footer">
       <button type="button" class="flag-secret" id="secret-flag" data-src="audio/A_bad_idea_Im_about_to_do.m4a" data-title="A bad idea I'm about to do" aria-label="Drapeau britannique" title="Drapeau britannique">
         <svg viewBox="0 0 60 36" aria-hidden="true">
@@ -1532,6 +1668,12 @@
           <path d="M33 2l.6 1.4L35 4l-1.4.6L33 6l-.6-1.4L31 4l1.4-.6z" fill="#f5c542"/>
         </svg>
       </button>
+      <button type="button" class="flag-secret" id="secret-eloquence" aria-pressed="false" aria-label="Bulle de parole" title="Bulle de parole">
+        <svg viewBox="0 0 40 24" aria-hidden="true">
+          <path d="M9 2h22a5 5 0 0 1 5 5v7a5 5 0 0 1-5 5H18l-6 4v-4H9a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" fill="#fb7185"/>
+          <circle cx="13" cy="10.5" r="1.8" fill="#1a1a1a"/><circle cx="20" cy="10.5" r="1.8" fill="#1a1a1a"/><circle cx="27" cy="10.5" r="1.8" fill="#1a1a1a"/>
+        </svg>
+      </button>
     </div>
   </div>
 
@@ -1539,18 +1681,19 @@
     const audioPlayer = document.getElementById('audio-player');
     const currentTitle = document.getElementById('current-title');
     const statusMsg = document.getElementById('status-msg');
-    const tracks = Array.from(document.querySelectorAll('#columns li[data-src], #improv li[data-src], #magie li[data-src]'));
+    const tracks = Array.from(document.querySelectorAll('#columns li[data-src], #improv li[data-src], #magie li[data-src], #eloquence li[data-src]'));
     const coursPanel = document.getElementById('columns');
     const improvPanel = document.getElementById('improv');
     const improvBtn = document.getElementById('secret-improv');
     const subtitle = document.querySelector('.subtitle');
     const subtitleCours = subtitle.textContent;
 
-    /* Espaces cachés (improvisation théâtrale, magie) : remplacent les colonnes ITC et SII */
+    /* Espaces cachés (improvisation théâtrale, magie, éloquence) : remplacent les colonnes ITC et SII */
     const espaces = {
       cours: { panel: coursPanel, titre: subtitleCours },
       improv: { panel: improvPanel, btn: improvBtn, titre: 'L’Art de l’Improvisation & du Storytelling · saisons 1 à 3' },
-      magie: { panel: document.getElementById('magie'), btn: document.getElementById('secret-magie'), titre: 'Magie & illusionnisme · 18 épisodes' }
+      magie: { panel: document.getElementById('magie'), btn: document.getElementById('secret-magie'), titre: 'Magie & illusionnisme · 18 épisodes' },
+      eloquence: { panel: document.getElementById('eloquence'), btn: document.getElementById('secret-eloquence'), titre: 'Éloquence · déroulé provisoire' }
     };
     function showSpace(nom) {
       Object.entries(espaces).forEach(([k, esp]) => {
@@ -1632,7 +1775,7 @@
       });
     });
 
-    ['improv', 'magie'].forEach((nom) => {
+    ['improv', 'magie', 'eloquence'].forEach((nom) => {
       espaces[nom].btn.addEventListener('click', () => {
         const on = espaces[nom].panel.hidden;
         showSpace(on ? nom : 'cours');
@@ -1702,7 +1845,7 @@
     /* Enchaînement automatique sur l'épisode suivant */
     audioPlayer.addEventListener('ended', () => {
       const currentIndex = tracks.findIndex(t => t.classList.contains('active'));
-      /* on reste dans le même espace : cours ITC/SII, improvisation ou magie */
+      /* on reste dans le même espace : cours ITC/SII, improvisation, magie ou éloquence */
       if (currentIndex >= 0 && currentIndex < tracks.length - 1 &&
           espaceDe(tracks[currentIndex]) === espaceDe(tracks[currentIndex + 1])) {
         choisir(tracks[currentIndex + 1]);
