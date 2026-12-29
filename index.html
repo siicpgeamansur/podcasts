@@ -28,6 +28,8 @@
       --magie-soft: rgba(167, 139, 250, 0.13);
       --eloquence: #fda4af;
       --eloquence-soft: rgba(251, 113, 133, 0.13);
+      --cuisine: #fdba74;
+      --cuisine-soft: rgba(251, 146, 60, 0.13);
       --error: #f87171;
       --hover: #161616;
       --locked: rgba(255, 255, 255, 0.03);
@@ -54,6 +56,8 @@
       --magie-soft: rgba(109, 40, 217, 0.08);
       --eloquence: #be123c;
       --eloquence-soft: rgba(190, 18, 60, 0.07);
+      --cuisine: #c2410c;
+      --cuisine-soft: rgba(194, 65, 12, 0.07);
       --error: #b91c1c;
       --hover: #eef0f3;
       --locked: rgba(0, 0, 0, 0.03);
@@ -358,6 +362,12 @@
       color: var(--eloquence);
       background-color: var(--eloquence-soft);
       border-left: 4px solid var(--eloquence);
+    }
+
+    .column-header.cuisine {
+      color: var(--cuisine);
+      background-color: var(--cuisine-soft);
+      border-left: 4px solid var(--cuisine);
     }
 
     .improv-intro {
@@ -1641,6 +1651,119 @@
       <p class="improv-back"><button type="button" class="btn space-back">← Retour aux podcasts ITC et SII</button></p>
     </div>
 
+    <!-- Espace caché : podcast sur la cuisine (fichiers dans audio/cuisine/), ouvert par la toque en bas de page -->
+    <div class="columns single" id="cuisine" hidden>
+      <section class="column-card" aria-label="Podcast sur la cuisine">
+        <div class="column-header cuisine">
+          <span>Cuisine &amp; sciences</span>
+          <span class="count-pill">2 / 14 en ligne</span>
+        </div>
+
+        <p class="improv-intro">Comprendre ce qui se passe dans la casserole : chaleur, émulsions, textures, levures, épices… Chaque épisode part d'une occasion de l'année pour expliquer la science derrière les gestes.</p>
+        <ul class="playlist">
+          <li id="Cuisine_Episode_01_Pourquoi_la_viande_bout_dans_la_poele" data-src="audio/cuisine/Episode_01_Pourquoi_la_viande_bout_dans_la_poele.m4a" data-title="Cuisine — Épisode 1 : Pourquoi la viande bout dans la poêle" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 1 — Pourquoi la viande bout dans la poêle</span>
+              <span class="track-sub">Saisir, dorer et maîtriser la chaleur — Occasion : Réveillon du Nouvel An.</span>
+            </div>
+            <span class="duration">15 min</span>
+          </li>
+          <li id="Cuisine_Episode_02_Pourquoi_votre_mayonnaise_tranche" data-src="audio/cuisine/Episode_02_Pourquoi_votre_mayonnaise_tranche.m4a" data-title="Cuisine — Épisode 2 : Pourquoi votre mayonnaise tranche" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 2 — Pourquoi votre mayonnaise tranche</span>
+              <span class="track-sub">L'art des sauces, des émulsions et des liaisons — Occasion : Apéritif entre amis.</span>
+            </div>
+            <span class="duration">19 min</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 3 — Mijoter, mariner et infuser les saveurs</span>
+              <span class="track-sub">Occasion : Fêtes de Noël.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 4 — Textures, sucré-salé et cuisine d'avant-garde</span>
+              <span class="track-sub">Occasion : Anniversaire convivial.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 5 — Œufs et agents levants</span>
+              <span class="track-sub">Occasion : Brunch du dimanche matin.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 6 — Cuisson douce et tempérage du chocolat</span>
+              <span class="track-sub">Occasion : Dîner en amoureux.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 7 — Fonte des fromages</span>
+              <span class="track-sub">Occasion : Soirée grand froid / retour de ski.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 8 — Chlorophylle et cuissons longues</span>
+              <span class="track-sub">Occasion : Déjeuner de printemps ou de Pâques.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 9 — Saisie, fumage et marinades</span>
+              <span class="track-sub">Occasion : Barbecue ou plancha d'été.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 10 — Maîtrise de l'eau et oxydation</span>
+              <span class="track-sub">Occasion : Pique-nique ou repas nomade.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 11 — Concentration des sucres et umami</span>
+              <span class="track-sub">Occasion : Dîner d'automne.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 12 — Système D, trio gras/acide/sel et déglaçage</span>
+              <span class="track-sub">Occasion : Dîner express de semaine.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 13 — Boulangerie, levures et réseau de gluten</span>
+              <span class="track-sub">Occasion : Goûter maison d'hiver.</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+          <li class="upcoming" aria-disabled="true">
+            <div>
+              <span class="track-title">Épisode 14 — Épices et fermentations</span>
+              <span class="track-sub">Occasion : Soirée « tour du monde ».</span>
+            </div>
+            <span class="status-tag">À venir</span>
+          </li>
+        </ul>
+      </section>
+      <p class="improv-back"><button type="button" class="btn space-back">← Retour aux podcasts ITC et SII</button></p>
+    </div>
+
     <div class="secret-footer">
       <button type="button" class="flag-secret" id="secret-flag" data-src="audio/A_bad_idea_Im_about_to_do.m4a" data-title="A bad idea I'm about to do" aria-label="Drapeau britannique" title="Drapeau britannique">
         <svg viewBox="0 0 60 36" aria-hidden="true">
@@ -1677,6 +1800,13 @@
           <circle cx="13" cy="10.5" r="1.8" fill="#1a1a1a"/><circle cx="20" cy="10.5" r="1.8" fill="#1a1a1a"/><circle cx="27" cy="10.5" r="1.8" fill="#1a1a1a"/>
         </svg>
       </button>
+      <button type="button" class="flag-secret" id="secret-cuisine" aria-pressed="false" aria-label="Toque de cuisinier" title="Toque de cuisinier">
+        <svg viewBox="0 0 40 24" aria-hidden="true">
+          <path d="M13 15c-4 0-6-2.6-6-5.3S9.4 4.5 12.6 5.2C13.6 2.6 16.5 1 20 1s6.4 1.6 7.4 4.2c3.2-.7 5.6 1.8 5.6 4.5S31 15 27 15z" fill="#f8fafc"/>
+          <rect x="13" y="14" width="14" height="7" rx="1" fill="#f8fafc"/>
+          <path d="M13 17.5h14" stroke="#fb923c" stroke-width="1.6"/>
+        </svg>
+      </button>
     </div>
   </div>
 
@@ -1684,19 +1814,20 @@
     const audioPlayer = document.getElementById('audio-player');
     const currentTitle = document.getElementById('current-title');
     const statusMsg = document.getElementById('status-msg');
-    const tracks = Array.from(document.querySelectorAll('#columns li[data-src], #improv li[data-src], #magie li[data-src], #eloquence li[data-src]'));
+    const tracks = Array.from(document.querySelectorAll('#columns li[data-src], #improv li[data-src], #magie li[data-src], #eloquence li[data-src], #cuisine li[data-src]'));
     const coursPanel = document.getElementById('columns');
     const improvPanel = document.getElementById('improv');
     const improvBtn = document.getElementById('secret-improv');
     const subtitle = document.querySelector('.subtitle');
     const subtitleCours = subtitle.textContent;
 
-    /* Espaces cachés (improvisation théâtrale, magie, éloquence) : remplacent les colonnes ITC et SII */
+    /* Espaces cachés (improvisation théâtrale, magie, éloquence, cuisine) : remplacent les colonnes ITC et SII */
     const espaces = {
       cours: { panel: coursPanel, titre: subtitleCours },
       improv: { panel: improvPanel, btn: improvBtn, titre: 'L’Art de l’Improvisation & du Storytelling · saisons 1 à 3' },
       magie: { panel: document.getElementById('magie'), btn: document.getElementById('secret-magie'), titre: 'Magie & illusionnisme · 18 épisodes' },
-      eloquence: { panel: document.getElementById('eloquence'), btn: document.getElementById('secret-eloquence'), titre: 'Éloquence · 16 épisodes' }
+      eloquence: { panel: document.getElementById('eloquence'), btn: document.getElementById('secret-eloquence'), titre: 'Éloquence · 16 épisodes' },
+      cuisine: { panel: document.getElementById('cuisine'), btn: document.getElementById('secret-cuisine'), titre: 'Cuisine & sciences · une occasion, une science' }
     };
     function showSpace(nom) {
       Object.entries(espaces).forEach(([k, esp]) => {
@@ -1778,7 +1909,7 @@
       });
     });
 
-    ['improv', 'magie', 'eloquence'].forEach((nom) => {
+    ['improv', 'magie', 'eloquence', 'cuisine'].forEach((nom) => {
       espaces[nom].btn.addEventListener('click', () => {
         const on = espaces[nom].panel.hidden;
         showSpace(on ? nom : 'cours');
@@ -1848,7 +1979,7 @@
     /* Enchaînement automatique sur l'épisode suivant */
     audioPlayer.addEventListener('ended', () => {
       const currentIndex = tracks.findIndex(t => t.classList.contains('active'));
-      /* on reste dans le même espace : cours ITC/SII, improvisation, magie ou éloquence */
+      /* on reste dans le même espace : cours ITC/SII, improvisation, magie, éloquence ou cuisine */
       if (currentIndex >= 0 && currentIndex < tracks.length - 1 &&
           espaceDe(tracks[currentIndex]) === espaceDe(tracks[currentIndex + 1])) {
         choisir(tracks[currentIndex + 1]);
