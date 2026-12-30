@@ -115,6 +115,8 @@ Hors série et hors année :
 
 ## Structure du dépôt
 
+Un site GitHub Pages est limité à 1 Go : les audios hors ITC et SII sont dans les dépôts `podcasts-improv` et `podcasts-culture`, et `index.html` les lit par leur adresse complète.
+
 ```text
 .
 ├── index.html      lecteur audio (thème noir, option mode clair)
