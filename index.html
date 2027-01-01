@@ -38,6 +38,8 @@
       --eloquence-soft: rgba(251, 113, 133, 0.13);
       --cuisine: #fdba74;
       --cuisine-soft: rgba(251, 146, 60, 0.13);
+      --snt: #4ade80;
+      --snt-soft: rgba(74, 222, 128, 0.12);
       --error: #f87171;
       --hover: #161616;
       --locked: rgba(255, 255, 255, 0.03);
@@ -66,6 +68,8 @@
       --eloquence-soft: rgba(190, 18, 60, 0.07);
       --cuisine: #c2410c;
       --cuisine-soft: rgba(194, 65, 12, 0.07);
+      --snt: #2e7d32;
+      --snt-soft: rgba(46, 125, 50, 0.08);
       --error: #b91c1c;
       --hover: #eef0f3;
       --locked: rgba(0, 0, 0, 0.03);
@@ -382,6 +386,21 @@
       border-left: 4px solid var(--cuisine);
     }
 
+    .column-header.snt {
+      color: var(--snt);
+      background-color: var(--snt-soft);
+      border-left: 4px solid var(--snt);
+    }
+
+    .btn-snt.active {
+      border-color: var(--snt);
+      color: var(--snt);
+    }
+
+    .improv-intro a {
+      color: inherit;
+    }
+
     .improv-intro {
       color: var(--muted);
       font-size: 0.88rem;
@@ -465,6 +484,7 @@
           <p class="subtitle">ITC à gauche, SII à droite · 1re et 2e année</p>
         </div>
         <div class="tools">
+          <button class="btn btn-snt" id="btn-snt" type="button" aria-pressed="false" title="Podcasts de SNT (seconde)">🎧 SNT</button>
           <a class="btn" href="https://siicpgeamansur.github.io/" title="Toutes les pages du site">← Catalogue</a>
           <button class="btn" id="theme" type="button" aria-pressed="false" aria-label="Passer en mode clair" title="Passer en mode clair">
             <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -1933,6 +1953,63 @@
       <p class="improv-back"><button type="button" class="btn space-back">← Retour aux podcasts ITC et SII</button></p>
     </div>
 
+    <!-- Espace SNT (seconde), accessible par le bouton « SNT » en haut de page ; fichiers dans audio/SNT/ -->
+    <div class="columns single" id="snt" hidden>
+      <section class="column-card" aria-label="Podcasts SNT">
+        <div class="column-header snt">
+          <span>SNT · seconde</span>
+          <span class="count-pill">6 épisodes</span>
+        </div>
+
+        <p class="improv-intro">Un épisode par thème du programme de SNT, chacun terminé par un point de Python. Les épisodes sur les réseaux sociaux et les objets connectés arrivent bientôt. Ces épisodes sont aussi sur le <a href="https://siicpgeamansur.github.io/SNT/podcasts_snt.html">site de SNT</a>.</p>
+        <ul class="playlist">
+          <li id="SNT_Episode_01_Du_code_binaire_au_crash_d_Ariane_5" data-src="audio/SNT/Episode_01_Du_code_binaire_au_crash_d_Ariane_5.m4a" data-title="SNT — Épisode 1 : Du code binaire au crash d&#x27;Ariane 5" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 1 — Du code binaire au crash d'Ariane 5</span>
+              <span class="track-sub">Penser comme une machine (bases) · Python : Variables, types de base et opérations.</span>
+            </div>
+            <span class="duration">19 min</span>
+          </li>
+          <li id="SNT_Episode_02_La_realite_materielle_du_reseau_Internet" data-src="audio/SNT/Episode_02_La_realite_materielle_du_reseau_Internet.m4a" data-title="SNT — Épisode 2 : La réalité matérielle du réseau Internet" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 2 — La réalité matérielle du réseau Internet</span>
+              <span class="track-sub">Internet · Python : Listes et indexation.</span>
+            </div>
+            <span class="duration">15 min</span>
+          </li>
+          <li id="SNT_Episode_03_Sous_le_capot_du_Web" data-src="audio/SNT/Episode_03_Sous_le_capot_du_Web.m4a" data-title="SNT — Épisode 3 : Sous le capot du Web" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 3 — Sous le capot du Web</span>
+              <span class="track-sub">Le Web · Python : Chaînes de caractères (split, recherche).</span>
+            </div>
+            <span class="duration">22 min</span>
+          </li>
+          <li id="SNT_Episode_04_Des_horloges_atomiques_a_notre_point_bleu" data-src="audio/SNT/Episode_04_Des_horloges_atomiques_a_notre_point_bleu.m4a" data-title="SNT — Épisode 4 : Des horloges atomiques à notre point bleu" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 4 — Des horloges atomiques à notre point bleu</span>
+              <span class="track-sub">Cartographie et GPS · Python : Conditions (if / elif / else) et booléens.</span>
+            </div>
+            <span class="duration">12 min</span>
+          </li>
+          <li id="SNT_Episode_05_Du_fichier_CSV_au_langage_SQL" data-src="audio/SNT/Episode_05_Du_fichier_CSV_au_langage_SQL.m4a" data-title="SNT — Épisode 5 : Du fichier CSV au langage SQL" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 5 — Du fichier CSV au langage SQL</span>
+              <span class="track-sub">Données structurées · Python : Dictionnaires et boucle for simple.</span>
+            </div>
+            <span class="duration">18 min</span>
+          </li>
+          <li id="SNT_Episode_06_Des_photons_aux_pixels_de_nos_smartphones" data-src="audio/SNT/Episode_06_Des_photons_aux_pixels_de_nos_smartphones.m4a" data-title="SNT — Épisode 6 : Des photons aux pixels de nos smartphones" tabindex="0" role="button">
+            <div>
+              <span class="track-title">Épisode 6 — Des photons aux pixels de nos smartphones</span>
+              <span class="track-sub">Photographie numérique · Python : Tableaux 2D, tuples RVB et boucles imbriquées.</span>
+            </div>
+            <span class="duration">19 min</span>
+          </li>
+        </ul>
+      </section>
+      <p class="improv-back"><button type="button" class="btn space-back">← Retour aux podcasts ITC et SII</button></p>
+    </div>
+
     <div class="secret-footer">
       <button type="button" class="flag-secret" id="secret-flag" data-src="audio/A_bad_idea_Im_about_to_do.m4a" data-title="A bad idea I'm about to do" aria-label="Drapeau britannique" title="Drapeau britannique">
         <svg viewBox="0 0 60 36" aria-hidden="true">
@@ -1983,7 +2060,7 @@
     const audioPlayer = document.getElementById('audio-player');
     const currentTitle = document.getElementById('current-title');
     const statusMsg = document.getElementById('status-msg');
-    const tracks = Array.from(document.querySelectorAll('#columns li[data-src], #improv li[data-src], #magie li[data-src], #eloquence li[data-src], #cuisine li[data-src]'));
+    const tracks = Array.from(document.querySelectorAll('#columns li[data-src], #improv li[data-src], #magie li[data-src], #eloquence li[data-src], #cuisine li[data-src], #snt li[data-src]'));
     const coursPanel = document.getElementById('columns');
     const improvPanel = document.getElementById('improv');
     const improvBtn = document.getElementById('secret-improv');
@@ -1996,7 +2073,8 @@
       improv: { panel: improvPanel, btn: improvBtn, titre: 'L’Art de l’Improvisation & du Storytelling · saisons 1 à 4' },
       magie: { panel: document.getElementById('magie'), btn: document.getElementById('secret-magie'), titre: 'Magie & illusionnisme · 18 épisodes' },
       eloquence: { panel: document.getElementById('eloquence'), btn: document.getElementById('secret-eloquence'), titre: 'Éloquence · 16 épisodes' },
-      cuisine: { panel: document.getElementById('cuisine'), btn: document.getElementById('secret-cuisine'), titre: 'Cuisine & sciences · 14 épisodes' }
+      cuisine: { panel: document.getElementById('cuisine'), btn: document.getElementById('secret-cuisine'), titre: 'Cuisine & sciences · 14 épisodes' },
+      snt: { panel: document.getElementById('snt'), btn: document.getElementById('btn-snt'), titre: 'SNT · seconde · un épisode par thème' }
     };
     function showSpace(nom) {
       Object.entries(espaces).forEach(([k, esp]) => {
@@ -2078,7 +2156,7 @@
       });
     });
 
-    ['improv', 'magie', 'eloquence', 'cuisine'].forEach((nom) => {
+    ['improv', 'magie', 'eloquence', 'cuisine', 'snt'].forEach((nom) => {
       espaces[nom].btn.addEventListener('click', () => {
         const on = espaces[nom].panel.hidden;
         showSpace(on ? nom : 'cours');
@@ -2148,7 +2226,7 @@
     /* Enchaînement automatique sur l'épisode suivant */
     audioPlayer.addEventListener('ended', () => {
       const currentIndex = tracks.findIndex(t => t.classList.contains('active'));
-      /* on reste dans le même espace : cours ITC/SII, improvisation, magie, éloquence ou cuisine */
+      /* on reste dans le même espace : cours ITC/SII, improvisation, magie, éloquence, cuisine ou SNT */
       if (currentIndex >= 0 && currentIndex < tracks.length - 1 &&
           espaceDe(tracks[currentIndex]) === espaceDe(tracks[currentIndex + 1])) {
         choisir(tracks[currentIndex + 1]);
