@@ -392,6 +392,11 @@
       border-left: 4px solid var(--snt);
     }
 
+    .btn-cpge.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
     .btn-snt.active {
       border-color: var(--snt);
       color: var(--snt);
@@ -484,6 +489,7 @@
           <p class="subtitle">ITC à gauche, SII à droite · 1re et 2e année</p>
         </div>
         <div class="tools">
+          <button class="btn btn-cpge active" id="btn-cpge" type="button" aria-pressed="true" title="Podcasts de CPGE (ITC et SII)">🎓 CPGE</button>
           <button class="btn btn-snt" id="btn-snt" type="button" aria-pressed="false" title="Podcasts de SNT (seconde)">🎧 SNT</button>
           <a class="btn" href="https://siicpgeamansur.github.io/" title="Toutes les pages du site">← Catalogue</a>
           <button class="btn" id="theme" type="button" aria-pressed="false" aria-label="Passer en mode clair" title="Passer en mode clair">
@@ -2069,7 +2075,7 @@
 
     /* Espaces cachés (improvisation théâtrale, magie, éloquence, cuisine) : remplacent les colonnes ITC et SII */
     const espaces = {
-      cours: { panel: coursPanel, titre: subtitleCours },
+      cours: { panel: coursPanel, btn: document.getElementById('btn-cpge'), titre: subtitleCours },
       improv: { panel: improvPanel, btn: improvBtn, titre: 'L’Art de l’Improvisation & du Storytelling · saisons 1 à 4' },
       magie: { panel: document.getElementById('magie'), btn: document.getElementById('secret-magie'), titre: 'Magie & illusionnisme · 18 épisodes' },
       eloquence: { panel: document.getElementById('eloquence'), btn: document.getElementById('secret-eloquence'), titre: 'Éloquence · 16 épisodes' },
@@ -2163,6 +2169,7 @@
         if (on) espaces[nom].panel.scrollIntoView({ block: 'start', behavior: 'smooth' });
       });
     });
+    document.getElementById('btn-cpge').addEventListener('click', () => showSpace('cours'));
     document.querySelectorAll('.space-back').forEach((b) => b.addEventListener('click', () => {
       showSpace('cours');
       window.scrollTo({ top: 0, behavior: 'smooth' });
