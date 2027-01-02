@@ -1,6 +1,6 @@
 # Podcasts
 
-Écoute en ligne de synthèses audio pour la CPGE, classées par discipline (**ITC** et **SII**) et par année.
+Écoute en ligne de synthèses audio pour la CPGE, classées par discipline (**ITC** et **SII**) et par année, et pour la seconde (**SNT**).
 
 ## Écouter en ligne
 
@@ -107,6 +107,28 @@ Hors série et hors année :
 - **Roulements** (`SII_culture_roulements.m4a`)
 - **Circuits hydrauliques** (`SII_culture_circuits_hydrauliques.m4a`)
 
+### SNT (seconde)
+
+Un épisode par thème du programme de SNT, chacun terminé par un point de Python, puis une synthèse et des hors-séries. Ils sont aussi sur la [page Podcasts du site SNT](https://siicpgeamansur.github.io/SNT/podcasts_snt.html).
+
+#### Épisodes
+- **1. Du code binaire au crash d’Ariane 5** · Représentation des nombres (`Episode_01_Du_code_binaire_au_crash_d_Ariane_5.m4a`)
+- **2. La réalité matérielle du réseau Internet** · Internet (`Episode_02_La_realite_materielle_du_reseau_Internet.m4a`)
+- **3. Sous le capot du Web** · Le Web (`Episode_03_Sous_le_capot_du_Web.m4a`)
+- **4. Des horloges atomiques à notre point bleu** · Localisation et GPS (`Episode_04_Des_horloges_atomiques_a_notre_point_bleu.m4a`)
+- **5. Du fichier CSV au langage SQL** · Données structurées (`Episode_05_Du_fichier_CSV_au_langage_SQL.m4a`)
+- **6. Des photons aux pixels de nos smartphones** · Photographie numérique (`Episode_06_Des_photons_aux_pixels_de_nos_smartphones.m4a`)
+- **7. La théorie des graphes derrière le scroll** · Réseaux sociaux (`Episode_07_La_theorie_des_graphes_derriere_le_scroll.m4a`)
+- **8. L’informatique embarquée, des montres aux métros** · Objets connectés (`Episode_08_L_informatique_embarquee_des_montres_aux_metros.m4a`)
+- **9. La vraie mécanique derrière nos écrans** · Synthèse (`Episode_09_La_vraie_mecanique_derriere_nos_ecrans.m4a`)
+
+#### Hors-séries
+- **HS1. La réalité matérielle derrière nos écrans** (`HorsSerie_01_La_realite_materielle_derriere_nos_ecrans.m4a`)
+- **HS2. Ce que cache vraiment votre téléphone** (`HorsSerie_02_Ce_que_cache_vraiment_votre_telephone.m4a`)
+- **HS3. Le voyage physique d’une photo envoyée** (`HorsSerie_03_Le_voyage_physique_d_une_photo_envoyee.m4a`)
+- **HS4. Les probabilités derrière l’illusion d’intelligence** (`HorsSerie_04_Les_probabilites_derriere_l_illusion_d_intelligence.m4a`)
+- **HS5. Du capteur photo au fil d’actualité** (`HorsSerie_05_Du_capteur_photo_au_fil_d_actualite.m4a`)
+
 ## Ajouter un épisode
 
 1. Déposer le fichier `.m4a` dans `audio/ITC/` ou `audio/SII/`, nommé selon la règle ci-dessus.
@@ -146,6 +168,21 @@ Un site GitHub Pages est limité à 1 Go : les audios hors ITC et SII sont dans 
     │   ├── ITC_2A_21_theorie_des_jeux_3.m4a
     │   ├── ITC_culture_informaticiens.m4a
     │   └── ITC_culture_IA_et_Python.m4a
+    ├── SNT/
+    │   ├── Episode_01_Du_code_binaire_au_crash_d_Ariane_5.m4a
+    │   ├── Episode_02_La_realite_materielle_du_reseau_Internet.m4a
+    │   ├── Episode_03_Sous_le_capot_du_Web.m4a
+    │   ├── Episode_04_Des_horloges_atomiques_a_notre_point_bleu.m4a
+    │   ├── Episode_05_Du_fichier_CSV_au_langage_SQL.m4a
+    │   ├── Episode_06_Des_photons_aux_pixels_de_nos_smartphones.m4a
+    │   ├── Episode_07_La_theorie_des_graphes_derriere_le_scroll.m4a
+    │   ├── Episode_08_L_informatique_embarquee_des_montres_aux_metros.m4a
+    │   ├── Episode_09_La_vraie_mecanique_derriere_nos_ecrans.m4a
+    │   ├── HorsSerie_01_La_realite_materielle_derriere_nos_ecrans.m4a
+    │   ├── HorsSerie_02_Ce_que_cache_vraiment_votre_telephone.m4a
+    │   ├── HorsSerie_03_Le_voyage_physique_d_une_photo_envoyee.m4a
+    │   ├── HorsSerie_04_Les_probabilites_derriere_l_illusion_d_intelligence.m4a
+    │   └── HorsSerie_05_Du_capteur_photo_au_fil_d_actualite.m4a
     └── SII/
         ├── SII_introduction_SLCI.m4a
         ├── SII_introduction_mecanique.m4a
