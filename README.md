@@ -109,25 +109,25 @@ Hors série et hors année :
 
 ### SNT (seconde)
 
-Un épisode par thème du programme de SNT, chacun terminé par un point de Python, puis une synthèse et des hors-séries. Ils sont aussi sur la [page Podcasts du site SNT](https://siicpgeamansur.github.io/SNT/podcasts_snt.html).
+Un épisode par thème du programme de SNT, chacun terminé par un point de Python, un épisode sur les algorithmes, puis des hors-séries. Ils sont aussi sur la [page Podcasts du site SNT](https://siicpgeamansur.github.io/SNT/podcasts_snt.html).
 
 #### Épisodes
-- **1. Du code binaire au crash d’Ariane 5** · Représentation des nombres (`Episode_01_Du_code_binaire_au_crash_d_Ariane_5.m4a`)
-- **2. La réalité matérielle du réseau Internet** · Internet (`Episode_02_La_realite_materielle_du_reseau_Internet.m4a`)
-- **3. Sous le capot du Web** · Le Web (`Episode_03_Sous_le_capot_du_Web.m4a`)
-- **4. Des horloges atomiques à notre point bleu** · Localisation et GPS (`Episode_04_Des_horloges_atomiques_a_notre_point_bleu.m4a`)
-- **5. Du fichier CSV au langage SQL** · Données structurées (`Episode_05_Du_fichier_CSV_au_langage_SQL.m4a`)
-- **6. Des photons aux pixels de nos smartphones** · Photographie numérique (`Episode_06_Des_photons_aux_pixels_de_nos_smartphones.m4a`)
-- **7. La théorie des graphes derrière le scroll** · Réseaux sociaux (`Episode_07_La_theorie_des_graphes_derriere_le_scroll.m4a`)
-- **8. L’informatique embarquée, des montres aux métros** · Objets connectés (`Episode_08_L_informatique_embarquee_des_montres_aux_metros.m4a`)
-- **9. La vraie mécanique derrière nos écrans** · Synthèse (`Episode_09_La_vraie_mecanique_derriere_nos_ecrans.m4a`)
+- **1. Du code binaire au crash d’Ariane 5** · Penser comme une machine (bases) · Python : Variables, types de base (int, float, str, bool) et opérations simples (`Episode_01_Du_code_binaire_au_crash_d_Ariane_5.m4a`)
+- **2. La réalité matérielle du réseau Internet** · Internet · Python : Listes / séquences ordonnées et indexation (`Episode_02_La_realite_materielle_du_reseau_Internet.m4a`)
+- **3. Sous le capot du Web** · Le Web · Python : Chaînes de caractères (découpage avec split et recherche de sous-chaînes) (`Episode_03_Sous_le_capot_du_Web.m4a`)
+- **4. Des horloges atomiques à notre point bleu** · Cartographie et GPS · Python : Conditions (if / elif / else) et booléens (`Episode_04_Des_horloges_atomiques_a_notre_point_bleu.m4a`)
+- **5. Du fichier CSV au langage SQL** · Données structurées · Python : Dictionnaires (clés/valeurs) et boucle for simple (`Episode_05_Du_fichier_CSV_au_langage_SQL.m4a`)
+- **6. Des photons aux pixels de nos smartphones** · Photographie numérique · Python : Tableaux 2D, tuples (R, V, B) et boucles for imbriquées (`Episode_06_Des_photons_aux_pixels_de_nos_smartphones.m4a`)
+- **7. La théorie des graphes derrière le scroll** · Réseaux sociaux · Python : Boucle while et algorithmes sur graphes (exploration de proche en proche, degrés de séparation) (`Episode_07_La_theorie_des_graphes_derriere_le_scroll.m4a`)
+- **8. L’informatique embarquée, des montres aux métros** · Objets connectés · Python : Fonctions (def, paramètres, return) (`Episode_08_L_informatique_embarquee_des_montres_aux_metros.m4a`)
+- **9. La vraie mécanique derrière nos écrans** · Penser les algorithmes (avancé) · Python : Composition de fonctions, débogage, cas limites et efficacité algorithmique (recherche linéaire vs dichotomie) (`Episode_09_La_vraie_mecanique_derriere_nos_ecrans.m4a`)
 
 #### Hors-séries
-- **HS1. La réalité matérielle derrière nos écrans** (`HorsSerie_01_La_realite_materielle_derriere_nos_ecrans.m4a`)
-- **HS2. Ce que cache vraiment votre téléphone** (`HorsSerie_02_Ce_que_cache_vraiment_votre_telephone.m4a`)
-- **HS3. Le voyage physique d’une photo envoyée** (`HorsSerie_03_Le_voyage_physique_d_une_photo_envoyee.m4a`)
-- **HS4. Les probabilités derrière l’illusion d’intelligence** (`HorsSerie_04_Les_probabilites_derriere_l_illusion_d_intelligence.m4a`)
-- **HS5. Du capteur photo au fil d’actualité** (`HorsSerie_05_Du_capteur_photo_au_fil_d_actualite.m4a`)
+- **HS1. La réalité matérielle derrière nos écrans** · Le Rubik’s Cube · Notation des mouvements, non-commutativité, suite inverse, ordre d’une séquence, liste de coups et fonction d’inversion (`HorsSerie_01_La_realite_materielle_derriere_nos_ecrans.m4a`)
+- **HS2. Ce que cache vraiment votre téléphone** · Physique et collisions dans les jeux vidéo · Lois de Newton, méthode d’Euler (60 i/s), boîtes englobantes, variables de position et de vitesse en boucle (`HorsSerie_02_Ce_que_cache_vraiment_votre_telephone.m4a`)
+- **HS3. Le voyage physique d’une photo envoyée** · Équilibre des drones, avions et fusées · Boucle fermée, régulateur PID, fonction de contrôle d’erreur (`HorsSerie_03_Le_voyage_physique_d_une_photo_envoyee.m4a`)
+- **HS4. Les probabilités derrière l’illusion d’intelligence** · IA, prédiction de texte et échecs · Chaînes de Markov, nombre de Shannon, minimax, dictionnaire de transitions (`HorsSerie_04_Les_probabilites_derriere_l_illusion_d_intelligence.m4a`)
+- **HS5. Du capteur photo au fil d’actualité** · Shazam et reconnaissance musicale · Transformation de Fourier (FFT), spectrogramme, empreinte acoustique par pics indexée dans un dictionnaire (`HorsSerie_05_Du_capteur_photo_au_fil_d_actualite.m4a`)
 
 ## Ajouter un épisode
 
